@@ -1,34 +1,29 @@
-{-# LANGUAGE DeriveAnyClass #-}
-{-# LANGUAGE DeriveDataTypeable #-}
-{-# LANGUAGE DeriveGeneric #-}
-{-# LANGUAGE DerivingStrategies #-}
-{-# LANGUAGE GeneralizedNewtypeDeriving #-}
-{-# LANGUAGE OverloadedStrings #-}
-{-# LANGUAGE PatternGuards #-}
-{-# LANGUAGE QuasiQuotes #-}
-{-# LANGUAGE NoMonomorphismRestriction #-}
+{-# LANGUAGE DeriveAnyClass, DeriveDataTypeable, DeriveGeneric           #-}
+{-# LANGUAGE DerivingStrategies, GeneralizedNewtypeDeriving              #-}
+{-# LANGUAGE NoMonomorphismRestriction, OverloadedStrings, PatternGuards #-}
+{-# LANGUAGE QuasiQuotes                                                 #-}
 
 module Settings where
 
-import Control.Applicative (empty, (<|>))
-import qualified Data.Aeson.KeyMap as KM
-import Data.Default (Default (..))
-import Data.Foldable (asum, toList)
-import Data.HashMap.Strict (HashMap)
-import qualified Data.HashMap.Strict as HM
-import Data.Store (Store)
-import qualified Data.Text as T
-import Data.Typeable (Typeable)
-import Data.Yaml
-import GHC.Generics (Generic)
-import Instances ()
-import qualified Text.Megaparsec as MP
-import qualified Text.Mustache as Mus
-import Text.Mustache.Compile.TH (mustache)
-import Web.Sake
+import           Control.Applicative      (empty, (<|>))
+import qualified Data.Aeson.KeyMap        as KM
+import           Data.Default             (Default (..))
+import           Data.Foldable            (asum, toList)
+import           Data.HashMap.Strict      (HashMap)
+import qualified Data.HashMap.Strict      as HM
+import           Data.Store               (Store)
+import qualified Data.Text                as T
+import           Data.Typeable            (Typeable)
+import           Data.Yaml
+import           GHC.Generics             (Generic)
+import           Instances                ()
+import qualified Text.Megaparsec          as MP
+import qualified Text.Mustache            as Mus
+import           Text.Mustache.Compile.TH (mustache)
+import           Web.Sake
 
 data Scheme = Scheme
-  { prefix :: T.Text
+  { prefix  :: T.Text
   , postfix :: Maybe T.Text
   }
   deriving (Typeable, Read, Show, Eq, Ord, Generic)
@@ -67,7 +62,7 @@ instance Default NavBar where
 
 data Card = Card
   { template :: Mus.Template
-  , gather :: Bool
+  , gather   :: Bool
   }
   deriving (Show, Eq, Ord, Generic, Store)
 
@@ -89,7 +84,7 @@ instance FromJSON Card where
           $ Mus.compileMustacheText "url" txt
 
 data Cards = Cards
-  { cardDic :: HashMap T.Text Card
+  { cardDic     :: HashMap T.Text Card
   , defaultCard :: Card
   }
   deriving (Show, Eq, Generic, Store)
@@ -105,3 +100,28 @@ instance Readable Cards where
 
 instance Default Cards where
   def = Cards mempty $ Card [mustache|//hatenablog-parts.com/embed?url={{url}}|] False
+
+data AmazonCard = AmazonCard
+  { amazonTitle :: Maybe T.Text
+  , amazonImage :: Maybe T.Text
+  }
+  deriving (Show, Eq, Ord, Generic, Store)
+
+instance FromJSON AmazonCard where
+  parseJSON = withObject "AmazonCard" $ \obj ->
+    AmazonCard <$> obj .:? "title" <*> obj .:? "image"
+
+instance ToJSON AmazonCard where
+  toJSON AmazonCard {amazonTitle = t, amazonImage = img} =
+    object $
+      ["title" .= x | Just x <- [t]]
+        <> ["image" .= x | Just x <- [img]]
+
+instance Default AmazonCard where
+  def = AmazonCard Nothing Nothing
+
+instance Readable AmazonCard where
+  readFrom_ = defaultYamlReadFrom_
+
+instance Writable AmazonCard where
+  writeTo_ = defaultYamlWriteTo_

@@ -1,133 +1,104 @@
-{-# LANGUAGE BlockArguments #-}
-{-# LANGUAGE DeriveAnyClass #-}
-{-# LANGUAGE DeriveDataTypeable #-}
-{-# LANGUAGE DeriveGeneric #-}
-{-# LANGUAGE DerivingStrategies #-}
-{-# LANGUAGE ExtendedDefaultRules #-}
-{-# LANGUAGE FlexibleContexts #-}
-{-# LANGUAGE GADTs #-}
-{-# LANGUAGE GeneralizedNewtypeDeriving #-}
-{-# LANGUAGE LambdaCase #-}
-{-# LANGUAGE MultiParamTypeClasses #-}
-{-# LANGUAGE MultiWayIf #-}
-{-# LANGUAGE NamedFieldPuns #-}
-{-# LANGUAGE OverloadedStrings #-}
-{-# LANGUAGE PatternGuards #-}
-{-# LANGUAGE QuasiQuotes #-}
-{-# LANGUAGE RecordWildCards #-}
-{-# LANGUAGE ScopedTypeVariables #-}
-{-# LANGUAGE TemplateHaskell #-}
-{-# LANGUAGE TupleSections #-}
-{-# LANGUAGE TypeApplications #-}
-{-# LANGUAGE TypeFamilies #-}
-{-# LANGUAGE ViewPatterns #-}
+{-# LANGUAGE BlockArguments, DeriveAnyClass, DeriveDataTypeable            #-}
+{-# LANGUAGE DeriveGeneric, DerivingStrategies, ExtendedDefaultRules       #-}
+{-# LANGUAGE FlexibleContexts, GADTs, GeneralizedNewtypeDeriving           #-}
+{-# LANGUAGE LambdaCase, MultiParamTypeClasses, MultiWayIf, NamedFieldPuns #-}
+{-# LANGUAGE OverloadedStrings, PatternGuards, QuasiQuotes                 #-}
+{-# LANGUAGE RecordWildCards, ScopedTypeVariables, TemplateHaskell         #-}
+{-# LANGUAGE TupleSections, TypeApplications, TypeFamilies, ViewPatterns   #-}
 {-# OPTIONS_GHC -fno-warn-unused-do-bind -fno-warn-type-defaults #-}
 
 module Main where
 
-import Blaze.ByteString.Builder (toByteString)
-import Breadcrumb
-import Control.Lens (
-  both,
-  iforM_,
-  imap,
-  ix,
-  (%~),
-  (.~),
-  (^?),
-  _2,
- )
-import Control.Monad hiding (mapM)
-import Control.Monad.State
-import qualified Crypto.Hash.SHA256 as SHA
-import Data.Aeson (
-  Options,
-  ToJSON (..),
-  Value (..),
-  camelTo2,
-  defaultOptions,
-  fieldLabelModifier,
-  fromJSON,
-  genericToJSON,
-  toJSON,
- )
-import qualified Data.Aeson.Key as AK
-import qualified Data.Aeson.KeyMap as KM
-import qualified Data.CaseInsensitive as CI
-import Data.Char hiding (Space)
-import Data.Function
-import qualified Data.HashMap.Strict as HM
-import Data.List
-import qualified Data.List as L
-import qualified Data.List.Split as L
-import qualified Data.Store as S
-import Data.String
-import qualified Data.Text as T
-import qualified Data.Text.Encoding as ET
-import qualified Data.Text.ICU.Normalize2 as UNF
-import qualified Data.Text.IO as T
-import qualified Data.Text.Lazy as LT
-import Data.Text.Lens (unpacked)
-import Data.Time
-import Data.Yaml (object, (.=))
-import GHC.Generics
-import Instances ()
-import Language.Haskell.TH (litE, runIO, stringL)
-import Lenses
-import Macro
-import MathConv
-import MissingSake
-import Network.HTTP.Types
-import Network.URI
-import Network.Wai.Application.Static (
-  defaultWebAppSettings,
-  ssIndices,
-  staticApp,
- )
-import Network.Wai.Handler.Warp (run)
-import PubTalks
-import RIO hiding ((%~), (.~), (^?))
-import Settings
-import Skylighting hiding (Context (..), ListItem (..), Style)
-import System.Directory (
-  canonicalizePath,
-  createDirectoryIfMissing,
-  findExecutable,
-  getHomeDirectory,
-  getModificationTime,
-  removePathForcibly,
-  renameFile,
- )
-import System.Environment (getArgs)
-import System.FSNotify (Event, watchTree, withManager)
-import System.FilePath.Posix
-import Text.Blaze.Html.Renderer.Text
-import Text.Blaze.Html5 ((!))
-import qualified Text.Blaze.Html5 as H5
-import qualified Text.Blaze.Html5.Attributes as H5 hiding (span)
-import Text.Blaze.Internal (Attributable)
-import Text.HTML.TagSoup
-import qualified Text.HTML.TagSoup as TS
-import Text.HTML.TagSoup.Match
-import Text.Hamlet
-import Text.LaTeX.Base (render)
-import Text.LaTeX.Base.Parser
-import Text.LaTeX.Base.Syntax hiding ((<>))
-import qualified Text.Mustache as Mus
-import Text.Pandoc hiding (getModificationTime, runIO)
-import Text.Pandoc.Builder hiding ((<>))
-import qualified Text.Pandoc.Builder as Pan
-import Text.Pandoc.Citeproc
-import Text.Pandoc.Shared (stringify, trim)
-import qualified Text.TeXMath as UM
-import Utils hiding (readMaybe)
-import WaiAppStatic.Types (unsafeToPiece)
-import Web.Sake hiding (Env)
-import Web.Sake.Conf
-import Web.Sake.Feed
-import Web.Sake.Html
-import Prelude hiding (mapM)
-import qualified Prelude as P
+import           Blaze.ByteString.Builder       (toByteString)
+import           Breadcrumb
+import           Control.Lens                   (_2, both, iforM_, imap, ix,
+                                                 (%~), (.~), (^?))
+import           Control.Monad                  hiding (mapM)
+import           Control.Monad.State
+import qualified Crypto.Hash.SHA256             as SHA
+import           Data.Aeson                     (Options, ToJSON (..),
+                                                 Value (..), camelTo2, decode,
+                                                 defaultOptions,
+                                                 fieldLabelModifier, fromJSON,
+                                                 genericToJSON, toJSON)
+import qualified Data.Aeson.Key                 as AK
+import qualified Data.Aeson.KeyMap              as KM
+import qualified Data.ByteString.Lazy           as LBS
+import qualified Data.CaseInsensitive           as CI
+import           Data.Char                      hiding (Space)
+import           Data.Function
+import qualified Data.HashMap.Strict            as HM
+import           Data.List
+import qualified Data.List                      as L
+import qualified Data.List.Split                as L
+import qualified Data.Store                     as S
+import           Data.String
+import qualified Data.Text                      as T
+import qualified Data.Text.Encoding             as ET
+import qualified Data.Text.Encoding.Error       as ETE
+import qualified Data.Text.ICU.Normalize2       as UNF
+import qualified Data.Text.IO                   as T
+import qualified Data.Text.Lazy                 as LT
+import           Data.Text.Lens                 (unpacked)
+import           Data.Time
+import           Data.Yaml                      (object, (.=))
+import qualified Data.Yaml                      as Yaml
+import           GHC.Generics
+import           Instances                      ()
+import           Language.Haskell.TH            (litE, runIO, stringL)
+import           Lenses
+import           Macro
+import           MathConv
+import           MissingSake
+import qualified Network.HTTP.Client            as HTTP
+import qualified Network.HTTP.Client.TLS        as HTTP
+import           Network.HTTP.Types
+import           Network.URI
+import           Network.Wai.Application.Static (defaultWebAppSettings,
+                                                 ssIndices, staticApp)
+import           Network.Wai.Handler.Warp       (run)
+import           Prelude                        hiding (mapM)
+import qualified Prelude                        as P
+import           PubTalks
+import           RIO                            hiding ((%~), (.~), (^?))
+import           Settings
+import           Skylighting                    hiding (Context (..),
+                                                 ListItem (..), Style)
+import           System.Directory               (canonicalizePath,
+                                                 createDirectoryIfMissing,
+                                                 findExecutable,
+                                                 getHomeDirectory,
+                                                 getModificationTime,
+                                                 removePathForcibly, renameFile)
+import           System.Environment             (getArgs)
+import           System.FilePath.Posix
+import           System.FSNotify                (Event, watchTree, withManager)
+import           Text.Blaze.Html.Renderer.Text
+import qualified Text.Blaze.Html5               as H5
+import           Text.Blaze.Html5               ((!))
+import qualified Text.Blaze.Html5.Attributes    as H5 hiding (span)
+import           Text.Blaze.Internal            (Attributable)
+import           Text.Hamlet
+import qualified Text.HTML.TagSoup              as TS
+import           Text.HTML.TagSoup
+import           Text.HTML.TagSoup.Match
+import           Text.LaTeX.Base                (render)
+import           Text.LaTeX.Base.Parser
+import           Text.LaTeX.Base.Syntax         hiding ((<>))
+import qualified Text.Mustache                  as Mus
+import           Text.Pandoc                    hiding (getModificationTime,
+                                                 runIO)
+import qualified Text.Pandoc.Builder            as Pan
+import           Text.Pandoc.Builder            hiding ((<>))
+import           Text.Pandoc.Citeproc
+import           Text.Pandoc.Shared             (stringify, trim)
+import qualified Text.TeXMath                   as UM
+import           Utils                          hiding (readMaybe)
+import           WaiAppStatic.Types             (unsafeToPiece)
+import           Web.Sake                       hiding (Env)
+import           Web.Sake.Conf
+import           Web.Sake.Feed
+import           Web.Sake.Html
 
 default (String, T.Text)
 
@@ -463,6 +434,14 @@ runShake mtargs = liftIO $ shake myShakeOpts $ do
       talks <- readFromYamlFile' @_ @[Talk] "site-src/talks.yaml"
       writeBinaryFile out talks
 
+    (cacheD </> "amazon" </> "*.yaml") %> \out -> do
+      let asinCode = T.pack $ takeBaseName out
+      putNormal $ "Fetching Amazon metadata for " <> T.unpack asinCode
+      card <- liftIO $ fetchAmazonCard asinCode
+      liftIO $ do
+        createDirectoryIfMissing True $ takeDirectory out
+        Yaml.encodeFile out card
+
     (cacheD <//> "*.tex.preprocess") %> \out -> do
       macs <- readFromYamlFile' "config/macros.yml"
       let origPath = replaceDir cacheD srcD $ dropExtension out
@@ -685,7 +664,7 @@ writerConf =
   Text.Pandoc.def
     { -- We can't change this to KaTeX,
       -- as this sacrifices the conversion logic.
-      writerHTMLMathMethod = Text.Pandoc.MathJax "https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css"
+      writerMathMethod = Text.Pandoc.MathJax "https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css"
     , -- , writerHighlightStyle = Just pygments
       writerSectionDivs = True
     , writerExtensions = Text.Pandoc.disableExtension Text.Pandoc.Ext_tex_math_dollars myExts
@@ -711,12 +690,12 @@ resolveRelatives rt pth =
   let revRoots = reverse $ splitPath rt
    in go revRoots $ splitPath pth
   where
-    go _ ("/" : rest) = go [] rest
+    go _ ("/" : rest)          = go [] rest
     go (_ : rs) ("../" : rest) = go rs rest
-    go [] ("../" : rest) = go [".."] rest
-    go r ("./" : rest) = go r rest
-    go rs (fp : rest) = go (fp : rs) rest
-    go fps [] = joinPath $ reverse fps
+    go [] ("../" : rest)       = go [".."] rest
+    go r ("./" : rest)         = go r rest
+    go rs (fp : rest)          = go (fp : rs) rest
+    go fps []                  = joinPath $ reverse fps
 
 applyDefaultTemplate :: Context T.Text -> Item T.Text -> Action (Item T.Text)
 applyDefaultTemplate addCtx item@Item {..} = do
@@ -847,7 +826,7 @@ noTopStar :: Context b
 noTopStar = field_ "no-top-star" $ \i ->
   case lookupMetadata "top-star" i of
     Just False -> True
-    _ -> False
+    _          -> False
 
 metaTags :: Context a
 metaTags = field "meta" $ \i -> do
@@ -857,7 +836,7 @@ metaTags = field "meta" $ \i -> do
         fromPure $
           Text.Pandoc.writePlain
             writerConf
-              { writerHTMLMathMethod = Text.Pandoc.PlainMath
+              { writerMathMethod = Text.Pandoc.PlainMath
               , writerWrapText = Text.Pandoc.WrapNone
               }
             =<< Text.Pandoc.readMarkdown readerConf (T.pack desc0)
@@ -962,7 +941,8 @@ procAmazon _ il = il
 
 attachTo :: T.Text -> T.Text -> T.Text
 attachTo key url
-  | (p@("http:" : "" : amazon : paths), qs) <- decodePath (ET.encodeUtf8 url)
+  | (p@(proto : "" : amazon : paths), qs) <- decodePath (ET.encodeUtf8 url)
+  , proto `elem` ["http:", "https:"]
   , amazon `elem` amazons
   , let cipath = map CI.mk paths
   , ["o", "asin"]
@@ -989,9 +969,9 @@ getActive _ "archive.md" = "/archive.html"
 getActive _ "profile.md" = "/profile.html"
 getActive cDic ident = fromMaybe "/" $ find p $ map snd cDic
   where
-    p "/" = False
+    p "/"         = False
     p ('/' : inp) = fromString (inp ++ "//*") ?== ident
-    p _ = False
+    p _           = False
 
 makeNavBar :: Identifier -> Action String
 makeNavBar ident = do
@@ -1009,8 +989,8 @@ makeNavBar ident = do
   return $ LT.unpack $ Mus.renderMustache src cats
 
 data Pagination = Pagination
-  { paginationPrev :: Maybe Page
-  , paginationNext :: Maybe Page
+  { paginationPrev  :: Maybe Page
+  , paginationNext  :: Maybe Page
   , paginationPages :: [Page]
   }
   deriving (Read, Show, Eq, Ord, Generic)
@@ -1019,7 +999,7 @@ paginationConf :: Options
 paginationConf = defaultOptions {fieldLabelModifier = camelTo2 '_' . drop 10}
 
 data Page = Page
-  { pageLink :: String
+  { pageLink   :: String
   , pageNumber :: Int
   , pageActive :: Bool
   }
@@ -1183,7 +1163,7 @@ itemMacros Item {..} =
     maybeResult . fromJSON =<< KM.lookup "macros" itemMetadata
 
 capitalise :: String -> String
-capitalise "" = ""
+capitalise ""       = ""
 capitalise (c : cs) = toUpper c : map toLower cs
 
 itemDate :: (MonadSake m) => Item a -> m ZonedTime
@@ -1203,7 +1183,7 @@ extractCites :: (Data a) => a -> [[Text.Pandoc.Citation]]
 extractCites = Text.Pandoc.queryWith collect
   where
     collect (Text.Pandoc.Cite t _) = [t]
-    collect _ = []
+    collect _                      = []
 
 extractNoCites :: (Data c) => c -> [[Text.Pandoc.Citation]]
 extractNoCites = Text.Pandoc.queryWith collect
@@ -1285,7 +1265,7 @@ remoteCiteLink _ _ i = i
 
 isReference :: Text.Pandoc.Block -> Bool
 isReference (Text.Pandoc.Div (_, ["references"], _) _) = True
-isReference _ = False
+isReference _                                          = False
 
 data RefInfo = RefInfo {refAnchor :: T.Text, refLabel :: T.Text}
   deriving (Read, Show, Eq, Ord)
@@ -1373,7 +1353,7 @@ linkCard = Text.Pandoc.bottomUpM $ \case
     toCards us = do
       tmpl <- itemBody <$> loadTemplate "templates/site-card.mustache"
       (gaths, protos, frams) <- unzip3 <$> mapM toCard us
-      let gathered = and gaths && and (zipWith (==) protos (tail protos))
+      let gathered = and gaths && and (zipWith (==) protos (drop 1 protos))
       return $
         Text.Pandoc.RawBlock "html" $
           LT.toStrict $
@@ -1383,12 +1363,12 @@ linkCard = Text.Pandoc.bottomUpM $ \case
                 , "frames" .= frams
                 ]
     myStringify Text.Pandoc.Link {} = "LINK"
-    myStringify l = stringify l
+    myStringify l                   = stringify l
     checkCard = mapM isCard . filter (not . T.all isSpace . myStringify)
-    isCard (Text.Pandoc.Link _ [] (url, ""))
-      | not $ T.null url = Just url
+    isCard (Text.Pandoc.Link _ [] (url, ttl))
+      | not $ T.null url = Just (url, ttl)
     isCard _ = Nothing
-    toCard origUrl = do
+    toCard (origUrl, ttl) = do
       Cards {..} <- readFromYamlFile' "config/cards.yml"
       let mproto = protocol origUrl
           Card {template = tmpl, gather} =
@@ -1396,19 +1376,92 @@ linkCard = Text.Pandoc.bottomUpM $ \case
           urlBody =
             fromMaybe origUrl $
               flip T.stripPrefix origUrl . (`T.snoc` ':') =<< mproto
+      mAmz <-
+        if mproto == Just "asin" && not (T.null urlBody) && T.all isAlphaNum urlBody
+          then Just <$> readFromYamlFile' (cacheD </> "amazon" </> T.unpack urlBody <.> "yaml")
+          else return Nothing
+      let mTitle = (if T.null ttl then Nothing else Just ttl) <|> (amazonTitle =<< mAmz)
+          mImage = amazonImage =<< mAmz
           model =
-            object
+            object $
               [ "url" .= origUrl
               , "urlBody" .= urlBody
               , "gather" .= gather
               ]
+                <> ["title" .= t | Just t <- [mTitle]]
+                <> ["image" .= img | Just img <- [mImage]]
           body = Mus.renderMustache tmpl model
       return (gather, fromMaybe "*" mproto, body)
 
+fetchAmazonCard :: T.Text -> IO AmazonCard
+fetchAmazonCard asinCode =
+  handle (\(_ :: SomeException) -> return (AmazonCard Nothing Nothing)) $ do
+    mgr <- HTTP.getGlobalManager
+    req0 <- HTTP.parseRequest $ "https://www.amazon.co.jp/dp/" <> T.unpack asinCode
+    let req =
+          req0
+            { HTTP.requestHeaders =
+                [ ("User-Agent", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+                , ("Accept-Language", "ja-JP,ja;q=0.9,en-US;q=0.8,en;q=0.7")
+                , ("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8")
+                ]
+            , HTTP.responseTimeout = HTTP.responseTimeoutMicro (15 * 1000 * 1000)
+            }
+    resp <- HTTP.httpLbs req mgr
+    if statusCode (HTTP.responseStatus resp) /= 200
+      then return (AmazonCard Nothing Nothing)
+      else do
+        let body = ET.decodeUtf8With ETE.lenientDecode $ LBS.toStrict $ HTTP.responseBody resp
+        if "validateCaptcha" `T.isInfixOf` body || "api-services-support@amazon.com" `T.isInfixOf` body
+          then return (AmazonCard Nothing Nothing)
+          else
+            let tags = TS.parseTags body
+             in return $ AmazonCard (extractAmazonTitle tags) (extractAmazonImage tags)
+
+extractAmazonTitle :: [Tag T.Text] -> Maybe T.Text
+extractAmazonTitle tags =
+  nonEmptyText (spanById "productTitle")
+    <|> nonEmptyText (spanById "ebooksProductTitle")
+    <|> nonEmptyText (cleanFallbackTitle <$> titleTag)
+  where
+    normalizeSpace = T.unwords . T.words
+    nonEmptyText m = m >>= (\t -> let t' = normalizeSpace t in if T.null t' then Nothing else Just t')
+    spanById targetId =
+      case dropWhile (not . isTargetSpan targetId) tags of
+        (_ : rest) -> Just $ TS.innerText $ takeWhile (not . isTagCloseName "span") rest
+        []         -> Nothing
+    isTargetSpan targetId (TagOpen "span" atts) = lookup "id" atts == Just targetId
+    isTargetSpan _ _                            = False
+    titleTag =
+      case dropWhile (not . isTagOpenName "title") tags of
+        (_ : rest) -> Just $ TS.innerText $ takeWhile (not . isTagCloseName "title") rest
+        []         -> Nothing
+    cleanFallbackTitle t =
+      let t1 = fromMaybe t $ T.stripPrefix "Amazon.co.jp: " t <|> T.stripPrefix "Amazon | " t
+       in T.strip t1
+
+extractAmazonImage :: [Tag T.Text] -> Maybe T.Text
+extractAmazonImage tags =
+  asum $ map findImgById ["landingImage", "imgBlkFront", "ebooksImgBlkFront", "main-image"]
+  where
+    findImgById targetId =
+      case find (isTargetImg targetId) tags of
+        Just (TagOpen _ atts) ->
+          (lookup "data-a-dynamic-image" atts >>= firstDynamicUrl)
+            <|> (lookup "src" atts >>= \u -> if "https://" `T.isPrefixOf` u then Just u else Nothing)
+        _ -> Nothing
+    isTargetImg targetId (TagOpen "img" atts) = lookup "id" atts == Just targetId
+    isTargetImg _ _                           = False
+    firstDynamicUrl raw = do
+      km <- decode @(KM.KeyMap Value) (LBS.fromStrict $ ET.encodeUtf8 raw)
+      (k, _) : _ <- Just $ KM.toList km
+      let u = AK.toText k
+      if "https://" `T.isPrefixOf` u then Just u else Nothing
+
 data Log = Log
-  { logLog :: T.Text
+  { logLog   :: T.Text
   , logTitle :: String
-  , logDate :: T.Text
+  , logDate  :: T.Text
   , logIdent :: T.Text
   }
   deriving (Generic, Show)

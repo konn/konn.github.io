@@ -1,15 +1,28 @@
 asin:
   template: |
-    <div  class="col-md-2 col-2 align-self-center embed-item">
-    <div style="border: 1px solid" class="mx-auto">
-      <a href="https://www.amazon.co.jp/gp/product/{{urlBody}}?tag=konn06-22">
-        <img alt="asin:{{urlBody}}" src="https://images-fe.ssl-images-amazon.com/images/P/{{urlBody}}.09.jpg" width="100%">
+    <div class="amazon-card-wrap embed-item">
+      <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/{{urlBody}}?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+        {{#image}}
+        <div class="amazon-card-thumb">
+          <img src="{{image}}" alt="{{#title}}{{title}}{{/title}}{{^title}}ASIN: {{urlBody}}{{/title}}" loading="lazy">
+        </div>
+        {{/image}}
+        <div class="amazon-card-body">
+          <div class="amazon-card-title">{{#title}}{{title}}{{/title}}{{^title}}Amazon.co.jp で商品を見る{{/title}}</div>
+          <div class="amazon-card-meta">
+            <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+            <span class="amazon-card-asin">ASIN: {{urlBody}}</span>
+          </div>
+        </div>
+        {{^image}}
+        <div class="amazon-card-badge" aria-hidden="true">
+          <i class="fa fa-amazon"></i>
+          <span>Amazon <i class="fa fa-external-link"></i></span>
+        </div>
+        {{/image}}
       </a>
-      <caption class="mx-auto"><a href="https://www.amazon.co.jp/gp/product/{{urlBody}}?tag=konn06-22">Amazonへ飛ぶ</a></caption>
-    </div>
     </div>
   gather: true
-
 youtube:
   template:
     <div class="embed-responsive embed-responsive-16by9 col-md-10 col-12 align-self-center">
