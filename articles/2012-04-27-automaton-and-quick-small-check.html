@@ -22,6 +22,9 @@
   <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
   <link href="/css/syntax.css" rel="stylesheet" media="screen">
   <link href="/css/style.css" rel="stylesheet" media="screen">
+  <link rel="preconnect" href="https://platform.twitter.com" crossorigin>
+  <link rel="preconnect" href="https://syndication.cdn.twitter.com" crossorigin>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   
 
 
@@ -109,7 +112,6 @@
       <div class="g-plusone" data-size="standard" data-count="true"></div>
       </li><li>
       <a href="//twitter.com/share" class="twitter-share-button" data-via="mr_konn" data-lang="ja">ツイート</a>
-      <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
       </li><li id="hatena-star">
       </li></ul>
     </div>
@@ -173,7 +175,7 @@
 <span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>  <span class="kw">where</span></span>
 <span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>    d&#39; <span class="ot">=</span> <span class="fu">map</span> (<span class="fu">fst</span> <span class="op">.</span> <span class="fu">head</span> <span class="op">&amp;&amp;&amp;</span> <span class="fu">map</span> <span class="fu">snd</span>)</span>
 <span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>           <span class="op">$$</span> groupBy ((<span class="op">==</span>) <span class="ot">`on`</span> <span class="fu">fst</span>)</span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>           <span class="op">$$</span> sortBy (comparing <span class="fu">fst</span>) <span class="op">$$</span> <span class="fu">map</span> (\(a,b,c) <span class="ot">-&gt;</span> (a,(b,c))) dic</span></code></pre></div>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>           <span class="op">$$</span> sortBy (comparing <span class="fu">fst</span>) <span class="op">$$</span> <span class="fu">map</span> (<span class="op">\</span>(a,b,c) <span class="ot">-&gt;</span> (a,(b,c))) dic</span></code></pre></div>
 <p>取り敢えず，<code>Automaton s i</code>は内部状態<code>s</code>で，<code>i</code>のリストを入力に取るオートマトンです．
 遷移函数を一々記述するのが面倒なので，状態の一覧を書いた辞書リストから遷移関数を作ってくれるのが<code>fromList</code>ですね．
 <code>runAutomaton</code>や<code>isAccepted</code>は定義のまんまですね．走らせた後の状態が受理状態に入っていたら受理である，という．</p>
@@ -201,7 +203,7 @@
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>showBin <span class="ot">=</span> <span class="fu">flip</span> (showIntAtBase <span class="dv">2</span> <span class="fu">intToDigit</span>) <span class="st">&quot;&quot;</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>   </span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="ot">test_automaton0 ::</span> <span class="dt">Word</span> <span class="ot">-&gt;</span> <span class="dt">Automaton</span> <span class="dt">Int</span> <span class="dt">Char</span> <span class="ot">-&gt;</span> (<span class="dt">Word</span> <span class="ot">-&gt;</span> <span class="dt">Property</span>)</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>test_automaton0 base auto <span class="ot">=</span> \r <span class="ot">-&gt;</span> r <span class="ot">`mod`</span> base <span class="op">==</span> <span class="dv">0</span> <span class="op">==&gt;</span> isAccepted auto (showBin r)</span></code></pre></div>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>test_automaton0 base auto <span class="ot">=</span> <span class="op">\</span>r <span class="ot">-&gt;</span> r <span class="ot">`mod`</span> base <span class="op">==</span> <span class="dv">0</span> <span class="op">==&gt;</span> isAccepted auto (showBin r)</span></code></pre></div>
 <p><code>showBin</code> は2進表現に変換するヘルパ函数ですね．
 <code>test_automaton0</code>は，底とチェックしたいオートマトンを受け取って，仕様を返す函数です．
 QuickCheck
@@ -224,7 +226,7 @@ QuickCheck
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>divisible d <span class="ot">=</span> (d <span class="op">*</span>) <span class="op">&lt;$$&gt;</span> arbitrary <span class="ot">`suchThat`</span> (<span class="op">&lt;</span>(<span class="fu">maxBound</span> <span class="ot">`div`</span> d))</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>   </span>
 <span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="ot">test_automaton1 ::</span> <span class="dt">Word</span> <span class="ot">-&gt;</span> <span class="dt">Automaton</span> <span class="dt">Int</span> <span class="dt">Char</span> <span class="ot">-&gt;</span> <span class="dt">Property</span></span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>test_automaton1 base auto <span class="ot">=</span> forAll (divisible base) <span class="op">$$</span> \r <span class="ot">-&gt;</span> isAccepted auto (showBin r)</span></code></pre></div>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>test_automaton1 base auto <span class="ot">=</span> forAll (divisible base) <span class="op">$$</span> <span class="op">\</span>r <span class="ot">-&gt;</span> isAccepted auto (showBin r)</span></code></pre></div>
 <p><code>divisible</code>で任意の自然数で割り切れる数だけを生成しているわけです．「d
 倍しても桁溢れしない任意の数を用意して，それを
 d倍する」と，そのまま読み下せますね．
@@ -239,7 +241,7 @@ r について，その2進表現が auto で受理される」と読めます�
 <code>divisible</code>を使うのをやめて，両方の場合を一気にチェックする函数に書き換えましょう．</p>
 <div class="sourceCode" id="cb9"><pre class="sourceCode literate haskell"><code class="sourceCode haskell"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ot">test_automaton2 ::</span> <span class="dt">Word</span> <span class="ot">-&gt;</span> <span class="dt">Automaton</span> <span class="dt">Int</span> <span class="dt">Char</span> <span class="ot">-&gt;</span> (<span class="dt">Word</span> <span class="ot">-&gt;</span> <span class="dt">Bool</span>)</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>test_automaton2 q a <span class="ot">=</span></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  \r <span class="ot">-&gt;</span> <span class="kw">if</span> r <span class="ot">`mod`</span> <span class="dv">6</span> <span class="op">==</span> <span class="dv">0</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="op">\</span>r <span class="ot">-&gt;</span> <span class="kw">if</span> r <span class="ot">`mod`</span> <span class="dv">6</span> <span class="op">==</span> <span class="dv">0</span></span>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>        <span class="kw">then</span> isAccepted a (showBin r)</span>
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>        <span class="kw">else</span> <span class="fu">not</span> <span class="op">$$</span> isAccepted a (showBin r)</span></code></pre></div>
 <p>仕様は<code>Property</code>でも<code>Word -&gt; Property</code>でもなく，単なる述語<code>Word -&gt; Bool</code>に変わっていますね．6で割れれば受理され，そうでなければ受理されないこと，とそのまま記述しています．</p>
@@ -258,7 +260,7 @@ r について，その2進表現が auto で受理される」と読めます�
 <p>に書き換えて……</p>
 <div class="sourceCode" id="cb12"><pre class="sourceCode literate haskell"><code class="sourceCode haskell"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="ot">test_automaton2 ::</span> <span class="dt">Int</span> <span class="ot">-&gt;</span> <span class="dt">Automaton</span> <span class="dt">Int</span> <span class="dt">Char</span> <span class="ot">-&gt;</span> (<span class="dt">N</span> <span class="dt">Int</span> <span class="ot">-&gt;</span> <span class="dt">Bool</span>)</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>test_automaton2 base auto <span class="ot">=</span></span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    \(<span class="dt">N</span> r) <span class="ot">-&gt;</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    <span class="op">\</span>(<span class="dt">N</span> r) <span class="ot">-&gt;</span></span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>      <span class="kw">if</span> r <span class="ot">`mod`</span> base <span class="op">==</span> <span class="dv">0</span></span>
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>      <span class="kw">then</span> isAccepted auto (showBin r)</span>
 <span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>      <span class="kw">else</span> <span class="fu">not</span> <span class="op">$$</span> isAccepted auto (showBin r)</span></code></pre></div>
@@ -287,8 +289,8 @@ Depth 1000:
 <span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>bitToDigit <span class="dt">O</span> <span class="ot">=</span> <span class="ch">&#39;0&#39;</span></span>
 <span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a><span class="kw">instance</span> <span class="dt">Serial</span> <span class="dt">Bit</span> <span class="kw">where</span></span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  series <span class="ot">=</span> cons0 <span class="dt">O</span> \<span class="op">/</span> cons0 <span class="dt">I</span></span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>  coseries rs d <span class="ot">=</span> [ \m <span class="ot">-&gt;</span> <span class="kw">case</span> m <span class="kw">of</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  series <span class="ot">=</span> cons0 <span class="dt">O</span> <span class="op">\/</span> cons0 <span class="dt">I</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>  coseries rs d <span class="ot">=</span> [ <span class="op">\</span>m <span class="ot">-&gt;</span> <span class="kw">case</span> m <span class="kw">of</span></span>
 <span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>                            <span class="dt">O</span> <span class="ot">-&gt;</span> a</span>
 <span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>                            <span class="dt">I</span> <span class="ot">-&gt;</span> b</span>
 <span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>                  <span class="op">|</span> a <span class="ot">&lt;-</span> alts0 rs d</span>
@@ -297,11 +299,11 @@ Depth 1000:
 <span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a><span class="ot">readBits ::</span> <span class="dt">Integral</span> a <span class="ot">=&gt;</span> <span class="dt">String</span> <span class="ot">-&gt;</span> a</span>
 <span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>readBits binary <span class="ot">=</span></span>
-<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">maybe</span> <span class="dv">0</span> <span class="fu">fst</span> <span class="op">$$</span> listToMaybe <span class="op">$$</span> <span class="fu">readInt</span> <span class="dv">2</span> (\c <span class="ot">-&gt;</span> c <span class="op">==</span> <span class="ch">&#39;0&#39;</span> <span class="op">||</span> c <span class="op">==</span> <span class="ch">&#39;1&#39;</span>) <span class="fu">digitToInt</span> binary</span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">maybe</span> <span class="dv">0</span> <span class="fu">fst</span> <span class="op">$$</span> listToMaybe <span class="op">$$</span> <span class="fu">readInt</span> <span class="dv">2</span> (<span class="op">\</span>c <span class="ot">-&gt;</span> c <span class="op">==</span> <span class="ch">&#39;0&#39;</span> <span class="op">||</span> c <span class="op">==</span> <span class="ch">&#39;1&#39;</span>) <span class="fu">digitToInt</span> binary</span>
 <span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a><span class="ot">test_automaton3 ::</span> <span class="dt">Int</span> <span class="ot">-&gt;</span> <span class="dt">Automaton</span> <span class="dt">Int</span> <span class="dt">Char</span> <span class="ot">-&gt;</span> [<span class="dt">Bit</span>] <span class="ot">-&gt;</span> <span class="dt">Bool</span></span>
 <span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a>test_automaton3 q a <span class="ot">=</span></span>
-<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>    \bits <span class="ot">-&gt;</span> </span>
+<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>    <span class="op">\</span>bits <span class="ot">-&gt;</span> </span>
 <span id="cb14-23"><a href="#cb14-23" aria-hidden="true" tabindex="-1"></a>      <span class="kw">let</span> binary <span class="ot">=</span> <span class="fu">map</span> bitToDigit bits</span>
 <span id="cb14-24"><a href="#cb14-24" aria-hidden="true" tabindex="-1"></a>          r      <span class="ot">=</span> readBin binary</span>
 <span id="cb14-25"><a href="#cb14-25" aria-hidden="true" tabindex="-1"></a>      <span class="kw">in</span> <span class="kw">if</span> r <span class="ot">`mod`</span> q <span class="op">==</span> <span class="dv">0</span></span>
@@ -344,9 +346,9 @@ Depth 17:
 そこで，先頭が 1 であるものだけを判定するようにしてみましょう．</p>
 <div class="sourceCode" id="cb18"><pre class="sourceCode literate haskell"><code class="sourceCode haskell"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="ot">test_automaton4 ::</span> <span class="dt">Int</span> <span class="ot">-&gt;</span> <span class="dt">Automaton</span> <span class="dt">Int</span> <span class="dt">Char</span> <span class="ot">-&gt;</span> [<span class="dt">Bit</span>] <span class="ot">-&gt;</span> <span class="dt">Property</span></span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>test_automaton4 q a <span class="ot">=</span></span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    \bits <span class="ot">-&gt;</span> </span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    <span class="op">\</span>bits <span class="ot">-&gt;</span> </span>
 <span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>      <span class="kw">let</span> binary <span class="ot">=</span> <span class="fu">map</span> bitToDigit bits</span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>          r      <span class="ot">=</span> <span class="fu">maybe</span> <span class="dv">0</span> <span class="fu">fst</span> <span class="op">$$</span> listToMaybe <span class="op">$$</span> <span class="fu">readInt</span> <span class="dv">2</span> (\c <span class="ot">-&gt;</span> c <span class="op">==</span> <span class="ch">&#39;0&#39;</span> <span class="op">||</span> c <span class="op">==</span> <span class="ch">&#39;1&#39;</span>) <span class="fu">digitToInt</span> binary</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>          r      <span class="ot">=</span> <span class="fu">maybe</span> <span class="dv">0</span> <span class="fu">fst</span> <span class="op">$$</span> listToMaybe <span class="op">$$</span> <span class="fu">readInt</span> <span class="dv">2</span> (<span class="op">\</span>c <span class="ot">-&gt;</span> c <span class="op">==</span> <span class="ch">&#39;0&#39;</span> <span class="op">||</span> c <span class="op">==</span> <span class="ch">&#39;1&#39;</span>) <span class="fu">digitToInt</span> binary</span>
 <span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>      <span class="kw">in</span> (<span class="fu">not</span> <span class="op">$$</span> <span class="fu">null</span> bits) <span class="op">&amp;&amp;</span> <span class="fu">head</span> bits <span class="op">==</span> <span class="dt">I</span> <span class="op">==&gt;</span></span>
 <span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>         <span class="kw">if</span> r <span class="ot">`mod`</span> q <span class="op">==</span> <span class="dv">0</span></span>
 <span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>         <span class="kw">then</span> isAccepted a binary</span>

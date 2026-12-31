@@ -22,6 +22,9 @@
   <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
   <link href="/css/syntax.css" rel="stylesheet" media="screen">
   <link href="/css/style.css" rel="stylesheet" media="screen">
+  <link rel="preconnect" href="https://platform.twitter.com" crossorigin>
+  <link rel="preconnect" href="https://syndication.cdn.twitter.com" crossorigin>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   
 
 
@@ -109,7 +112,6 @@
       <div class="g-plusone" data-size="standard" data-count="true"></div>
       </li><li>
       <a href="//twitter.com/share" class="twitter-share-button" data-via="mr_konn" data-lang="ja">ツイート</a>
-      <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
       </li><li id="hatena-star">
       </li></ul>
     </div>
@@ -198,10 +200,10 @@ Haskell の FFI
 がちゃんと機能するような前処理を行っています。その後、<code>nsLog</code>
 を呼んでログを出力してめでたしめでたしという訳です。</p>
 <p>では、これで動くかどうか実際にコンパイル&amp;実行してみましょう。<code>hello.hs</code>などという名前で保存されているとすると、これをコンパイルするには、次のようにします：</p>
-<div class="sourceCode" id="cb2"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ghc <span class="at">-c</span> hello.hs</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cc <span class="at">-fobjc-arc</span> <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/include <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/../../includes <span class="at">-c</span> <span class="at">-o</span> hello_objc.o hello_objc.m</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ghc <span class="at">-o</span> hello hello.o hello_objc.o <span class="at">-package</span> language-c-quote <span class="at">-package</span> language-c-inline <span class="at">-framework</span> Foundation </span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ./hello</span>
+<div class="sourceCode" id="cb2"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> ghc <span class="at">-c</span> hello.hs</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> cc <span class="at">-fobjc-arc</span> <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/include <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/../../includes <span class="at">-c</span> <span class="at">-o</span> hello_objc.o hello_objc.m</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> ghc <span class="at">-o</span> hello hello.o hello_objc.o <span class="at">-package</span> language-c-quote <span class="at">-package</span> language-c-inline <span class="at">-framework</span> Foundation </span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> ./hello</span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="ex">2014-12-13</span> 00:00:00.000 hello<span class="pp">[</span><span class="st">88135:507</span><span class="pp">]</span> Hello, from Haskell-Cocoa!</span></code></pre></div>
 <p>気をつけるべき所は、まずは普段通りに <code>ghc (--make)</code>
 を呼ぶの<strong>ではなく</strong>、<code>ghc -c</code>を呼んでオブジェクトファイルを生成するに留めておくことです。これは、最初に<code>ghc</code>を呼んだ段階では未だ
@@ -403,13 +405,13 @@ Haskell関数を呼び出していると思えばよいです。</p>
 <section id="アプリケーションバンドルの作成" class="level3">
 <h4>アプリケーションバンドルの作成</h4>
 <p>では、アプリケーションバンドルを作成しましょう。まず、<code>Main.hs</code>を今まで通りコンパイルします：</p>
-<div class="sourceCode" id="cb12"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ghc <span class="at">-c</span> Main.hs</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cc <span class="at">-fobjc-arc</span> <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/include <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/../../includes   <span class="at">-c</span> <span class="at">-o</span> Main_objc.o Main_objc.m</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> ghc <span class="at">-o</span> CurrencyConverter Main.o Main_objc.o <span class="at">-package</span> language-c-quote <span class="at">-package</span> language-c-inline <span class="at">-framework</span> Cocoa</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> ghc <span class="at">-c</span> Main.hs</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> cc <span class="at">-fobjc-arc</span> <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/include <span class="at">-I</span>/Library/Frameworks/GHC.framework/Versions/7.8.3-x86_64/usr/lib/ghc-7.8.3/../../includes   <span class="at">-c</span> <span class="at">-o</span> Main_objc.o Main_objc.m</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> ghc <span class="at">-o</span> CurrencyConverter Main.o Main_objc.o <span class="at">-package</span> language-c-quote <span class="at">-package</span> language-c-inline <span class="at">-framework</span> Cocoa</span></code></pre></div>
 <p>問題なくコンパイルできていれば、<code>CurrencyConverter</code>バイナリが出来ている筈です。そこで、これを一番最初にXcodeで作成しておいた
 <code>CurrencyConverter.app</code>
 のしかるべき場所にコピーします（<code>CurrencyConverter.app</code>は同じディレクトリに配置されていると仮定します）：</p>
-<div class="sourceCode" id="cb13"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cp CurrencyConverter CurrencyConverter.app/Contents/MacOS/CurrencyConverter</span></code></pre></div>
+<div class="sourceCode" id="cb13"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> cp CurrencyConverter CurrencyConverter.app/Contents/MacOS/CurrencyConverter</span></code></pre></div>
 <p>これで完了です！早速起動してみましょう：</p>
 <p><img src="../imgs/currency-01-running.jpg"></p>
 <p>値を入力して、<code>Convert</code>ボタンを押せば、ちゃんと期待通りの動作をすることが確認できました。やったね！</p>
@@ -654,7 +656,7 @@ objc_implementation [<span class="dt">Typed</span> <span class="ch">&#39;changed
 
 objc_emit</code></pre>
 <p>コンパイルしてみます。</p>
-<div class="sourceCode" id="cb29"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> runhaskell ./Builder.hs</span></code></pre></div>
+<div class="sourceCode" id="cb29"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> runhaskell ./Builder.hs</span></code></pre></div>
 <p>簡単！起動してみると、まあ単に何も起きないウィンドウ一枚だけのアプリになってます。それでもConsole.appでログを見てみると、入力するたびに
 <code>controlTextDidChange:</code>
 のログが残っていることがわかるでしょう。</p>
@@ -675,7 +677,7 @@ objc_emit</code></pre>
 <span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a>newSession app <span class="ot">=</span> sync <span class="op">$</span> <span class="kw">do</span></span>
 <span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a>  (dolBh, dolL) <span class="ot">&lt;-</span> newBehaviour <span class="dv">0</span></span>
 <span id="cb30-11"><a href="#cb30-11" aria-hidden="true" tabindex="-1"></a>  (ratBh, ratL) <span class="ot">&lt;-</span> newBehaviour <span class="dv">0</span></span>
-<span id="cb30-12"><a href="#cb30-12" aria-hidden="true" tabindex="-1"></a>  _ <span class="ot">&lt;-</span> listen (value <span class="op">$</span> (<span class="op">*</span>) <span class="op">&lt;$&gt;</span> dolBh <span class="op">&lt;*&gt;</span> ratBh) <span class="op">$</span> \val <span class="ot">-&gt;</span></span>
+<span id="cb30-12"><a href="#cb30-12" aria-hidden="true" tabindex="-1"></a>  _ <span class="ot">&lt;-</span> listen (value <span class="op">$</span> (<span class="op">*</span>) <span class="op">&lt;$&gt;</span> dolBh <span class="op">&lt;*&gt;</span> ratBh) <span class="op">$</span> <span class="op">\</span>val <span class="ot">-&gt;</span></span>
 <span id="cb30-13"><a href="#cb30-13" aria-hidden="true" tabindex="-1"></a>    app <span class="op">#</span> resultField <span class="op">#.</span> setIntValue (<span class="fu">floor</span> val)</span>
 <span id="cb30-14"><a href="#cb30-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">return</span> <span class="op">$</span> <span class="dt">Session</span> (sync <span class="op">.</span> dolL <span class="op">.</span> <span class="fu">fromIntegral</span>) (sync <span class="op">.</span> ratL) app</span></code></pre></div>
 <p>まず、内部状態を表す<code class="sourceCode haskell"><span class="dt">Session</span></code>型はドル欄とレート欄の変化を通知する関数<code>pushDollars</code>および<code>pushRate</code>、そして現在走っている<code>AppDelegate</code>の三つ組として定義しています。フィールド内容の変更が通知されたら、これらの関数を通してFRPエンジン側に変更を伝達する訳です。</p>
@@ -766,7 +768,7 @@ objc_emit</code></pre>
 <span id="cb34-4"><a href="#cb34-4" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
 <p>以上で完成です（<a href="https://github.com/konn/objc-tutor/blob/master/CurrencyConverter-02/src/AppDelegate.hs">完成したコード</a>）。</p>
 <p>あとはさっき作っておいた<code>Builder.hs</code>を使ってコンパイルすれば良いだけですね：</p>
-<div class="sourceCode" id="cb35"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> runhaskell Builer.hs clean <span class="kw">&amp;&amp;</span> <span class="ex">runhaskell</span> Builder.hs</span></code></pre></div>
+<div class="sourceCode" id="cb35"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> runhaskell Builer.hs clean <span class="kw">&amp;&amp;</span> <span class="ex">runhaskell</span> Builder.hs</span></code></pre></div>
 <p>起動すれば、望む通りの挙動をするようになっています！やりました！</p>
 <p><img src="../imgs/currency-converter-demo.gif"></p>
 </section>
@@ -785,13 +787,13 @@ objc_emit</code></pre>
 <span id="cb36-7"><a href="#cb36-7" aria-hidden="true" tabindex="-1"></a><span class="ot">nsArrToListOfStrings ::</span> <span class="dt">NSArray</span> <span class="ot">-&gt;</span> <span class="dt">IO</span> [<span class="dt">String</span>]</span>
 <span id="cb36-8"><a href="#cb36-8" aria-hidden="true" tabindex="-1"></a>nsArrToListOfStrings arr <span class="ot">=</span> <span class="kw">do</span></span>
 <span id="cb36-9"><a href="#cb36-9" aria-hidden="true" tabindex="-1"></a>  len <span class="ot">&lt;-</span> <span class="op">$</span>(objc [&#39;arr <span class="op">:&gt;</span> <span class="dt">Class</span> &#39;<span class="dt">&#39;NSArray</span>] <span class="op">$</span> &#39;<span class="dt">&#39;Int</span> <span class="op">&lt;:</span> [cexp| [arr count] |])</span>
-<span id="cb36-10"><a href="#cb36-10" aria-hidden="true" tabindex="-1"></a>  forM [<span class="dv">0</span><span class="op">..</span>len <span class="op">-</span><span class="dv">1</span>] <span class="op">$</span> \ i <span class="ot">-&gt;</span></span>
+<span id="cb36-10"><a href="#cb36-10" aria-hidden="true" tabindex="-1"></a>  forM [<span class="dv">0</span><span class="op">..</span>len <span class="op">-</span><span class="dv">1</span>] <span class="op">$</span> <span class="op">\</span> i <span class="ot">-&gt;</span></span>
 <span id="cb36-11"><a href="#cb36-11" aria-hidden="true" tabindex="-1"></a>    <span class="op">$</span>(objc [&#39;arr <span class="op">:&gt;</span> <span class="dt">Class</span> &#39;<span class="dt">&#39;NSArray</span>, &#39;i <span class="op">:&gt;</span> &#39;<span class="dt">&#39;Int</span>] <span class="op">$</span> &#39;<span class="dt">&#39;String</span> <span class="op">&lt;:</span> [cexp| [arr objectAtIndex: i] |])</span>
 <span id="cb36-12"><a href="#cb36-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb36-13"><a href="#cb36-13" aria-hidden="true" tabindex="-1"></a><span class="ot">listOfStringsToNSArr ::</span> [<span class="dt">String</span>] <span class="ot">-&gt;</span> <span class="dt">IO</span> <span class="dt">NSArray</span></span>
 <span id="cb36-14"><a href="#cb36-14" aria-hidden="true" tabindex="-1"></a>listOfStringsToNSArr strs <span class="ot">=</span> <span class="kw">do</span></span>
 <span id="cb36-15"><a href="#cb36-15" aria-hidden="true" tabindex="-1"></a>  marr <span class="ot">&lt;-</span> <span class="op">$</span>(objc [] <span class="op">$</span> <span class="dt">Class</span> &#39;<span class="dt">&#39;NSMutableArray</span> <span class="op">&lt;:</span> [cexp| [NSMutableArray array] |])</span>
-<span id="cb36-16"><a href="#cb36-16" aria-hidden="true" tabindex="-1"></a>  forM_ strs <span class="op">$</span> \str <span class="ot">-&gt;</span></span>
+<span id="cb36-16"><a href="#cb36-16" aria-hidden="true" tabindex="-1"></a>  forM_ strs <span class="op">$</span> <span class="op">\</span>str <span class="ot">-&gt;</span></span>
 <span id="cb36-17"><a href="#cb36-17" aria-hidden="true" tabindex="-1"></a>    <span class="op">$</span>(objc [&#39;marr <span class="op">:&gt;</span> <span class="dt">Class</span> &#39;<span class="dt">&#39;NSMutableArray</span>, &#39;str <span class="op">:&gt;</span> &#39;<span class="dt">&#39;String</span>] <span class="op">$</span></span>
 <span id="cb36-18"><a href="#cb36-18" aria-hidden="true" tabindex="-1"></a>      void [cexp| [marr addObject: str] |])</span>
 <span id="cb36-19"><a href="#cb36-19" aria-hidden="true" tabindex="-1"></a>  <span class="op">$</span>(objc [&#39;marr <span class="op">:&gt;</span> <span class="dt">Class</span> &#39;<span class="dt">&#39;NSMutableArray</span>] <span class="op">$</span></span>

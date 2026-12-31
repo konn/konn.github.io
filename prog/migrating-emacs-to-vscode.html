@@ -22,6 +22,9 @@
   <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
   <link href="/css/syntax.css" rel="stylesheet" media="screen">
   <link href="/css/style.css" rel="stylesheet" media="screen">
+  <link rel="preconnect" href="https://platform.twitter.com" crossorigin>
+  <link rel="preconnect" href="https://syndication.cdn.twitter.com" crossorigin>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   
 
 
@@ -109,7 +112,6 @@
       <div class="g-plusone" data-size="standard" data-count="true"></div>
       </li><li>
       <a href="//twitter.com/share" class="twitter-share-button" data-via="mr_konn" data-lang="ja">ツイート</a>
-      <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
       </li><li id="hatena-star">
       </li></ul>
     </div>
@@ -210,10 +212,10 @@ Haskero。これもなかなかマウスオーバーでドキュメント表示�
 これはローカルの DB だけあればいいだろうと思っていたら、どうも global な
 DB も必要だったらしい。
 なので、以下を実行すればマウスオーバーは出来るようになる：</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> hoogle generate</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> cd path/to/project</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> stack haddock <span class="at">--keep-going</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> stack hoogle generate</span></code></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> hoogle generate</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> cd path/to/project</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> stack haddock <span class="at">--keep-going</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> stack hoogle generate</span></code></pre></div>
 <p>多分最後の三行はローカルの DB 要らねと思ったら実行する必要はない。
 実にはこの工程を試したあとに Haskell Language Server
 のマウスオーバーも試していて、その上でタイムアウトしている。</p>
@@ -290,8 +292,8 @@ ELisp 関数を呼び出しやる必要があったのだが、VSCode
 では専用の構文が用意されており、 <code class="vscode">${1|foo,bar,buz|}</code> とすればよく大変楽だった。</p>
 <p>取り敢えず、可能な限り選択肢からの変換やプレースホルダの変換の面倒を見つつ、内部で任意コードを呼びだしているっぽいスニペットが来たら、標準出力で警告をするようにしている。
 使い方としては、</p>
-<div class="sourceCode" id="cb4"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> mkdir <span class="at">-p</span> path/to/output</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> crates ~/.emacs/share/snippets path/to/output</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode zsh"><code class="sourceCode zsh"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> mkdir <span class="at">-p</span> path/to/output</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">$</span> crates ~/.emacs/share/snippets path/to/output</span></code></pre></div>
 <p>とすれば、言語ごとに <code>haskell.json</code>
 のような形でまとめられたスニペット定義が出来上がるので、上の警告を参考に書き換えつつ、macOS
 なら <code>$HOME/Library/Application Support/Code/User/snippets</code>

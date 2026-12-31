@@ -8,7 +8,583 @@
         <name>Hiromi ISHII</name>
         <email>konn.jinro_at_gmail.com</email>
     </author>
-    <updated>2026-06-24T20:44:00+09:00</updated>
+    <updated>2026-12-31T22:43:30+09:00</updated>
+    <entry>
+      <title>2026年を振り返る</title>
+      <link href="https://konn-san.com/articles/2026-12-31-recap.html" />
+      <id>https://konn-san.com/articles/2026-12-31-recap.html</id>
+      <published>2026-12-31T22:43:30+09:00</published>
+      <updated>2026-12-31T22:43:30+09:00</updated>
+      <summary type="html"><![CDATA[<section id="年を振り返る" class="level1">
+<h2>2026年を振り返る</h2>
+<p>普段こういうことはあんまり書かないんですが、なんか気持ちになったので2026年を振り返ろうと思います。
+なんか気持ちになったので、これを書き始めたのは大晦日の21時です。気分屋すぎる。</p>
+<section id="マダミス四作目がでました" class="level2">
+<h3>マダミス四作目がでました</h3>
+<p>サークル時代の仲間と同人団体で作っているマーダーミステリーの四作目が出ました：</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<blockquote class="blockquote">
+<p>1990年代のある日、Ｑ県の沖合に浮かぶ小さな島から、一人の少女が姿を消した。</p>
+<p>少女の名前は日向かえで。島の断崖絶壁の下で、靴と衣服だけが見つかった。島の中心にいた彼女の突然の失踪に、人々は困惑し、悲しんだ。しかし、廃村に伴うＱ県本土への全島移住を半年後に控え、事件は慌しさの中に呑まれ忘れ去られていった。
+〈あの懐しい島で、日向かえでさんを偲びませんか？〉──それから十五年。それでも日向かえでを忘れ得なかった人々のもとに、一通の招待状が届いた。かつての母校を中心に、今や無人島となったあの島で一日を過ごし、少女を偲ぼうという会らしかった。六人はそれぞれの想いを抱え、十五年ぶりに島へと足を踏み入れる。</p>
+</blockquote>
+<p>というお話です。プレイヤー5人＋GM
+1人用。もっと前だと思ってたんですが、2月に出たので今年の作品でした。</p>
+<p>まあこれはいろいろ趣向を詰め込んで、それなりに面白いものができたと思っているんですが、いかんせん全然売れていないので、よかったら買ってあげてください。
+エンディングシナリオ集を作ろうという話がそういえばあったんですが、もう半年ぐらい放置しているので、何とかしなくては……。</p>
+<p>よかったら他の作品も買ってやってください。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>1作目『天狼館』は今でもときどき遊んでくれる人がいるみたい。割と王道のマダミスだと思います。
+2作目は人が死なない手軽に遊べる感じ。3作目はちょっとギミックがあります。いずれもリモートで遊べるやつなのでぜひ。</p>
+</section>
+<section id="担当プロダクトの大規模刷新が完了したりプログラミング言語意味論勉強会をしたりした" class="level2">
+<h3>担当プロダクトの大規模刷新が完了したりプログラミング言語意味論勉強会をしたりした</h3>
+<p>会社で提供している JijModeling という数理最適化向けのPython
+EDSLがありまして、転職半年後くらいからのこれを一端のプログラミング言語にしてバージョン2を出すというのが私の仕事になってました。
+これが一段落してめでたく 2.0.0 が出たのが今年の2月でしたね。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>この辺りのv2への移行を始めたのは去年の中頃ぐらいだったので、全体通しての設計とMVPぐらいのところまでは私が手で書いたものの、途中からClaudeやCodexが非常に頭がよくなってきたので、あとの機能開発とかは徐々に徐々にLLMに奪われていって、気付いたらもう1年ぐらい自分の手では業務コードを書いてないなという状態です。
+この辺りの裏話は、会社のPodcastが今年の夏頃から再開して、そちらでいろいろ話しているので、よかったらお聞きください。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      <div class="col-md-10 col-12 align-self-center embed-item my-2">
+  
+</div>
+
+    </div>
+
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      <div class="col-md-10 col-12 align-self-center embed-item my-2">
+  
+</div>
+
+    </div>
+
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      <div class="col-md-10 col-12 align-self-center embed-item my-2">
+  
+</div>
+
+    </div>
+
+<p>あと、弊社は量子と数理最適化を中心とした会社なんですが、量子寄りのR&amp;Dチームは物理あるいは量子情報出身の人が多くて、プログラミング言語理論みたいなところに詳しい人がいませんでした。
+そのあたり今後いろいろな研究集会とかに出ていく上で、プログラミング言語をやっている人たちと話ができた方がいいよねということで、社内でプログラミング言語理論の勉強会を、今年転職してきてくれたKoryさんと一緒に講師を務める形で、集中講義形式でやったりしました。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>この辺の裏話も会社のPodcastで話してます：</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      <div class="col-md-10 col-12 align-self-center embed-item my-2">
+  
+</div>
+
+    </div>
+
+<p>この間に JijModeling
+のウェビナーシリーズの講師なんかも新しい挑戦としてやったりしていて、割と会社周りでの露出が多い1年だったなと思います。</p>
+</section>
+<section id="沖縄とパラセーリング" class="level2">
+<h3>沖縄とパラセーリング</h3>
+<p>沖縄で会社の合宿がありまして、10月くらいだったんですが、まだ全然ハイビスカスが炉端に咲いていてびっくりした。あと空港はちいかわのシーサー一色でしたね。
+ちょうど流れ星のエピソードが連載されているタイミングだったので、かなりタイムリーだった。</p>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2110223341399486535?LW=BoeYlFkfNCfdgqSO8j0&amp;s=20"></a>
+</blockquote>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2110218685193605542?Ki=HVAKpBJc73tWEekX3qI&amp;s=20"></a>
+</blockquote>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2110210138640699573?R5=ZloxYUS4OtwCTy5zElo&amp;s=20"></a>
+</blockquote>
+<p>あと帰りに行ったパラセーリングがかなり最高でした。肖像権の兼ね合いとビデオしかないので写真は割愛します。</p>
+</section>
+<section id="研究集会や技術イベント" class="level2">
+<h3>研究集会や技術イベント</h3>
+<p>会社での内容を学術的にまとめたり、誘っていただいた共同研究の結果が出版されたりで、今年は割といろいろな研究集会にお邪魔しました。
+まずは何といっても、松下さんに誘っていただいた、HaskellにRustの所有権を入れるというPure
+Borrowの研究でしょう：</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>理論面は松下さんが作って、それに基づいて私が実装するという住み分けでした。
+理論的にも実用的にもかなり面白いものになっていると思うので、よかったら触ってやってください。これでかなりHaskellはRustに近づけたんじゃないかなと思ってます。
+今後もいろいろ強化していく予定なので、ぜひ見守ってやってください。</p>
+<p>プロジェクトが開始したのがちょうどLLMの興隆期の直前で、会社のコードは急速にLLM
+assistedに移行していったタイミングだったので、もしかしたら私が素手でまとまったコードを書いたのは、これが最後かもしれない。
+最近の変更も、大まかな方針を与えて、細かいところはLLMにもやらせてしまっていますね。手綱を握るのは人間だという気持ちでやっているが、なかなか全てに目を通すのも大変で、まあ誇りを捨てずにやっていこうと思います。</p>
+<p>上のPodcastでも話してますが、制約検出周りは最近になってプログラム最適化などでも応用され始めている
+e-graph という技術を使ってやっているので、去年に引き続き PLDI
+の併設会議の EGRAPHS でも発表をしてきました。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>今年のPLDIはアメリカの Boulder
+というロッキー山脈の麓の街で行われていて、この街は高地トレーニングの聖地でもある標高が高いところで、私は高山病と時差ボケのダブルパンチで割と一週間かなりしんどかったですが、かなり得るものも多くてよかったです。
+EGRAPHS や PLDI
+本会議以外にもいろいろ興味のある併設集会にも出ていたんですが、その中で
+Choreographic Programming
+という分散プログラミングのパラダイムの併設会議があって、面白そうだったので出てみたら、なんと昔
+Oleg さんに誘っていただいてやった freer monad
+のかなりいい応用の話がキーノートで出ていて、まさかこんなところで昔の自分の研究の応用に出くわすとは思わなかったので、かなり嬉しかったです。</p>
+<p>これ以外にも、今年は国内の研究集会にちょくちょくお邪魔していて、業務ではたとえば
+JijModeling のプログラミング言語的側面を3月に香川であった <a href="https://jssst-ppl.org/workshop/2026/">PPL 2026</a>
+でお話ししたりしました。</p>
+<script async class="docswell-embed" src="https://www.docswell.com/assets/libs/docswell-embed/docswell-embed.min.js"></script>
+<div class="docswell-link">
+<a href="https://www.docswell.com/s/Jij_Inc/ZY8NM9-2026-03-09-165831">数理最適化向け埋め込み型領域特化言語
+JijModeling 2 におけるプログラミング言語理論の応用について by <span class="citation"><a href="#ref-Jij_Inc" role="doc-biblioref"> [<strong>Jij_Inc?</strong>]</a></span></a>
+</div>
+<p>ただ、この日は一番最初の発表の予定だったんですが、当日飛行機が3、4時間ほど遅れ、完全に間に合わなくなり、一番最初の講演のはずが当日一番最後の枠に回していただくということになりました。皆様にはご迷惑をおかけしました……。うどんおいしかった。</p>
+<p>あとは今年ははじめて <a href="https://sites.google.com/view/slacs-2026/">SLACS</a> と <a href="https://auto-res.github.io/tpp2026/ja/">TPP</a>に参加しました。
+久々にロジックまわりの研究に触れて再び血が滾るものがありますね。SLACSは聴き専でしたが、TPPでは個人的に創っていた
+Praxis という定理証明支援系について発表させてもらいました。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      <div class="col-md-10 col-12 align-self-center embed-item pdf-slide-wrap my-3">
+  <link rel="stylesheet" href="/css/pdf-slide-viewer.css">
+  <div class="pdf-slide-viewer" tabindex="0" role="region" aria-label="Praxis-Prover-TPP26.pdf">
+    <div class="pdf-slide-stage">
+      <canvas class="pdf-slide-canvas"></canvas>
+      <div class="pdf-slide-status"><i class="fa fa-spinner fa-spin" aria-hidden="true"></i> 読み込み中...</div>
+      <button type="button" class="pdf-slide-hit pdf-slide-hit-prev" aria-label="前のスライド" disabled><span class="pdf-slide-arrow"><i class="fa fa-chevron-left" aria-hidden="true"></i></span></button>
+      <button type="button" class="pdf-slide-hit pdf-slide-hit-next" aria-label="次のスライド" disabled><span class="pdf-slide-arrow"><i class="fa fa-chevron-right" aria-hidden="true"></i></span></button>
+    </div>
+    <div class="pdf-slide-controls">
+      <button type="button" class="pdf-slide-btn pdf-slide-prev" aria-label="前のスライド" disabled><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
+      <span class="pdf-slide-page">- / -</span>
+      <button type="button" class="pdf-slide-btn pdf-slide-next" aria-label="次のスライド" disabled><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+      <input type="range" class="pdf-slide-range" min="1" max="1" value="1" aria-label="スライド位置">
+      <button type="button" class="pdf-slide-btn pdf-slide-fullscreen" title="フルスクリーン (F)" aria-label="フルスクリーン"><i class="fa fa-expand" aria-hidden="true"></i></button>
+      <a class="pdf-slide-btn" href="/t/Praxis-Prover-TPP26.pdf" target="_blank" rel="noopener noreferrer" title="新しいタブで開く" aria-label="新しいタブで開く"><i class="fa fa-external-link" aria-hidden="true"></i></a>
+      <a class="pdf-slide-btn" href="/t/Praxis-Prover-TPP26.pdf" download title="PDF をダウンロード" aria-label="PDF をダウンロード"><i class="fa fa-download" aria-hidden="true"></i></a>
+    </div>
+    <div class="pdf-slide-caption">
+      <span class="pdf-slide-title"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>Praxis-Prover-TPP26.pdf</span>
+    </div>
+  </div>
+  <script type="module" src="/js/pdf-slide-viewer.js"></script>
+</div>
+
+    </div>
+
+<p>これは、「数理論理学、とくに超数学的な議論をするなら、PRAみたいな弱いメタ理論を使うべきでは？」という発想で作ったやつで、AgdaとHaskellのあいのこみたいな表層構文を採用しつつ、最終的に全部PRAで解釈されるというやつです。
+他の方も似たような事を別のアプローチでできないか考えていたようで、一人じゃなかったんだ……！と嬉しくなりました。</p>
+<p>去年はPPLとPLDIくらいでしたが、ここに来て急にアカデミック寄りの波が来ているので、来年もいろいろ研究集会に顔を出せるといいなと思います。</p>
+<p>技術イベントだと、今年も関数型祭りに参加しまして、過剰に忌避されているunsafeとの向き合い方について講演するなどしてきました。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      <div class="col-md-10 col-12 align-self-center embed-item pdf-slide-wrap my-3">
+  <link rel="stylesheet" href="/css/pdf-slide-viewer.css">
+  <div class="pdf-slide-viewer" tabindex="0" role="region" aria-label="real-programmer-uses-unsafe-fp2026.pdf">
+    <div class="pdf-slide-stage">
+      <canvas class="pdf-slide-canvas"></canvas>
+      <div class="pdf-slide-status"><i class="fa fa-spinner fa-spin" aria-hidden="true"></i> 読み込み中...</div>
+      <button type="button" class="pdf-slide-hit pdf-slide-hit-prev" aria-label="前のスライド" disabled><span class="pdf-slide-arrow"><i class="fa fa-chevron-left" aria-hidden="true"></i></span></button>
+      <button type="button" class="pdf-slide-hit pdf-slide-hit-next" aria-label="次のスライド" disabled><span class="pdf-slide-arrow"><i class="fa fa-chevron-right" aria-hidden="true"></i></span></button>
+    </div>
+    <div class="pdf-slide-controls">
+      <button type="button" class="pdf-slide-btn pdf-slide-prev" aria-label="前のスライド" disabled><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
+      <span class="pdf-slide-page">- / -</span>
+      <button type="button" class="pdf-slide-btn pdf-slide-next" aria-label="次のスライド" disabled><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+      <input type="range" class="pdf-slide-range" min="1" max="1" value="1" aria-label="スライド位置">
+      <button type="button" class="pdf-slide-btn pdf-slide-fullscreen" title="フルスクリーン (F)" aria-label="フルスクリーン"><i class="fa fa-expand" aria-hidden="true"></i></button>
+      <a class="pdf-slide-btn" href="/t/real-programmer-uses-unsafe-fp2026.pdf" target="_blank" rel="noopener noreferrer" title="新しいタブで開く" aria-label="新しいタブで開く"><i class="fa fa-external-link" aria-hidden="true"></i></a>
+      <a class="pdf-slide-btn" href="/t/real-programmer-uses-unsafe-fp2026.pdf" download title="PDF をダウンロード" aria-label="PDF をダウンロード"><i class="fa fa-download" aria-hidden="true"></i></a>
+    </div>
+    <div class="pdf-slide-caption">
+      <span class="pdf-slide-title"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>real-programmer-uses-unsafe-fp2026.pdf</span>
+    </div>
+  </div>
+  <script type="module" src="/js/pdf-slide-viewer.js"></script>
+</div>
+
+    </div>
+
+<p>来年も Linear Haskell や Pure Borrow
+周りの話などできるといいですね。他にも今いろいろと用意しているものがあるので、そのあたりの話になるかもしれない。プロポーザルは複数出してますが、なかなかLinear
+Haskellの話が採択されないので、そろそろ1回ちゃんと話をしたいところです。</p>
+<p>特に今年の後半以降のやつは、書いたものを LLM
+に食わせて改善点を洗い出してみたり、あるいは最近社内で書かせている論文なんかでは一旦現状をまとめさせてみたり、というのを
+LLM にやらせてみたりしているわけですが。 Gemini Neon が Claude や
+ChatGPT
+に比べかなりて日本語がうまいなという感覚があるとはいえ、割と深く使ってみると、それでも全体のストーリーを語るのはまだ
+LLM
+には全然できていなくて、ちゃんとした文章を書くには依然として人間の手が必要なんだなという感じ。
+来年あたりには全然事情が変わってたりするんでしょうか。</p>
+</section>
+<section id="運転免許をとった" class="level2">
+<h3>運転免許をとった</h3>
+<p>運転免許を取りました。</p>
+<p>今までなんとなく取らないでいていたんですが、いろいろ思うところがあり、8月ぐらいから教習所に通って、12月14日に免許が交付されました。
+やったぜ。特に車を所有する予定とかは今のところないんですが、実家に帰った時ぐらいは運転できればいいなと思います。</p>
+<p>技能教習は仕事の合間にコツコツと通った感じですが、学科教習はなんとオンラインで受けることができたので、そこは非常に楽でした。
+ただ、このオンライン学科教習というのが、50分のうち半分は教習所の教官の方の講義で、残り半分が業者の用意した動画教材みたいな感じだったんですが、この動画教材がなかなかちょっと平成のテレビバラエティのよくないところを凝集したようなノリで、割と見ているのがしんどかった……。
+一定時間以上カメラから目をそらすとアウトになるので、その間、目をつぶっているというわけにもいかなくて、なかなか辛かったです。まさか令和も8年になって、「あいつ最近調子に乗ってるから色仕掛けドッキリしようぜ！」みたいな話が本寸法でなぜか合宿免許の講習で見せられるとは思わなかったし、劣化したホリケンみたいなキャラが出てきて、当然ながらホリケンほど面白くもないので本当につらかった。そもそも、学科科目と実技科目は繋がりがあるので「この回から観てください」という指定があった一発目がそれだったので、続き物のキャラクターの関係性（なんてコーショーなもんではなかったが）を前提にされるのはキツい。別の回ではビリーズブートキャンプネタが出てきて、さすがにネタが古すぎると思ったし、そのオチが「これだからミリオタは」だったのも「令和って、人の趣味を笑うのっていいんでしたっけ……？」という気持ちになってしまった。シュシュごくとかNOBROCKTVを「敢えて」じゃなくて真正面から楽しんで観てる人がシナリオを書いてたんだと思う。
+それを除けばかなりスムーズに免許が取れたのでよかったです。まあ、スムーズといっても3回連続で仮免の見極めに落ちているんですが……。</p>
+</section>
+<section id="たくさん謎を解いた" class="level2">
+<h3>たくさん謎を解いた</h3>
+<p>最近割とサークル時代の友人とリアル脱出ゲームや謎解き、マダミスをやってみたりということをしてます。楽しい。
+あとは院生時代の友人と一緒にフリーレンのリアル脱出ゲームに行ってきたりしました。
+この中だと、ちょうど4日前の12月27日に参加したライブアクションマーダーミステリーの「鍵のかかったその先に」というイベントがめちゃくちゃ楽しかったです。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>ライブアクションマダミステリーというのは、実際に住宅街の中の一軒家を借り切って、その中で台本を渡されて、そのキャラになりきって再現パートを演じた後は、台本やハンドアウトを一切取り上げられた上で、後半の捜査パートではあやふやな記憶に頼りつつ捜査とディスカッションをするという、なかなか極まった感じの趣向の作品です。
+もともと演劇部出身なのもあり、今回は最初から最後まで演技の中にあることができたので、非常に楽しかったですね。普通、演劇は誰かに見てもらうために、二人芝居にせよ何人芝居にせよ一人芝居にせよ、どんな芝居にせよ稽古するわけですが、これはその時その場にいる人にしか見せない。
+それぞれのハイライトのシーンを感想戦の時にカメラで撮った動画で見られるという形で、もうそれ以外で外には出ないものなので、かなりその場にいる人たちと一緒に1回だけの演劇を作り上げるという形で、演劇部時代もインプロ、シアターゲームなどが好きだった私としては本当に楽しいイベントでした。
+ミステリー的にも「この趣向だとこのトリックがこんなに有効なんだな」とか、「まさかこの時にこんなことが起きていたなんて」みたいな驚きもあったりして、本当に満足度が高かったですね。</p>
+<p>今年はあと以下に行った：</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>色んな工作をして脱出するのが楽しかった。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>謎を解かないと買えないアパレル。ぼくわたのトレーナー買った。翌日家系を食いにいってシミがついてしまった……。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>実家帰るたびに親がフリーレンか薬屋を観ていたのだが、友人といくためにフリーレンをアニメで全部観ることになった。面白かった。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>スペランカー並みに死ぬ勇者を女神の加護で蘇らせて世界を救う。
+盤面を立体的に操作して進むのが面白かった。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>パズルつきのパフェといった感じ。長居してすいませんでした。</p>
+<p>うちでやった謎解き・TRPGとかはこれ：</p>
+  <div class="embed w-100 my-4 justify-content-center row py-0">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0FVD29H7V?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">失われた記憶と私と巡り廻る夜の歌</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0FVD29H7V</span>
+      </div>
+    </div>
+    <div class="amazon-card-badge" aria-hidden="true">
+      <i class="fa fa-amazon"></i>
+      <span>Amazon <i class="fa fa-external-link"></i></span>
+    </div>
+  </a>
+</div>
+
+  </div>
+
+<p>『失われた記憶と私と巡り廻る夜の歌』はLINEで別世界の人と通信するやつ。仕掛けが凝っていて面白かった。</p>
+  <div class="embed w-100 my-4 justify-content-center row py-0">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0GCCFNV4Y?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">湖畔のダイイングメッセージ</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0GCCFNV4Y</span>
+      </div>
+    </div>
+    <div class="amazon-card-badge" aria-hidden="true">
+      <i class="fa fa-amazon"></i>
+      <span>Amazon <i class="fa fa-external-link"></i></span>
+    </div>
+  </a>
+</div>
+
+  </div>
+
+<p>『湖畔のダイイングメッセージ』も面白かった。スコットランドの小さな村でダイイングメッセージの謎に迫るのだが、村人たちにも秘密があって……という王道ながらツイストが利いててよかったです。</p>
+  <div class="embed w-100 my-4 justify-content-center row py-0">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0HFQXSS9H?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">幸せの唄</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0HFQXSS9H</span>
+      </div>
+    </div>
+    <div class="amazon-card-badge" aria-hidden="true">
+      <i class="fa fa-amazon"></i>
+      <span>Amazon <i class="fa fa-external-link"></i></span>
+    </div>
+  </a>
+</div>
+
+  </div>
+
+</section>
+<section id="たくさん飯を喰った" class="level2">
+<h3>たくさん飯を喰った</h3>
+<p>あと飯で印象に残っているところでは、年末になってしまうけれども、せり鍋を食べたり、うなしゃぶというものを食べたり、めちゃくちゃ高いおかゆを食べたりしました。おいしかったです。</p>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2129587984844673200?P7=pGBcAC8v-KKT81S9qqM&amp;s=20"></a>
+</blockquote>
+<p>あっこれはせり鍋ではないですね。なぜかその〆として出て来た麻婆豆腐でした。せりの根ってレモングラスみたいな味してびっくりした。</p>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2133199189182128354?SJ=CJRyP7xl45eZnz_DJt0"></a>
+</blockquote>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2134175931401191905?AN=gS2dWGREL0Xbrsw7jaM"></a>
+</blockquote>
+<p>夏に三回くらいバーベキューもした。春に牡蠣鍋喰ったりもしましたね。最高でした。
+あとPLDIのバンケットで “Beef”
+を選んだらバイソン肉が出てきて、アメリカの別の州から来た人もびっくりしていた。</p>
+</section>
+<section id="健康" class="level2">
+<h3>健康</h3>
+<p>ちょうど12月に友人の結婚式があることが確定しているのに、去年の頭頃に別の友人の結婚式のために買ったスーツが入るか怪しくなっていたので、今年はかなり頑張って運動しました。Apple
+Watchも買った。
+FIREした友人がエアロバイクを送ってくれたので割とこまめにやっていましたが、友人の結婚式を大過なく終えてからは割とサボっていてあーあという感じです。
+でも買い物に行くのに隣町まで片道20分かけて歩いて行ったりしてるので、褒めてほしい！</p>
+<p>昨年の暮れから腰が痛かったんですが、筋膜ローラーなどを使っていて〜〜〜といいながらやったらそれなりに良くなりました。</p>
+  <div class="embed w-100 my-4 justify-content-center row py-0">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0FSC7XV6D?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/6176Ge6oX2L._AC_SX425_.jpg" alt="プリマソーレ ヨガマット 10mm 15mm 軽量 トレーニングマット" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">プリマソーレ ヨガマット 10mm 15mm 軽量 トレーニングマット</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0FSC7XV6D</span>
+      </div>
+    </div>
+  </a>
+</div>
+
+  </div>
+
+  <div class="embed w-100 my-4 justify-content-center row py-0">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0H4F3W3JB?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/710wb+92VTL._AC_SX425_.jpg" alt="フォームローラー ピラティス リフォーマー 筋膜リリースローラー【中実一体構造・耐荷重500kg】Anjeri ヨガポール トレーニング ストレッチ器具 スポーツ フィットネス 全身ケア 収納バッグ付き 男性・女性兼用" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">フォームローラー ピラティス リフォーマー 筋膜リリースローラー【中実一体構造・耐荷重500kg】Anjeri ヨガポール トレーニング ストレッチ器具 スポーツ フィットネス 全身ケア 収納バッグ付き 男性・女性兼用</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0H4F3W3JB</span>
+      </div>
+    </div>
+  </a>
+</div>
+
+  </div>
+
+<p>んですが、今度はいろいろ書き物だったりキーボードを打ったりが重なって、両腕が今かなり痛くなってしまっていて（こちらもだいぶ和らいだんですが）、それをなんとかしようと思って、最近は会社の経費でいいマイクを買って音声入力などしてしのいでいます。</p>
+  <div class="embed w-100 my-4 justify-content-center row py-0">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0GKNGX68S?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/51wjJNhOXqL._AC_SX425_.jpg" alt="DJI Mic Mini 2S（2 TX + 1 RX + 充電ケース） AIノイズキャンセリング" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">DJI Mic Mini 2S（2 TX + 1 RX + 充電ケース） AIノイズキャンセリング</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0GKNGX68S</span>
+      </div>
+    </div>
+  </a>
+</div>
+
+  </div>
+
+<p>そのうち原稿料など入る予定なので、いい加減、真剣に分離式キーボードなどを検討したいところです。</p>
+</section>
+<section id="スマートホームをやった" class="level2">
+<h3>スマートホームをやった</h3>
+<p>アイオーティーというやつ。Switch Botだの、HomePod miniだの、Nature
+Remoだのを買って、いろいろとやってみています。
+まあ今のところ安定稼働しているのは、部屋の電気の点け消しと、鍵のオートロックと解除ぐらいなんですが。
+これは実験で、そもそもはスピーカーが欲しいなと思ってApple信者なのでHomePod
+miniを買ったところから始まっていて、ついでに実験としてHaskellでFRPで書いたらこういうリアルタイムなIoT、スマートホームみたいなものは相性がいいんじゃないかと思って、色々Claudeとかに書かせてみたという感じです。
+最近の FRP
+がどういうものがあるのか知らなかったのをいろいろ調べさせて、イベントとビヘイビアのある古典的な
+FRP ではなくて、シグナルファンクションを基礎概念に据えた <a href="https://hackage.haskell.org/package/rhine">Rhine</a> という新手の
+FRP
+ライブラリがあると教えてもらったので、それを使って書かせてみています。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>ついでにルンバミニなんかも電気屋で見かけて良さそうだったのと、セールをやっていたので買って、今のところ床の掃除はかなり楽になりました。</p>
+<p>とはいえ、次またルンバを買うかというと微妙なところで、Apple の
+HomeKit
+との連携が激しく微妙であったり、1ヶ月半おきにマップを作り直さないと連携がバグってにっちもさっちもいかなくなるみたいなところがあって、かなりソフトウェアが終わっているという感じ……。皆様のおすすめのお掃除ロボがあれば募集中です。</p>
+</section>
+<section id="舞台やライブに当たった" class="level2">
+<h3>舞台やライブに当たった</h3>
+<p>今年は割といろんなお芝居を見に行くことができて、今年の頭は野田マップの『華氏マイナス320°』を北九州まで見に行ってきました。東京公園は外れたので……。</p>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2065358393263685992?SJ=SNeRji8Gyr0mQx-xcVc&amp;s=20"></a>
+</blockquote>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2065406173776687409?Yg=IlJF_KhDIpSeCJSxDFs&amp;s=20"></a>
+</blockquote>
+<p>野田秀樹のお家芸である現代社会の問題と別世界を言語と身体で接続する趣向は健在。非常にタイムリーな、今語られるべき物語だっと思う。とはいえ、野田秀樹ならもうちょっと言葉遊び周り、なんとかできたんではないかという気がしないでもない。
+私の感想では『<ruby><rb>野獣降臨</rb><rp>（</rp><rt>のけものきたりて</rt><rp>）</rp></ruby>』に触れていますが、本人のインタビューでは『ゼンダ城の虜』で、たしかにという感想。</p>
+<p>このときに、今福岡に住んでいる友人に会いに行くこともできたのでよかったですね。松本清張記念館や小倉城などを見ました。小倉城の建て替えか何かの支援者一覧の石碑に「現・小笠原家当主」などの肩書きつきで各界町名人が名を連ねる中、筆頭に肩書きなしで「細川護煕」とあり、たしかにこのレベルになると注釈は要らんか……となった。</p>
+<p>この辺り完全に予定の立て方をミスって、PLDI
+に行く飛行機が6月14日だったんですが、お芝居を見に行ったのが6月12日で、東京に帰ってくるのが6月13日。翌日そのままアメリカに飛ぶという意味の分からないフライトスケジュールになってしまった。
+去年の PLDI
+の時も関数型まつりの2日目の夕方に途中で中座して韓国に向かうみたいなことをしていたり、人工知能学会から帰ってきた翌々日が引っ越しの日だったり、割と意味のわからない予定の組み方をしてしまっていて、これは完全に私がその日が空いていれば
+OK
+といって予定を入れてしまって、前後の日程を見ていないのが悪い。来年は気をつけたいところです。</p>
+<p>あと、これもNODA MAPですが、THE BEE
+を念願の生で観ました。11月03日の文化の日。</p>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2117579083341242647"></a>
+</blockquote>
+<p>以前から野田主演版や阿部サダヲ主演版を録画で観てすごいのは知ってたんで絶対で名前で観たかったので、本当に観れてよかった。オペラグラスを忘れたのが悔まれる。
+原作・筒井康隆「毟りあい」。高橋一生演じる善良なサラリーマンが、川平慈英演じる脱獄犯に家族を人質に取られ、脱獄犯を説得してくれるように彼の妻（二階堂ふみ）に頼みにいったら、行き掛かり上その妻と息子（川平慈英・二役）を人質に取ることになってしまい……。二人の「立て籠り犯」を仲介する刑事役は、前回に引き続き河内大和。
+善良な次第にサイコパスに落ちていく高橋一生が本当に最高。後日、舞台上の怪我で高橋一生が降板することになってしまっていたので、その前に見られたのは本当に幸運でした。</p>
+<p>あとなんと、こたけ正義感の弁論の東京公演に当たりまして、生で観てきました。いやー、本当にすごかった。</p>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2128784334815637929?R5=i1e5zafFNnuwZ6lBYtQ&amp;s=20"></a>
+</blockquote>
+<blockquote class="twitter-tweet">
+<a href="https://twitter.com/mr_konn/status/2128828894514205180?P7=ZJQLv8IYMPcTF9JquNI&amp;s=20"></a>
+</blockquote>
+<p>まだ見てない人は、YouTubeで1月20日ぐらいまで無料公開されているんで、今すぐ引き返して観てください。</p>
+
+
+<p>YouTubeではカットされてますが、開演間際の注意のところが音声によるアナウンス形式ではなくて、画面上にタイプ音とともに文章が出てくるという形で、それでも笑いを取っていたので本当にすごかった。そこで文章越しに2階席・3階席の客いじりをして。
+こたけ正義感が時々やるロジハラ上司みたいな文体で笑いを取っていて、7,000人をこんな諸注意だけで笑いを取ってしまうのは本当にすごいなと思いました。
+内容も本当に圧巻というほかなく、ネタバレになってしまうので今すぐ動画を見てほしいところですが、先程挙げた野田秀樹の『華氏マイナス320°』ともかなり共鳴するテーマだったりして、やっぱり今あえてこのことを言わないといけないということが、複数のクリエイターの間から出てくるというところに、非常に考えさせられるものがありました。</p>
+<p>あと、来年の3月に1個応募していたお芝居のチケットが当たったんですが、よく見るとこれ出張から帰ってきたその日。予定されている京都の出張から帰ってきたその足で、新宿まで行かないといけないっぽくて、早速「何の学習もしとらんこいつ……」となった。場合によっては、出張の前日にも予定が入るかもしれず、前々日にも予定が入るかもしれないので、もしかしたらアホなのかもしれない。</p>
+</section>
+<section id="その他つくったりしたもの" class="level2">
+<h3>その他つくったりしたもの</h3>
+<p>さっき書いた社内勉強会のやつは <a href="https://sli.dev">Slidev</a>
+というのを使ったんですが、これアニメーションとか入れようとすると Vue.js
+だらけになってしまって、人間が編集するのが大変でした。
+なので、これを全部 Haskell + Miso + diagrams + FRP でやらせるようにした
+Slidenotes というのを作らせました。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>これはまだ実戦投入はしてないんですが、近々どこかで話す機会があれば、これでインタラクティブなスライドを作ろうと思います。</p>
+<p>あと、これはこの数日、暇つぶし用に中央銀行シミュレーターのゲームをClaudeに作らせました。これもHaskell製。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>変なゲームにしたかったので、ちょっと
+MMT（現代貨幣理論）の要素を入れています。 別に私自身は MMT
+の支持者というわけではないですが、このあたりを切り替えられて、市場の反応が変わるのを見られたら面白いかなと思ったので。
+いろいろツッコミを入れて作っているうちにそれなりに遊べるものになってきたので、よかったら暇つぶしにでもやってみてください。</p>
+<p>あとはこの辺を Claude とか Gemini に触らせてみて、Haskell
+周りの知識が全然ねえなと思ったので、エージェント向けの Haskell
+のスキルを作っておいたりもしています。</p>
+    <div class="embed w-100 my-4 justify-content-center row py-0">
+      
+
+
+    </div>
+
+<p>最近作ったのも Haskell
+で書かせてはいるけれども、ほとんどコードを見ずに使い勝手だけ見ているという感じですね。
+ぶっちゃけ Haskell で書いてる意味があるのかという気もするが、まあ
+Haskell のコードを世の中に増やしているということで。</p>
+</section>
+<section id="来年の抱負" class="level2">
+<h3>来年の抱負</h3>
+<p>抱負は豊富にありますが、来年のことを言うと鬼が笑うともいいます。
+笑顔で溢れる世界にしたいので、抱負を言っていきましょう。
+去年の抱負っぽいものは「アウトプットの年にする」というものだった気がするが、これは毎年言っている気がする。種類を問わなければそれなりにアウトプットはできたのではないでしょうか。</p>
+<p>来年の抱負は：</p>
+<ul>
+<li>エンタメ方向でのアウトプットを頑張る</li>
+<li>ミステリ全然読めてへんので読む</li>
+<li>ほどほど健康でいる</li>
+</ul>
+<p>の三本でいこうと思います。じゃん、けん、ぽん！</p>
+</section>
+</section>]]></summary>
+    </entry>
     <entry>
       <title>プロフィール</title>
       <link href="https://konn-san.com/profile.html" />
@@ -478,13 +1054,19 @@ PFI 社内セミナー『<b>Alloy Analyzer のこと</b>』（<a href="http://ww
 ただの湯ではなくて、百年前によいときいた BARTH
 を入れてやっています：</p>
   <div class="embed w-100 my-4 justify-content-center row py-0">
-    <div class="col-md-2 col-2 align-self-center embed-item">
-<div style="border: 1px solid" class="mx-auto">
-  <a href="https://www.amazon.co.jp/gp/product/B077H2PLK6?tag=konn06-22">
-    <img alt="asin:B077H2PLK6" src="https://images-fe.ssl-images-amazon.com/images/P/B077H2PLK6.09.jpg" width="100%">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B077H2PLK6?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/714RL3+B5xL._AC_SX425_.jpg" alt="BARTH 中性重炭酸 入浴剤 30錠 10回分 発汗 ギフト プレゼント 医薬部外品" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">BARTH 中性重炭酸 入浴剤 30錠 10回分 発汗 ギフト プレゼント 医薬部外品</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B077H2PLK6</span>
+      </div>
+    </div>
   </a>
-  <caption class="mx-auto"><a href="https://www.amazon.co.jp/gp/product/B077H2PLK6?tag=konn06-22">Amazonへ飛ぶ</a></caption>
-</div>
 </div>
 
   </div>
@@ -658,13 +1240,19 @@ GW明けから早々に引いてしまったので、9日間中断して1日だ�
 で測るので、目線が往き来し、タイムロスが発生してしまう。
 この状況を救ったのが HARIO のコーヒースケールでした。</p>
   <div class="embed w-100 my-4 justify-content-center row py-0">
-    <div class="col-md-2 col-2 align-self-center embed-item">
-<div style="border: 1px solid" class="mx-auto">
-  <a href="https://www.amazon.co.jp/gp/product/B08VRSZVN4?tag=konn06-22">
-    <img alt="asin:B08VRSZVN4" src="https://images-fe.ssl-images-amazon.com/images/P/B08VRSZVN4.09.jpg" width="100%">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B08VRSZVN4?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/41EvJWM0ZpL._AC_SX425_.jpg" alt="HARIO(ハリオ) V60ドリップスケール ブラック コーヒースケール 計量 プレゼント ギフト 贈り物 VSTN-2000B" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">HARIO(ハリオ) V60ドリップスケール ブラック コーヒースケール 計量 プレゼント ギフト 贈り物 VSTN-2000B</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B08VRSZVN4</span>
+      </div>
+    </div>
   </a>
-  <caption class="mx-auto"><a href="https://www.amazon.co.jp/gp/product/B08VRSZVN4?tag=konn06-22">Amazonへ飛ぶ</a></caption>
-</div>
 </div>
 
   </div>
@@ -712,13 +1300,19 @@ Elysium」が翻訳希望投票を始めた！日本はまだ5位！これ遊べ
 <p>去る2022年8月に遂に日本語訳が出たので、悪いことは言わないので是非買ってやってほしいというのが、よりにもよって2023年の新年早々に久々にこのサイトを更新した動機になる。新年明けましておめでとうございます。
 翻訳は、エイドリアン・マッキンティの〈刑事ダフィ〉シリーズなどを手掛ける武藤陽生氏が担当しており、しばしば難解と言われる本ゲームの膨大な英語を雰囲気そのままに見事に訳出されているので安心してほしい。</p>
   <div class="embed w-100 my-4 justify-content-center row py-0">
-    <div class="col-md-2 col-2 align-self-center embed-item">
-<div style="border: 1px solid" class="mx-auto">
-  <a href="https://www.amazon.co.jp/gp/product/4151833013?tag=konn06-22">
-    <img alt="asin:4151833013" src="https://images-fe.ssl-images-amazon.com/images/P/4151833013.09.jpg" width="100%">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/4151833013?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/71yuqLxe4VL._SY342_.jpg" alt="コールド・コールド・グラウンド (ハヤカワ・ミステリ文庫)" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">コールド・コールド・グラウンド (ハヤカワ・ミステリ文庫)</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: 4151833013</span>
+      </div>
+    </div>
   </a>
-  <caption class="mx-auto"><a href="https://www.amazon.co.jp/gp/product/4151833013?tag=konn06-22">Amazonへ飛ぶ</a></caption>
-</div>
 </div>
 
   </div>
@@ -754,25 +1348,37 @@ PC ゲームなので、マウスクリックができる Steam
     </div>
 
   <div class="embed w-100 my-4 justify-content-center row py-0">
-    <div class="col-md-2 col-2 align-self-center embed-item">
-<div style="border: 1px solid" class="mx-auto">
-  <a href="https://www.amazon.co.jp/gp/product/B0B3HSDFD7?tag=konn06-22">
-    <img alt="asin:B0B3HSDFD7" src="https://images-fe.ssl-images-amazon.com/images/P/B0B3HSDFD7.09.jpg" width="100%">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0B3HSDFD7?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/81Lh3LRAxQL._AC_SX342_.jpg" alt="【PS5】ディスコ エリジウム ザ ファイナル カット" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">【PS5】ディスコ エリジウム ザ ファイナル カット</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0B3HSDFD7</span>
+      </div>
+    </div>
   </a>
-  <caption class="mx-auto"><a href="https://www.amazon.co.jp/gp/product/B0B3HSDFD7?tag=konn06-22">Amazonへ飛ぶ</a></caption>
-</div>
 </div>
 
   </div>
 
   <div class="embed w-100 my-4 justify-content-center row py-0">
-    <div class="col-md-2 col-2 align-self-center embed-item">
-<div style="border: 1px solid" class="mx-auto">
-  <a href="https://www.amazon.co.jp/gp/product/B0B3D88SWX?tag=konn06-22">
-    <img alt="asin:B0B3D88SWX" src="https://images-fe.ssl-images-amazon.com/images/P/B0B3D88SWX.09.jpg" width="100%">
+    <div class="amazon-card-wrap embed-item">
+  <a class="amazon-card" href="https://www.amazon.co.jp/gp/product/B0B3D88SWX?tag=konn06-22" target="_blank" rel="noopener noreferrer">
+    <div class="amazon-card-thumb">
+      <img src="https://m.media-amazon.com/images/I/91erVxO6OeL._AC_SY445_.jpg" alt="ディスコ エリジウム ザ ファイナル カット -Switch" loading="lazy">
+    </div>
+    <div class="amazon-card-body">
+      <div class="amazon-card-title">ディスコ エリジウム ザ ファイナル カット -Switch</div>
+      <div class="amazon-card-meta">
+        <span class="amazon-card-domain"><i class="fa fa-amazon" aria-hidden="true"></i> amazon.co.jp</span>
+        <span class="amazon-card-asin">ASIN: B0B3D88SWX</span>
+      </div>
+    </div>
   </a>
-  <caption class="mx-auto"><a href="https://www.amazon.co.jp/gp/product/B0B3D88SWX?tag=konn06-22">Amazonへ飛ぶ</a></caption>
-</div>
 </div>
 
   </div>
@@ -1005,1034 +1611,6 @@ Source</a></li>
 <p>元となったレジュメは6部に及ぶかなり膨大な TeX であり、TikZ
 をふんだんに用いているため現時点ではHTML化が出来ていない。
 従って、当面は PDF のみの提供とさせて頂く。</p>
-</section>]]></summary>
-    </entry>
-    <entry>
-      <title>Boole値モデルと強制法</title>
-      <link href="https://konn-san.com/math/boolean-valued-model-and-forcing.html" />
-      <id>https://konn-san.com/math/boolean-valued-model-and-forcing.html</id>
-      <published>2022-06-11T18:00:00+09:00</published>
-      <updated>2022-06-11T18:00:00+09:00</updated>
-      <summary type="html"><![CDATA[<p>[<a href="/math/boolean-valued-model-and-forcing.pdf" onclick="ga(&#39;send&#39;, &#39;event&#39;, &#39;download&#39;, &#39;ac&#39;, &#39;/math/boolean-valued-model-and-forcing.pdf&#39;)">PDF版</a>
-]</p>
-<section id="強制法の基本的な考え方とboole値モデル" class="level1">
-<h2>強制法の基本的な考え方とBoole値モデル</h2>
-<p>直観的には，現在の集合の宇宙<span class="math inline">\(V\)</span>に新しい元<span class="math inline">\(G\)</span>を付加した，新たな宇宙<span class="math inline">\(V[G]\)</span>を得たい，というのが強制法のモチヴェーションです．
-しかし，そうはいっても集合の全体は既に<span class="math inline">\(V\)</span>で確定しているので，「新しい元」というのはそのままでは意味を成しません．</p>
-<p>そこで，強制法では<span class="sans-serif"><strong>集合概念を拡張する</strong></span>ことを考えます．
-どういう事でしょうか？ まず，一般の集合<span class="math inline">\(x \in
-V\)</span>は，特性関数と同一視することで，部分関数<span class="math inline">\(x: V \dashrightarrow
-2\)</span>と見做すことが出来ます． <span class="math inline">\(2\)</span>というのは「各元が<span class="math inline">\(x\)</span>に属すか？」という真偽値ですから，<span class="sans-serif"><strong>この真偽値を一般のBoole代数<span class="math inline">\(\mathbb{B}\)</span>に一般化しよう</strong></span>というというのが強制法の基本的なアイデアです．</p>
-<p>このように，所属関係の真偽値を完備Boole代数<span class="math inline">\(\mathbb{B}\)</span>に一般化した集合のことを，<span class="sans-serif"><strong><span class="math inline">\(\mathbb{B}\)</span>-name</strong></span>と呼びます．</p>
-<div class="definition">
-<ul>
-<li><p><span class="math inline">\(\left(\mathbb{B}, \leq, +, \cdot, -,
-\sum, \prod, \mathbb{0}, \mathbb{1}\right)\)</span>が<span class="sans-serif"><strong>完備Boole代数</strong></span>（<em>cBa</em>）<span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span></p>
-<ol>
-<li><p><span class="math inline">\(\leq\)</span>は<span class="math inline">\(\mathbb{B}\)</span>上の半順序であり，<span class="math inline">\(\mathbb{0}\)</span>, <span class="math inline">\(\mathbb{1}\)</span>はそれぞれ<span class="math inline">\(\leq\)</span>に関する最小・最大元．</p></li>
-<li><p><span class="math inline">\(\sum, \prod:
-\mathop{\mathcal{P}}(\mathbb{B}) \to \mathbb{B}\)</span>はそれぞれ<span class="math inline">\(\mathbb{B}\)</span>の部分集合の上限・下限を与える．
-特に<span class="math inline">\(x + y \mathrel{:=} \sum \left\{ x, y
-\right\}\)</span>, <span class="math inline">\(x \cdot y \mathrel{:=}
-\prod \left\{ x, y \right\}\)</span>と書く．</p></li>
-<li><p>各<span class="math inline">\(x \in
-\mathbb{B}\)</span>に対し，<span class="math inline">\(-x\)</span>は<span class="math inline">\(x\)</span>の<span class="sans-serif"><strong>補元</strong></span>と呼ばれ，<span class="math inline">\(x \cdot (-x) = 0\)</span>および<span class="math inline">\(x + (-x) = \mathbb{1}\)</span>を満たす．</p></li>
-</ol></li>
-<li><p>cBa <span class="math inline">\(\mathbb{B}\)</span>に対して，<span class="sans-serif"><strong><span class="math inline">\(\mathbb{B}\)</span>-nameの全体</strong></span><span class="math inline">\(V^{\mathbb{B}}\)</span>を次で定める： <span class="math display">\[\begin{gather*}
-         V^{\mathbb{B}}_0 \mathrel{:=} \emptyset, \qquad
-         V^{\mathbb{B}}_{\alpha + 1} \mathrel{:=}
-\mathop{\mathcal{P}}(V^{\mathbb{B}}_\alpha \times \mathbb{B}),\qquad
-         V^{\mathbb{B}}_\gamma \mathrel{:=} \bigcup_{\beta &lt; \gamma}
-V^{\mathbb{B}}_\beta \;(\gamma: \text{limit})\\[0em]
-        V^{\mathbb{B}} \mathrel{:=} \bigcup_{\alpha \in
-\mathord{\mathrm{On}}} V^{\mathbb{B}}_\alpha.
-\end{gather*}\]</span> <span class="math inline">\(V^{\mathbb{B}}\)</span>の元をギリシア文字<span class="math inline">\(\sigma, \tau, \vartheta,
-\dots\)</span>やドット付き文字<span class="math inline">\(\dot{x},
-\dot{y}, \dots\)</span>などで表す．</p></li>
-</ul>
-</div>
-<p>上では「部分関数」といいましたが，あとでcBa以外に一般化する際には，こっちの方が楽なので，ちょっと違う定義にしてあります．
-<span class="math inline">\(\sigma \in
-V^{\mathbb{B}}\)</span>に対応する部分関数を仮に<span class="math inline">\(\bar{\sigma}\)</span>と書くことにすれば， <span class="math display">\[\bar{\sigma}(\bar{\tau}) \mathrel{:=} \sum
-\left\{\: b \in \mathbb{B}  \;\middle|\;  \left\langle \tau, b
-\right\rangle \in \sigma \:\right\}\]</span>
-によって「部分関数」を復元出来ます．</p>
-<p>さて，当初の「宇宙を広げたい」という欲求からすれば，こうして創った<span class="math inline">\(V^{\mathbb{B}}\)</span>の中に<span class="math inline">\(V\)</span>が自然に埋め込まれてほしいです．
-それを可能にするのが，次の<span class="math inline">\(\check{\;}\)</span>-作用素です．</p>
-<div class="definition">
-<p><span class="math inline">\(x \in V\)</span>に対し，<span class="math inline">\(\check{x} \in
-V^{\mathbb{B}}\)</span>を整礎帰納法により次で定める： <span class="math display">\[\check{x} \mathrel{:=} \left\{\: \left\langle
-\check{y}, \mathbb{1} \right\rangle  \;\middle|\;  y \in x
-\:\right\}.\]</span></p>
-</div>
-<p>さて，このようにして一般化された集合の宇宙<span class="math inline">\(V^{\mathbb{B}}\)</span>が定義出来ました．
-この<span class="math inline">\(V^{\mathbb{B}}\)</span>を集合論のモデルとして解釈したい訳ですが，所属関係の真偽値を<span class="math inline">\(\mathbb{B}\)</span>-値にしたので，モデルの解釈も<span class="math inline">\(\mathbb{B}\)</span>-値で与える必要があります．</p>
-<div class="definition">
-<ul>
-<li><p>強制法の言語<span class="math inline">\(\mathord{\mathcal{F\!L}}\)</span>とは，二項述語記号<span class="math inline">\(\mathord{\in}\)</span>および単項述語記号<span class="math inline">\(\check{V}\)</span>を持つ言語である． また，<span class="math inline">\(x \in \check{V}\)</span>は<span class="math inline">\(\check{V}(x)\)</span>の略記法とする．</p></li>
-<li><p>原子論理式<span class="math inline">\(\varphi[\vec{x}] \in
-\mathord{\mathcal{F\!L}}\)</span>および<span class="math inline">\(\vec{\sigma} \in V^{\mathbb{B}}\)</span>の<span class="sans-serif"><strong>真偽値</strong></span><span class="math inline">\(\left\| \varphi[\vec{\sigma}]
-\right\|_{\,\mathbb{B}}\)</span>を次のような<span class="math inline">\(V^{\mathbb{B}}\)</span>-ランクに関する帰納法で定める：
-<span class="math display">\[\begin{gather*}
-         \left\| \sigma \in \tau \right\|_{\,} \mathrel{:=}
-\sum_{\left\langle \vartheta, b \right\rangle \in \tau} \left\|
-\vartheta = \sigma \right\|_{\,} \cdot b, \qquad
-         \left\| \sigma = \tau \right\|_{\,} \mathrel{:=} \left\| \sigma
-\subseteq \tau \right\|_{\,} \cdot \left\| \tau \subseteq \sigma
-\right\|_{\,},\qquad
-         \left\| \sigma \in \check{V} \right\|_{\,} \mathrel{:=} \sum_{x
-\in V} \left\| \check{x} = \sigma \right\|_{\,},\\[0em]
-         \text{where }
-         \left\| \sigma \subseteq \tau \right\|_{\,} \mathrel{:=}
-\prod_{\theta \in \mathrm{dom}(\sigma)} \left(- \left\| \theta \in
-\sigma \right\|_{\,} + \left\| \theta \in \tau \right\|_{\,}\right).
-\end{gather*}\]</span></p></li>
-<li><p>一般の<span class="math inline">\(\mathord{\mathcal{F\!L}}\)</span>-論理式<span class="math inline">\(\varphi[\vec{x}]\)</span>および<span class="math inline">\(\vec{\sigma} \in
-V^{\mathbb{B}}\)</span>については，<span class="math inline">\(\varphi\)</span>の複雑性に関するメタレベルの帰納法で次のように定める：
-<span class="math display">\[\begin{gather*}
-         \left\| \varphi[\vec{\sigma}] \wedge
-\psi[\vec{\sigma}]  \right\|_{\,} \mathrel{:=} \left\|
-\varphi[\vec{\sigma}] \right\|_{\,} \cdot \left\| \psi[\vec{\sigma}]
-\right\|_{\,}, \qquad
-         \left\| \neg \varphi[\vec{\sigma}] \right\|_{\,} \mathrel{:=} -
-\left\| \varphi[\vec{\sigma}] \right\|_{\,},\\[0em]
-         \left\| \forall x \: \varphi[x, \vec{\sigma}] \right\|_{\,}
-         \mathrel{:=} \prod_{\dot{x} \in V^{\mathbb{B}}} \left\|
-\varphi[\dot{x}, \vec{\sigma}] \right\|_{\,}.
-\end{gather*}\]</span></p></li>
-<li><p><span class="math inline">\(b \in
-\mathbb{B}\)</span>に対し，<span class="sans-serif"><strong>強制関係</strong></span>を<span class="math inline">\(b \Vdash \varphi[\vec{\sigma}]
-\xLeftrightarrow{\mathrm{def}} b \leq \left\| \varphi[\vec{\sigma}]
-\right\|_{\,}\)</span>により定める．</p></li>
-<li><p><span class="math inline">\(V^{\mathbb{B}} \models
-\varphi[\vec{\sigma}]\)</span>は<span class="math inline">\(\left\|
-\varphi[\vec{\sigma}] \right\|_{\,} =
-\mathbb{1}\)</span>の略記とする．</p></li>
-</ul>
-</div>
-<div class="remark">
-<p>鋭い人は，上の真偽値の定義の<span class="math inline">\(\forall\)</span>の部分に違和感を覚えるかもしれません：
-<span class="math display">\[\begin{align*}
-    \left\| \forall x \: \varphi[x, \vec{\sigma}] \right\|_{\,}
-    \mathrel{:=} \prod_{\dot{x} \in V^{\mathbb{B}}} \left\|
-\varphi[\dot{x}, \vec{\sigma}] \right\|_{\,}.
-\end{align*}\]</span> というのもここで，<span class="math inline">\(\prod\)</span>が<span class="math inline">\(V^{\mathbb{B}}\)</span>という<span class="sans-serif"><strong>真のクラス</strong></span>を亘って取られているように見えるからです．
-完備Boole代数では，<span class="math inline">\(\prod\)</span>や<span class="math inline">\(\sum\)</span>の範囲は<span class="sans-serif"><strong>集合</strong></span>に限定されていた筈だが，これは大丈夫なのか？と心配になるわけです．
-しかし，ここで<span class="math inline">\(\prod\)</span>はあくまで<span class="math inline">\(\mathbb{B}\)</span>の<span class="sans-serif"><strong>特定の条件を満たす要素たち</strong></span>に対してとっており，<span class="math inline">\(\mathbb{B}\)</span>自体は<span class="sans-serif"><strong>集合</strong></span>ですので，最終的に下限が取られる対象も集合に収まるので問題はありません．</p>
-<p>もう少し詳しく説明すると，以下のようになります． まず，上記の<span class="math inline">\(\prod_{\dot{x} \in V^{\mathbb{B}}} \left\|
-\varphi[\dot{x}, \vec{\sigma}]
-\right\|_{\,}\)</span>というのは以下の略記であったことを思い出しましょう：
-<span class="math display">\[\begin{align*}
-    &amp;\prod_{\dot{x} \in V^{\mathbb{B}}} \left\| \varphi[\dot{x},
-\vec{\sigma}] \right\|_{\,}\\[0em]
-    &amp;= \prod \left\{\:  \left\| \varphi[\dot{x}, \vec{\sigma}]
-\right\|_{\,}  \;\middle|\;  \dot{x} \in V^{\mathbb{B}}
-\:\right\}\\[0em]
-    &amp;= \prod \left\{\:  b \in \mathbb{B}  \;\middle|\;  \exists
-\dot{x} \in V^\mathbb{B} \: b = \left\| \varphi[\dot{x}, \sigma]
-\right\|_{\,}  \:\right\}
-\end{align*}\]</span> 最後の式で<span class="math inline">\(\prod\)</span>が取られているクラスは，ある論理式を満たす<span class="math inline">\(\mathbb{B}\)</span>の元の全体，という形で定義されています．
-いま，<span class="math inline">\(\mathbb{B}\)</span>そのものは集合でしたから，<span class="sans-serif"><strong>分出公理</strong></span>よりこの形のクラスも集合であることが保証されます．
-よって，<span class="math inline">\(\mathbb{B}\)</span>の完備性からその下限を取ることができ，無事定義がwell-definedになる訳です．</p>
-<p>このように，<span class="math inline">\(\prod,
-\sum\)</span>をとる際に使われるパラメータが真のクラスであっても，<span class="math inline">\(\mathbb{B}\)</span>が集合を成すことに気を付ければ自由に上限・下限を取ることができるので，以下気にせず取ってしまうことにします．</p>
-</div>
-<p>これにより，<span class="math inline">\(V^{\mathbb{B}}\)</span>において，強制法の論理式の解釈が<span class="math inline">\(\mathbb{B}\)</span>-真偽値として定まりました．</p>
-<p>一つ注意しなくてはいけないのは，原子論理式に対する真偽値や<span class="math inline">\(\Vdash\)</span>は<span class="math inline">\(V\)</span>の中で一様に定義できていますが，一般の<span class="math inline">\(\varphi\)</span>についてはそうではない，ということです．
-つまり，<span class="math inline">\(\left\| -
-\right\|_{\,}\)</span>というのは関数スキーマであって，実際には<span class="math inline">\(\varphi \in
-\mathord{\mathcal{F\!L}}\)</span>が決まる度に関数<span class="math inline">\(\left\| \varphi[-] \right\|_{\,}: V^\mathbb{B} \to
-\mathbb{B}\)</span>という関数が個別に定義されている，ということです．
-同様に，<span class="math inline">\(p \Vdash
-\varphi[\sigma]\)</span>も<span class="math inline">\(\varphi\)</span>が決まるごとに，<span class="math inline">\(p\)</span>と<span class="math inline">\(\sigma\)</span>の間の二項関係が定義されている，ということになります．
-これは，例えば自明なcBa <span class="math inline">\(\mathbf{2}\)</span>を考えると，<span class="math inline">\(V^{\mathbf{2}} \simeq
-V\)</span>となってしまい，<span class="math inline">\(V \models \varphi
-\iff \left\| \varphi \right\|_{\,\mathbf{2}} =
-\mathbb{1}\)</span>となりますが，もしこれが<span class="math inline">\(\varphi\)</span>の関数として<span class="math inline">\(V\)</span>の中で定義出来たとすれば，<span class="math inline">\(V\)</span>の真理述語が定義出来たことになり，Tarskiの真理定義不可能性に反します．</p>
-<p>こうして広げた<span class="math inline">\(V^{\mathbb{B}}\)</span>は，常に集合論のモデルとなります：</p>
-<div class="theorem">
-<p><span class="math inline">\(V^{\mathbb{B}} \models
-\mathrm{ZFC}\)</span>. <a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-</div>
-<p>これも，厳密には<span class="sans-serif"><strong>定理スキーマ</strong></span>です．
-つまり，<span class="math inline">\(\mathrm{ZFC}\)</span>の各公理<span class="math inline">\(\varphi\)</span>について，<span class="math inline">\(\left\| \varphi \right\|_{\,\mathbb{B}} =
-\mathbb{1}\)</span>となることが個別に示せる，ということです．</p>
-<p>さて，強制法論理式では<span class="math inline">\(\check{V}\)</span>という述語記号を定義しましたが，ちゃんとこれが真偽も含めて<span class="math inline">\(V^{\mathbb{B}}\)</span>における<span class="math inline">\(V\)</span>の写し身になっている，というのが次の二つの定理です：</p>
-<div class="theorem">
-<p><a href id="thm:V-truth-emb-generic"></a> 集合論の論理式<span class="math inline">\(\varphi[x_1, \dots, x_n]\)</span>と<span class="math inline">\(a_1, \dots, a_n \in V\)</span>に対し， <span class="math display">\[V \models \varphi[a_1, \dots, a_n] \iff
-V^{\mathbb{B}} \models \varphi^{\check{V}}[\check{a}_1, \dots,
-\check{a}_n].\]</span> 但し，<span class="math inline">\(\varphi^{\check{V}}\)</span>は<span class="math inline">\(\varphi\)</span>に現れる量化子<span class="math inline">\(\exists x\)</span>, <span class="math inline">\(\forall x\)</span>を全て<span class="math inline">\(\exists x \: \check{V}(x) \wedge
-\dots\)</span>および<span class="math inline">\(\forall x \:
-\check{V}(x) \to \dots\)</span>で置き換えた<span class="math inline">\(\mathord{\mathcal{F\!L}}\)</span>-論理式．</p>
-</div>
-<div class="theorem">
-<p><a href id="thm:V-check-inner-model"></a> <span class="math inline">\(V^{\mathbb{B}} \models \text{“}\check{V}:
-\text{推移的}, \mathord{\mathrm{On}} \subseteq
-\check{V}\text{”}\)</span>.</p>
-</div>
-<p>従って，<span class="math inline">\(V\)</span>は<span class="math inline">\(V^{\mathbb{B}}\)</span>に埋め込まれていると見てよい話です．
-<span class="math inline">\(V^{\mathbb{B}}\)</span>は<span class="math inline">\(V\)</span>と順序数も共通しているので，高さが同じで，幅を横に広げてやったものと思えます．
-これから色々な命題の独立性を調べていくにあたって，その際にどういった性質が強制拡大で保たれるのかが気になります．
-上の二つの定理から，次のような手頃な判断基準が得られます：</p>
-<div class="theorem">
-<p>推移的モデルについて絶対的な概念は，強制概念で動かない． 特に<span class="math inline">\(\Delta_1\)</span>-概念は強制法的に絶対．
-特に，有限集合，<span class="math inline">\(\omega\)</span>である，関数である，順序数である，といった性質は動かない．</p>
-</div>
-<p>「推移的モデルについて絶対的な概念」の具体例については，たとえばこのサイトの「<a href="https://konn-san.com/math/absoluteness-cheatsheet.html">絶対性チートシート</a>」<span class="citation"><a href="#ref-Ishii:2016db" role="doc-biblioref"> [3]</a></span>を御覧ください．</p>
-<p>さて，<span class="math inline">\(V^{\mathbb{B}}\)</span>という物を考えたのは，<span class="math inline">\(V\)</span>にはない元を付加するためでした．
-それが<span class="sans-serif"><strong>ジェネリックフィルター</strong></span>です．</p>
-<div class="definition">
-<ul>
-<li><p>擬順序集合<span class="math inline">\(\mathbb{P}\)</span>について，<span class="math inline">\(F \subseteq \mathbb{P}\)</span>が<span class="math inline">\(\mathbb{P}\)</span>上のフィルター<span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span> <span class="math inline">\(\emptyset \neq F \subsetneq \mathbb{P}\)</span>,
-<span class="math inline">\(x \geq y \in F \implies x \in F\)</span>,
-<span class="math inline">\(x, y \in F \implies \exists z \in F \: z
-\leq x, y\)</span>.</p></li>
-<li><p><span class="math inline">\(p \in \mathbb{P}\)</span>が<span class="sans-serif"><strong>アトム</strong></span><span class="math inline">\(\xLeftrightarrow{\mathrm{def}} \forall r, s \leq
-p\: r \mathrel{\|} s\)</span>.</p></li>
-<li><p>フィルター<span class="math inline">\(F \subseteq
-\mathbb{P}\)</span>が<span class="sans-serif"><strong>超フィルター</strong></span><span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span> <span class="math inline">\(F\)</span>は極大.</p></li>
-<li><p><span class="math inline">\(D \subseteq
-\mathbb{P}\)</span>が<span class="math inline">\(\mathbb{P}\)</span>で<span class="sans-serif"><strong>稠密</strong></span><span class="math inline">\(\xLeftrightarrow{\mathrm{def}} \forall x \in
-\mathbb{P} \: \exists y \in D \: y \leq x\)</span>.</p></li>
-<li><p><span class="math inline">\(M\)</span>を何らかのクラスとする．
-<span class="math inline">\(G \subseteq \mathbb{B}\)</span>が<span class="sans-serif"><strong><span class="math inline">\(M\)</span>上の<span class="math inline">\(\mathbb{B}\)</span>-ジェネリックフィルター</strong></span></p>
-<p><span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span>
-<span class="math inline">\(G\)</span>はフィルターであり，<span class="math inline">\(\forall D \in M: \mathbb{B}\text{で稠密}\: D \cap
-G \neq \emptyset\)</span>.</p></li>
-<li><p><span class="math inline">\(\dot{G} \mathrel{:=} \left\{\:
-\left\langle \check{b}, b \right\rangle  \;\middle|\;  b \in \mathbb{B}
-\:\right\} \in V^{\mathbb{B}}\)</span>を<span class="sans-serif"><strong><span class="math inline">\(\mathbb{B}\)</span>のジェネリックフィルターの標準的名称</strong></span>と呼ぶ．</p></li>
-</ul>
-</div>
-<p>上のジェネリックフィルターこそ，我々が<span class="math inline">\(V\)</span>に追加したかった「新しい元」「理想元」です．
-<span class="math inline">\(V^{\mathbb{B}}\)</span>の各元は完備Boole代数<span class="math inline">\(\mathbb{B}\)</span>-値の所属確率を持つ元だと思えた訳ですが，逆に<span class="math inline">\(\mathbb{B}\)</span>の各元はこのジェネリックフィルター<span class="math inline">\(G\)</span>の〈近似〉だと思うことが出来るのです．
-より詳しく，<span class="math inline">\(\mathbb{B}\)</span>上の順序は，各元の<span class="math inline">\(G\)</span>の近似として自由度について並べられていると考えることが出来，<span class="math inline">\(q \leq p\)</span>は「<span class="math inline">\(q\)</span>は<span class="math inline">\(p\)</span>を拡張する近似」「<span class="math inline">\(q\)</span>は<span class="math inline">\(p\)</span>より精しい近似」「<span class="math inline">\(p\)</span>の方が<span class="math inline">\(q\)</span>より自由度がある」と読むことが出来ます．
-この見方は，のちほど第 <a href="#sec:forcing-general">2</a>節で擬順序に一般化した際にも通用します．</p>
-<p>なぜこう思えるのでしょうか？
-それは，まず第一にはフィルターの定義を見てみるとわかります．
-フィルターというのは，<span class="sans-serif"><strong>貼り合わせられる近似の集合</strong></span>だと思えるのです．
-特に，<span class="math inline">\(F\)</span>が下界について閉じているという条件が一番の本質です．
-<span class="math inline">\(\leq\)</span>が近似の精しさを表していると思った時，<span class="math inline">\(r \leq p, q\)</span>を満たす<span class="math inline">\(r\)</span>は，二つの近似<span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>両方の情報を持った，いわば両者を<span class="sans-serif"><strong>貼り合わせた</strong></span>ものだと思えます．
-フィルター<span class="math inline">\(F\)</span>が下界を取る操作で閉じている，ということは，<span class="math inline">\(F\)</span>が捉えている近似はいくらでも貼り合わせて精しく出来る，という事を意味します．
-そこに加えて，「超フィルターである」ということ，つまり極大なフィルターであるという事は，「貼り合わせが可能なギリギリの範囲まで集めてきた」ものだと思える訳で，それはつまり「近似を貼り合わせて得られるホンモノの対象」に対応していそうです．</p>
-<p>今一実感が湧きづらいかもしれないので，実例を見てみましょう．
-単位区間<span class="math inline">\([0,1]\)</span>に属する実数は，二進無限小数展開を通じて<span class="math inline">\(\left\{ 0, 1
-\right\}\)</span>の無限列だと思うことが出来ます．
-この時，実数の有限桁の近似全体<span class="math inline">\({}^{&lt;\omega} {2}\)</span>に<span class="math inline">\(p \leq q \xLeftrightarrow{\mathrm{def}} p
-\supseteq q\)</span>という順序を入れましょう．
-すると，この順序での超フィルター<span class="math inline">\(U\)</span>を考えたとき，<span class="math inline">\(U\)</span>の各元を貼り合わせて得られる<span class="math inline">\(\bigcup U\)</span>は，<span class="math inline">\(\left\{ 0, 1
-\right\}\)</span>の無限列となり，一つの実数に対応することがわかります．
-逆に，実数<span class="math inline">\(x : \omega \to
-2\)</span>が与えられれば，これらの最初の有限桁の近似ぜんぶを持ってくれば，これが<span class="math inline">\(({}^{&lt;\omega} {2},
-\supseteq)\)</span>の超フィルターとなることもすぐにわかります．</p>
-<p>もちろん，超フィルターは選択公理させあればいつでも取れる訳で，単なる超フィルターである，という条件だけではまだ理想元であるとはいえません．
-「理想元である」という事を捕まえているのが，ジェネリック性の「<span class="math inline">\(M\)</span>に属する稠密集合と必ず交わる」という条件です．
-<span class="math inline">\(D\)</span>が<span class="math inline">\(M\)</span>で稠密である，ということは，いいかえれば「どんな近似も，適切に拡張することで性質<span class="math inline">\(D\)</span>を満たすようにできる」という事です．
-また，cBaの場合に計算してみれば，<span class="math inline">\(D\)</span>が稠密ならその上限は<span class="math inline">\(\sum D =
-\mathbb{1}\)</span>となることもわかります． つまり，「<span class="math inline">\(D\)</span>が稠密である」という事はのは，<span class="math inline">\(\mathbb{B}\)</span>の意味で「性質<span class="math inline">\(D\)</span>はほぼ確率<span class="math inline">\(\mathbb{1}\)</span>で成り立つ」であると思える訳です．
-これを踏まえれば，ジェネリック性は「<span class="math inline">\(M\)</span>で捕まえられるような，<span class="math inline">\(\mathbb{B}\)</span>の各元が普遍的に満たすような性質は，それらを貼り合わせて得られる理想元<span class="math inline">\(G\)</span>も満たしている」という意味に解釈出来る訳です．</p>
-<p>では，この<span class="math inline">\(G\)</span>は本当に新しい元になっているのでしょうか？
-たとえば，<span class="math inline">\(\mathbb{B}\)</span>が<span class="math inline">\(G\)</span>の〈近似〉としては自明な元を含む場合，には<span class="math inline">\(G\)</span>がもともと<span class="math inline">\(V\)</span>の元であった，といったことは起きそうです．
-自明な近似，というのは，「それより延ばしようがない」あるいは「それから先の延ばし方が一通りしかない」ような近似で，といっても構いません．
-そのような「一番精しい近似」とでもいうべきものが，上で最後に定義した<span class="sans-serif"><strong>アトム</strong></span>の概念です．
-では，アトムを持たないようなcBaであれば，ジェネリックフィルターは<span class="math inline">\(V\)</span>の属さない本当に「新しい元」になっているのではないか？
-実際そうだ，というのが次の定理です：</p>
-<div class="theorem">
-<p><span class="math inline">\(\mathbb{B}\)</span>がアトムを持たないなら，<span class="math inline">\(V\)</span>上の<span class="math inline">\(\mathbb{B}\)</span>-ジェネリックフィルターは<span class="math inline">\(V\)</span>に存在しない．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> まず，<span class="math inline">\(\mathbb{B}\)</span>がアトムを持たない場合，一般に<span class="math inline">\(\mathbb{B}\)</span>上のフィルター<span class="math inline">\(F\)</span>に対し，<span class="math inline">\(D
-\mathrel{:=} \mathbb{B} \setminus F\)</span>は稠密集合となることを示す．
-<span class="math inline">\(x \in \mathbb{B}\)</span>を取れば，<span class="math inline">\(p, q \leq x\)</span>で<span class="math inline">\(p \cdot q = 0\)</span>を満たすものが存在する．
-すると，<span class="math inline">\(F\)</span>がフィルターである事から，<span class="math inline">\(p, q\)</span>の少なくとも一方は<span class="math inline">\(F\)</span>に属さない事がわかる． 従って<span class="math inline">\(p \in D\)</span>または<span class="math inline">\(q \in
-D\)</span>のいずれか一方のみが成り立たなくてはならない． <span class="math inline">\(x\)</span>の選択は任意であったから，<span class="math inline">\(D\)</span>は<span class="math inline">\(\mathbb{B}\)</span>で稠密である．</p>
-<p>以上を踏まえれば，もしジェネリックフィルター<span class="math inline">\(G\)</span>が<span class="math inline">\(V\)</span>に属したとすると，<span class="math inline">\(D \mathrel{:=} \mathbb{B} \setminus G \in
-V\)</span>は稠密集合となり，<span class="math inline">\(D \cap G \neq
-\emptyset\)</span>となってしまうが，これは矛盾である．</p>
-</div>
-<p>よって，十分複雑な<span class="math inline">\(\mathbb{B}\)</span>についてはジェネリックフィルターは非自明なものであることがわかりました．
-このことから，次の補題により，「新しい元」が<span class="math inline">\(V^{\mathbb{B}}\)</span>に付け加わっていると思うことが出来ます：</p>
-<div class="theorem">
-<p><span class="math inline">\(V^{\mathbb{B}} \models \text{“}\dot{G}:
-\check{V}\text{上
-}\check{\mathbb{B}}\text{-ジェネリック}\text{”}\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> 定義から<span class="math inline">\(\displaystyle
-\left\| \check{b} \in \dot{G} \right\|_{\,} = \sum_{c \in \mathbb{B}}
-\left\| \check{c} = \check{b} \right\|_{\,} \cdot c =
-b\)</span>となる事に注意する． すると，<span class="math inline">\(V^{\mathbb{B}} \Vdash \check{\mathbb{1}} \in
-\dot{G}, \check{0} \notin \dot{G}\)</span>はすぐにわかる．
-上に閉じていることも， <span class="math display">\[\left\| \check{b}
-\leq \check{c} \wedge \check{b} \in \dot{G} \implies \check{c} \in
-\dot{G} \right\|_{\,} = - (\left\| \check{b} \leq \check{c}
-\right\|_{\,} \cdot \left\| \check{b} \in \dot{G} \right\|_{\,}) +
-\left\| \check{c} \in \dot{G} \right\|_{\,}
-= - (\left\| \check{b} \leq \check{c} \right\|_{\,} \cdot b) + c =
-\mathbb{1}.\]</span> また，<span class="math inline">\(\left\| \check{b
-\cdot c} = (\check{b} \cdot \check{c}) \in \dot{G} \right\|_{\,} = b
-\cdot c = \left\| \check{b} \in \dot{G} \wedge \check{c} \in \dot{G}
-\right\|_{\,}\)</span>より<span class="math inline">\(\dot{G}\)</span>の任意の二元は両立する．
-よって<span class="math inline">\(\dot{G}\)</span>はフィルターである．
-更に，<span class="math inline">\(\left\| \check{b} \notin \dot{G}
-\right\|_{\,} = - \left\| \check{b} \in \dot{G} \right\|_{\,} = - b =
-\left\| -\check{b} \in \dot{G} \right\|_{\,}\)</span>なので，<span class="math inline">\(\dot{G}\)</span>は超フィルターでもある．</p>
-<p>最後に，<span class="math inline">\(D \in
-V\)</span>を稠密集合とすると， <span class="math display">\[\left\|
-\check{D} \cap \dot{G} \neq \emptyset \right\|_{\,} =
-\left\| \exists x \in \check{D} \: x \in \dot{G} \right\|_{\,} = \sum_{d
-\in D} \left\| d \in \dot{G} \right\|_{\,} = \sum D =
-\mathbb{1}.\]</span> よって<span class="math inline">\(V^{\mathbb{B}}
-\models \text{“}\dot{G}: V\text{ 上
-}\mathbb{B}\text{-ジェネリック}\text{”}\)</span>.</p>
-</div>
-<p>このようにして，<span class="math inline">\(V^{\mathbb{B}}\)</span>の中では，<span class="math inline">\(V\)</span>に存在しないジェネリックフィルターが存在しているかのように見えていることがわかりました．
-更に，実は<span class="math inline">\(V^{\mathbb{B}}\)</span>は自分が<span class="math inline">\(\check{V}\)</span>と<span class="math inline">\(\dot{G}\)</span>を含む最小の<span class="math inline">\(\mathrm{ZFC}\)</span>のモデルであると信じている事もわかります．</p>
-<p>それを述べるには，次のような定義が必要になります：</p>
-<div class="definition">
-<ul>
-<li><p><span class="math inline">\(F\)</span>を<span class="math inline">\(\mathbb{B}\)</span>のフィルターとする． <span class="math inline">\(\mathbb{B}\)</span>-name <span class="math inline">\(\tau\)</span>の<span class="math inline">\(F\)</span>-<span class="sans-serif"><strong>解釈</strong></span><span class="math inline">\(\tau^F \mathrel{:=} \mathop{\mathrm{val}}(\tau,
-F)\)</span>を帰納的に次のように定める： <span class="math display">\[\mathop{\mathrm{val}}(\tau, F) \mathrel{:=}
-\left\{\:  \mathop{\mathrm{val}}(\sigma, F)  \;\middle|\;  (\sigma, b)
-\in \tau, b \in F \:\right\}.\]</span></p></li>
-<li><p><span class="math inline">\(M\)</span>を推移的な集合論のモデルとし，<span class="math inline">\(\mathbb{B} \in M\)</span>をcBaとする． <span class="math inline">\(M\)</span>上の<span class="math inline">\(\mathbb{B}\)</span>-ジェネリックフィルター<span class="math inline">\(G\)</span>に対し，<span class="math inline">\(M\)</span>の<span class="math inline">\(G\)</span>による<span class="sans-serif"><strong>ジェネリック拡大</strong></span><span class="math inline">\(M[G]\)</span>を次で定める： <span class="math display">\[M[G] \mathrel{:=} \left\{\:
-\sigma^G  \;\middle|\;  \sigma \in M^{\mathbb{B}}
-\:\right\}.\]</span></p></li>
-</ul>
-</div>
-<div class="lemma">
-<p><span class="math inline">\(M[G]\)</span>は<span class="math inline">\(M \subseteq N\)</span>と<span class="math inline">\(G \in N\)</span>を満たす推移的モデル<span class="math inline">\(N\)</span>の中で最小．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(N\)</span>が推移的で<span class="math inline">\(M \subseteq N\)</span>かつ<span class="math inline">\(G \in N\)</span>なら<span class="math inline">\(M^{\mathbb{B}} \subseteq
-N\)</span>となることは明らか． <span class="math inline">\(\mathop{\mathrm{val}}\)</span>の値も明らかに推移的モデルについては絶対的なので，<span class="math inline">\(M[G] \subseteq N\)</span>となる．</p>
-</div>
-<div class="theorem">
-<p>任意の<span class="math inline">\(\tau \in
-V^{\mathbb{B}}\)</span>に対し，<span class="math inline">\(V^{\mathbb{B}} \models \tau =
-\check{\tau}^{\dot{G}}\)</span>.</p>
-<p>よって<span class="math inline">\(V^{\mathbb{B}} \models \forall x \:
-x \in \check{V}[\dot{G}]\)</span>が成り立ち，<span class="math inline">\(V^{\mathbb{B}}\)</span>は自分自身の事を<span class="math inline">\(\check{V}[\dot{G}]\)</span>だと思い込んでいる．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(\tau\)</span>のランクに関する帰納法．</p>
-</div>
-<span class="img-fluid"><object class="img-thumbnail media-object" type="image/svg+xml" data="/math/boolean-valued-model-and-forcing/image-0.svg"><img src="/math/boolean-valued-model-and-forcing/image-0.png" alt="Diagram"></object></span>
-<p>よって以上から，<span class="math inline">\(V^{\mathbb{B}}\)</span>を<span class="math inline">\(V[G]\)</span>と同一視して，あたかも<span class="math inline">\(V\)</span>上のジェネリックフィルター<span class="math inline">\(G\)</span>が取れているかのように考えても差し支えないということがわかります．
-このような見方の下で，<span class="math inline">\(V\)</span>と<span class="math inline">\(V[G]\)</span>は，右図のような形をしています．</p>
-</section>
-<section id="sec:forcing-general" class="level1">
-<h2>強制法の一般論へ</h2>
-<p>以上の理論はcBaについて構築してきましたが，実用上は<span class="sans-serif"><strong>擬順序集合</strong></span>による強制法を考えるのが便利です．</p>
-<div class="definition">
-<ul>
-<li><p><span class="math inline">\(\left\langle \mathbb{P}, \leq,
-\mathbb{1} \right\rangle\)</span>が<span class="sans-serif"><strong>擬順序集合</strong></span>（<em>poset</em>）
-<span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span>
-<span class="math inline">\(\leq\)</span>は<span class="math inline">\(\mathbb{P}\)</span>上反射的かつ推移的であり，<span class="math inline">\(\mathbb{1}\)</span>はその最大元．</p></li>
-<li><p><span class="math inline">\(p \mathrel{\|} q
-\xLeftrightarrow{\mathrm{def}} \exists r \in \mathbb{P} \: r \leq p,
-q\)</span>.</p></li>
-<li><p><span class="math inline">\(p \perp q
-\xLeftrightarrow{\mathrm{def}} \neg (p \mathrel{\|}
-q)\)</span>.</p></li>
-</ul>
-</div>
-<p>問題は，cBaで量化子を解釈する際には無限演算<span class="math inline">\(\prod\)</span>, <span class="math inline">\(\sum\)</span>が使えたのに対し，posetの場合はそう素直にいかない事です．
-そこで，posetによる強制法を考える場合には，真偽値<span class="math inline">\(\left\| \quad
-\right\|_{\,}\)</span>ではなく強制関係<span class="math inline">\(\Vdash\)</span>を基本的な関係として考えます．</p>
-<p>まず，簡単な計算により，cBaの場合は<span class="math inline">\(\Vdash\)</span>が次を満たすことがわかります：</p>
-<div class="lemma">
-<p><span class="math inline">\(\varphi,
-\psi\)</span>を強制法の論理式とする．</p>
-<ul>
-<li><p><span class="math inline">\(p \Vdash \sigma \in \tau \iff
-\left\{\:  q \leq p  \;\middle|\;  \exists \left\langle s, \theta
-\right\rangle \in \tau \: q \leq s, q \Vdash \sigma = \theta
-\:\right\}\)</span>が<span class="math inline">\(p\)</span>以下で稠密．</p></li>
-<li><p><span class="math inline">\(p \Vdash \sigma = \tau \iff \forall
-\vartheta \in \mathrm{dom}(\sigma) \cup \mathrm{dom}(\tau)\:\forall q
-\leq p \: [ q \Vdash \text{“}\vartheta \in \sigma\text{”} \iff q \Vdash
-\text{“}\vartheta \in \tau\text{”} ]\)</span>.</p></li>
-<li><p><span class="math inline">\(p \Vdash \varphi \wedge \psi \iff  p
-\Vdash \varphi\)</span>かつ<span class="math inline">\(p \Vdash
-\psi\)</span>.</p></li>
-<li><p><span class="math inline">\(p \Vdash \neg \varphi \iff \left\{\:
-q  \;\middle|\;  q \not\Vdash \varphi \:\right\}\)</span>が<span class="math inline">\(p\)</span>以下で稠密.</p></li>
-<li><p><span class="math inline">\(p \Vdash \forall x \varphi(x) \iff
-\forall \sigma \in V^{\mathbb{P}} \: p \Vdash
-\varphi(\sigma)\)</span>.</p></li>
-</ul>
-</div>
-<p>そこで，一般のposetの場合はこれを逆に定義として採用してしまいましょう．</p>
-<div class="definition">
-<p>Poset <span class="math inline">\(\mathbb{P}\)</span>と<span class="math inline">\(\varphi \in
-\mathord{\mathcal{F\!L}}\)</span>および<span class="math inline">\(p \in
-\mathbb{P}\)</span>に対して，<span class="math inline">\(p
-\Vdash_{\mathbb{P}} \varphi\)</span>を上の補題の各条件で定義する．</p>
-<p>また<span class="math inline">\(V^{\mathbb{P}} \models
-\varphi\)</span>は<span class="math inline">\(\mathbb{1}
-\Vdash_{\mathbb{P}} \varphi\)</span>の略記とする．</p>
-</div>
-<p>これで形だけは定義出来た訳ですが，果してBoole値モデルとちゃんと対応してくれるでしょうか？
-それを見るためには，posetの埋め込みと完備化についての理論が必要になります．</p>
-<div class="definition">
-<ul>
-<li><p>以下の三条件を満たすとき，<span class="math inline">\(i:
-\mathbb{P} \to \mathbb{Q}\)</span>は<span class="sans-serif"><strong>稠密埋め込み</strong></span>という：</p>
-<ol>
-<li><p><span class="math inline">\(i(\mathbb{1}_{\mathbb P}) =
-\mathbb{1}_{\mathbb{Q}}\)</span>.</p></li>
-<li><p><span class="math inline">\(p \leq_{\mathbb{P}} q \implies i(p)
-\leq_{\mathbb{Q}} i(q)\)</span>,</p></li>
-<li><p><span class="math inline">\(p \mathrel{\|} q \iff i(p)
-\mathrel{\|} i(q)\)</span>,</p></li>
-<li><p><span class="math inline">\(i[\mathbb{P}]\)</span>は<span class="math inline">\(\mathbb{Q}\)</span>で稠密．</p></li>
-</ol></li>
-<li><p><span class="math inline">\(i: \mathbb{P} \to
-\mathbb{B}\)</span>が<span class="math inline">\(\mathbb{P}\)</span>の<span class="sans-serif"><strong>Boole完備化</strong></span><span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span> <span class="math inline">\(\mathop{\mathrm{ran}}(i) \subseteq \mathbb{B}
-\setminus \left\{ 0 \right\}\)</span>であり<span class="math inline">\(i\)</span>は稠密．</p></li>
-</ul>
-</div>
-<p>順序集合の一般論により，次が言えます：</p>
-<div class="fact">
-<p>任意のposet <span class="math inline">\(\mathbb{P}\)</span>に対し，そのBoole完備化<span class="math inline">\(\mathbb{B} =
-\mathbb{B}(\mathbb{P})\)</span>が同型を除いて一意に存在する．
-特に，<span class="math inline">\(\mathbb{P}\)</span>の擬順序位相に関する正則開集合代数はその一つ．</p>
-</div>
-<p>これらから，我々は<span class="math inline">\(\mathbb{P}\)</span>による強制法と，<span class="math inline">\(\mathbb{B}(\mathbb{P})\)</span>によるBoole値モデルの二つの方法を得た訳です．
-これらの関係を与えるのが次の補題です：</p>
-<div class="lemma">
-<p><span class="math inline">\(i: \mathbb{P} \to
-\mathbb{Q}\)</span>を稠密埋め込みとする． この時，<span class="math inline">\(\tilde{\imath}: \mathop{\mathcal{P}}(\mathbb{P})
-\to \mathop{\mathcal{P}}(\mathbb{Q})\)</span>および<span class="math inline">\(i^*: V^{\mathbb{P}} \to
-V^{\mathbb{Q}}\)</span>を次で定める： <span class="math display">\[\begin{align*}
-  \tilde{\imath}(A) &amp;\mathrel{:=} \left\{\: q \in
-\mathbb{Q}  \;\middle|\;  \exists p \in A \: i(p) \leq_{\mathbb{Q}} q
-\:\right\},\\[0em]
-  i^*(\sigma) &amp; \mathrel{:=} \left\{\: \left\langle i^*(\tau), i(p)
-\right\rangle  \;\middle|\;  \left\langle \tau, p \right\rangle \in
-\sigma \:\right\},\\[0em]
-  i_*(\sigma) &amp; \mathrel{:=} \left\{\: \left\langle i_*(\tau), p
-\right\rangle  \;\middle|\;  \left\langle \tau, q \right\rangle \in
-\sigma, i(p) \leq q \:\right\}.
-\end{align*}\]</span></p>
-<ul>
-<li><p><span class="math inline">\(V^{\mathbb{P}} \models \sigma =
-i_*(i^*(\sigma))\)</span>, <span class="math inline">\(V^{\mathbb{Q}}
-\models \sigma = i^*(i_*(\sigma))\)</span>.</p></li>
-<li><p><span class="math inline">\(G\)</span>が<span class="math inline">\(\mathbb{P}\)</span>-ジェネリックなら<span class="math inline">\(H \mathrel{:=} \tilde{\imath}(G)\)</span>は<span class="math inline">\(\mathbb{Q}\)</span>-ジェネリックで<span class="math inline">\(V[G] = V[H]\)</span>.</p></li>
-<li><p><span class="math inline">\(H\)</span>が<span class="math inline">\(\mathbb{Q}\)</span>-ジェネリックなら<span class="math inline">\(G \mathrel{:=} i^{-1}[H]\)</span>は<span class="math inline">\(\mathbb{P}\)</span>-ジェネリックで<span class="math inline">\(V[H] = V[G]\)</span>.</p></li>
-<li><p><span class="math inline">\(p \Vdash_{\mathbb{P}}
-\varphi[\sigma_1, \dots, \sigma_n] \iff i(p) \Vdash_{\mathbb Q}
-\varphi[i^*(\sigma_1), \dots, i^*(\sigma_n)]\)</span>.</p></li>
-</ul>
-</div>
-<p>つまり，二つのposetの間に稠密埋め込みが存在した場合，それらは強制法としては同値になるのです．
-特に，<span class="math inline">\(\mathbb{P}\)</span>による強制と，<span class="math inline">\(\mathbb{B} =
-\mathbb{B}(\mathbb{P})\)</span>による強制とで結果は変わらない事がわかります．
-<span class="math inline">\(\mathbb{B}\)</span>の方が見掛け上の真偽値が多く<span class="math inline">\(V^{\mathbb{B}}\)</span>も大きく見えますが，表現出来る集合の数は本質的に<span class="math inline">\(V^{\mathbb{P}}\)</span>と変わっていない訳です．</p>
-<section id="強制関係vdashの基本性質" class="level2">
-<h3>強制関係<span class="math inline">\(\Vdash\)</span>の基本性質</h3>
-<p>Boole値モデルの場合は<span class="math inline">\(\mathbb{B}\)</span>の各元は真偽値の集合と思った訳ですが，posetの場合は<span class="math inline">\(\mathbb{P}\)</span>の各元は<span class="sans-serif"><strong>ジェネリックオブジェクトの近似</strong></span>だと思って，<span class="math inline">\(p \Vdash \varphi\)</span>は「近似<span class="math inline">\(p\)</span>の下で<span class="math inline">\(\varphi\)</span>が成立する」と読むのがわかりやすいでしょう．</p>
-<p>Posetの場合は真偽値の計算は出来ませんが，強制関係の計算によって何が成り立つのかを調べる事が出来ます．
-そうした計算上で，次の補題はよく使われます：</p>
-<div class="lemma">
-<p><a href id="lem:aux-lem"></a></p>
-<ul>
-<li><p><span class="math inline">\(p \Vdash \varphi \iff \left\{\:
-q  \;\middle|\;  q \Vdash \varphi \:\right\}\)</span>が<span class="math inline">\(p\)</span>以下で稠密．</p></li>
-<li><p><span class="math inline">\(p \Vdash \exists x \in \check{a}\:
-\varphi(x) \iff \left\{\: q  \;\middle|\;  \exists a \: p \Vdash
-\varphi(\check{a}) \:\right\}\)</span>が<span class="math inline">\(p\)</span>以下で稠密．</p></li>
-<li><p>任意の<span class="math inline">\(\varphi\)</span>と<span class="math inline">\(p \in \mathbb{P}\)</span>に対し， <span class="math inline">\(\exists q \leq p\: (q \Vdash \varphi) \vee (q
-\Vdash \neg \varphi)\)</span>.</p></li>
-<li><p><span class="math inline">\(V[G] \models \varphi \iff \exists p
-\in G\: p \Vdash \varphi\)</span>.</p></li>
-</ul>
-</div>
-</section>
-</section>
-<section id="連続体仮説の独立性" class="level1">
-<h2>連続体仮説の独立性</h2>
-<p>これらを使って，連続体仮説の独立性を証明したいと思います．</p>
-<div class="definition">
-<ul>
-<li><p><span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)
-\mathrel{:=} ({}^{&lt;\kappa} {2}, \supseteq)\)</span>を<span class="sans-serif"><strong><span class="math inline">\(\kappa\)</span>の部分集合を付け足すposet</strong></span>と呼ぶ．</p></li>
-<li><p>基数<span class="math inline">\(\kappa\)</span>について，posets
-<span class="math inline">\(\left\langle\: (\mathbb{P}_i, \leq_i,
-\mathbb{1}_i)  \; \middle|\;  i \in I \:\right\rangle\)</span>の<span class="sans-serif"><strong><span class="math inline">\(\kappa\)</span>-台直積</strong></span>を次で定める：
-<span class="math display">\[\begin{gather*}
-         \prod_{i \in I}^{&lt;\kappa} \mathbb{P}_i \mathrel{:=}
-\left\{\:  p : \text{function}  \;\middle|\;  \mathrm{dom}(p) \in
-[I]^{&lt;\kappa}, \forall i \in \mathrm{dom}(p)\: p(i) \in \mathbb{P}_i
-\:\right\},\\[0em]
-         \mathbb{1} \mathrel{:=} \emptyset,\\[0em]
-         p \leq q \xLeftrightarrow{\mathrm{def}} \mathrm{dom}(p)
-\supseteq \mathrm{dom}(q) \wedge \forall i \in \mathrm{dom}(p)\: p(i)
-\leq_i q(i).
-\end{gather*}\]</span></p></li>
-<li><p><span class="math inline">\(\mathop{\mathsf{Add}}(\kappa, \gamma)
-\mathrel{:=} \prod_{\alpha &lt; \gamma}^{&lt; \kappa}
-\mathop{\mathsf{Add}}(\kappa)\)</span>を<span class="sans-serif"><strong><span class="math inline">\(\kappa\)</span>の部分集合を<span class="math inline">\(\gamma\)</span>個付け加えるposet</strong></span>と呼ぶ．</p></li>
-</ul>
-</div>
-<p>次でみるように，<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>は，<span class="math inline">\(\kappa\)</span>から<span class="math inline">\(2\)</span>への関数を付加するので，特性関数だと思えば確かに<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>は新たな<span class="math inline">\(\kappa\)</span>の部分集合を付け足していると言える．</p>
-<div class="lemma">
-<p><span class="math inline">\(G\)</span>を<span class="math inline">\(V\)</span>上の<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>-ジェネリックフィルターとすると，<span class="math inline">\(V[G] \models \bigcup\dot{G}: \kappa \to
-2\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> まず<span class="math inline">\(G\)</span>がフィルターであり，特に任意の二元が両立することから，<span class="math inline">\(\bigcup G\)</span>は関数となることに注意する．</p>
-<p>なので，あとは<span class="math inline">\(\bigcup G\)</span>が<span class="math inline">\(\kappa\)</span>全域で定義されている事をみればよい．
-ここで，以下の形の集合は<span class="math inline">\(V\)</span>に属する<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>の稠密集合である：
-<span class="math display">\[D_\alpha \mathrel{:=} \left\{\: p \in
-\mathop{\mathsf{Add}}(\kappa)  \;\middle|\;  \alpha \in \mathrm{dom}(p)
-\:\right\}\;(\alpha &lt; \kappa)\]</span> よって，各<span class="math inline">\(\alpha &lt; \kappa\)</span>について<span class="math inline">\(G \cap D_\alpha \neq \emptyset\)</span>.
-以上より<span class="math inline">\(\kappa = \mathrm{dom}(\bigcup
-G)\)</span>.</p>
-</div>
-<p><span class="math inline">\(\kappa\)</span>が正則基数のとき<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>の組合せ論的性質として，次が成り立つことがわかる：</p>
-<div class="definition">
-<p>Poset <span class="math inline">\(\mathbb{P}\)</span>が<span class="sans-serif"><strong><span class="math inline">\(\gamma\)</span>-閉</strong></span><span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span>任意の<span class="math inline">\(\alpha &lt; \gamma\)</span>と降鎖<span class="math inline">\(\left\langle\: p_\beta  \; \middle|\;  \beta &lt;
-\alpha \:\right\rangle\)</span>（<span class="math inline">\(\beta &lt;
-\xi \implies p_\beta \leq p_\xi\)</span>）に対し，下界<span class="math inline">\(p^*\)</span>が存在：<span class="math inline">\(\forall \beta &lt; \alpha\: p^* \leq
-p_\beta\)</span>.</p>
-</div>
-<div class="lemma">
-<p><span class="math inline">\(\kappa\)</span>が正則の時，<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>および<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa,
-\gamma)\)</span>は<span class="math inline">\(\mathrm{cf}(\kappa)\)</span>-閉.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(\gamma &lt; \mathrm{cf}
-\kappa\)</span>として<span class="math inline">\(\left\langle\:
-p_\alpha  \; \middle|\;  \alpha &lt; \gamma
-\:\right\rangle\)</span>を<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>の降鎖とする．
-この時，<span class="math inline">\(\xi &lt; \mathrm{cf}
-\kappa\)</span>かつ<span class="math inline">\(\mathrm{dom}(p) &lt;
-\kappa\)</span>であることから，<span class="math inline">\(\sup_{\alpha
-&lt; \gamma} \mathrm{dom}(p_\alpha) &lt; \kappa\)</span>. よって<span class="math inline">\(p^* \mathrel{:=} \bigcup_{\alpha &lt; \gamma} p_a
-\in \mathop{\mathsf{Add}}(\kappa)\)</span>がこの降鎖の下界となる．</p>
-<p><span class="math inline">\(\mathop{\mathsf{Add}}(\kappa,
-\gamma)\)</span>の方も同様．</p>
-</div>
-<p>なぜこのような性質を考えるのかというと，<span class="math inline">\(\kappa\)</span>-閉なposetによる強制法は<span class="math inline">\(\kappa\)</span>以下の基数を保つからです．
-より具体的に次が成り立ちます：</p>
-<div class="lemma">
-<p><span class="math inline">\(\mathbb{P}\)</span>が<span class="math inline">\(\kappa\)</span>-閉の時，<span class="math inline">\(V[G] \models {}^{&lt; \kappa} {V} \subseteq
-V\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(\mathbb{1} \Vdash \sigma
-\in {}^{&lt;\kappa} {V}\)</span>を満たす<span class="math inline">\(\sigma \in V^{\mathbb{P}}\)</span>を固定し，<span class="math inline">\(D \mathrel{:=} \left\{\: p  \;\middle|\;  p \Vdash
-\sigma \in \check{V} \:\right\}\)</span>が<span class="math inline">\(\mathbb{P}\)</span>で稠密となる事を示そう．
-そこで<span class="math inline">\(p\)</span>を任意に取る． 補題 <a href="#lem:aux-lem">4</a>より<span class="math inline">\(q \Vdash
-\mathrm{dom}(\sigma) = \alpha\)</span>を満たすような<span class="math inline">\(\alpha &lt; \kappa\)</span>と<span class="math inline">\(q \leq p\)</span>が取れる． あとは，<span class="math inline">\(q\)</span>以下の降鎖<span class="math inline">\(\left\langle\: q_\gamma  \; \middle|\;  \gamma
-&lt; \alpha \:\right\rangle\)</span>と<span class="math inline">\(\left\langle\: x_\gamma \in V  \;
-\middle|\;  \gamma &lt; \alpha \:\right\rangle\)</span>で<span class="math inline">\(q_\gamma \Vdash \sigma(\check{\gamma}) =
-\check{x}_\gamma\)</span>を満たすものを，<span class="math inline">\(\kappa\)</span>-閉性を使ってとっていく．
-そして最終的に<span class="math inline">\(q^*\)</span>を<span class="math inline">\(q_\alpha\)</span>の下界とすれば，<span class="math inline">\(p \geq q^* \Vdash \text{“}\sigma = \left\langle
-\check{x}_\gamma | \gamma &lt; \alpha \right\rangle \in
-\check{V}\text{”}\)</span>となるので<span class="math inline">\(q^* \in
-D\)</span>が求めるもの．</p>
-<p>以上から<span class="math inline">\(V[G] \models {}^{&lt; \kappa} {V}
-\subseteq V\)</span>.</p>
-</div>
-<div class="corollary">
-<p><span class="math inline">\(\mathbb{P}\)</span>が<span class="math inline">\(\kappa\)</span>-閉なら<span class="math inline">\(\mathbb{P}\)</span>は<span class="math inline">\(\kappa\)</span>以下の基数を保つ．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(\mathbb{P}\)</span>での強制によって短い列は増えないので，基数の壊れようがない．</p>
-</div>
-<div class="lemma">
-<p><span class="math inline">\(\kappa\)</span>が正則で<span class="math inline">\(G\)</span>が<span class="math inline">\(V\)</span>上<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>-ジェネリックなら<span class="math inline">\(V[G] \models 2^{&lt; \kappa } =
-\kappa\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(2^{&lt; \kappa} \geq
-\kappa\)</span>は明らかなので，<span class="math inline">\(\kappa\)</span>から<span class="math inline">\(2^{&lt;\kappa}\)</span>への全射が付け加わる事がわかればよい．
-特に，<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>は<span class="math inline">\(\kappa\)</span>-閉なので，<span class="math inline">\(2^{&lt;\kappa}\)</span>は<span class="math inline">\(V\)</span>と<span class="math inline">\(V[G]\)</span>で全く同じである事に注意しよう．
-そこで<span class="math inline">\(\left\langle -, - \right\rangle:
-\kappa \times \kappa \stackrel{\sim}{\to}
-\kappa\)</span>を標準的な全単射で，特に各切片が 次の各集合<span class="math inline">\(D_s\)</span>を考えよう： <span class="math display">\[D_s \mathrel{:=} \left\{\:
-p  \;\middle|\;  \exists \alpha &lt; \kappa \: \forall \gamma \in
-\mathrm{dom}(s) \:p(\left\langle \alpha, \gamma \right\rangle) = s(i)
-\:\right\}\;(s \in {}^{&lt;\kappa} {2}).\]</span> いま適当に<span class="math inline">\(p \in
-\mathop{\mathsf{Add}}(\kappa)\)</span>を取れば，<span class="math inline">\(\kappa\)</span>の正則性より<span class="math inline">\(\eta \mathrel{:=} \sup \left\{\:
-\alpha+1  \;\middle|\;  \exists \beta \: \left\langle \alpha, \beta
-\right\rangle \in \mathrm{dom}(p) \:\right\} &lt;
-\kappa\)</span>となる． そこで<span class="math inline">\(p&#39;(\left\langle \eta, \gamma \right\rangle)
-\mathrel{:=} s(\gamma)\;(\gamma &lt;
-\mathrm{dom}(s))\)</span>として，余りは適当に埋めれば，<span class="math inline">\(p&#39; \leq p\)</span>かつ<span class="math inline">\(p&#39; \in D_s\)</span>を満たす． よって各<span class="math inline">\(D_s\)</span>は<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>で稠密である．</p>
-<p>そこで，<span class="math inline">\(V[G]\)</span>で<span class="math inline">\(f \mathrel{:=} \bigcup G\)</span>とおいて，<span class="math inline">\(\mathcal{F} \mathrel{:=} \left\{\:  f(\left\langle
-\alpha, - \right\rangle) \upharpoonright \gamma  \;\middle|\;  \gamma,
-\alpha &lt; \kappa \:\right\}\)</span>とおけば，<span class="math inline">\(|\mathcal{F}| \leq \kappa\)</span>である．
-一方，<span class="math inline">\(s \in {}^{&lt;\kappa}
-{2}\)</span>を取れば，<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa)\)</span>の<span class="math inline">\(\kappa\)</span>-閉性より<span class="math inline">\(s \in V\)</span>であり，<span class="math inline">\(G \cap D_s \neq
-\emptyset\)</span>を満たすので，定義から<span class="math inline">\(s
-\in \mathcal{F}\)</span>となる． よって<span class="math inline">\(2^{&lt;\kappa} \leq |\mathcal{F}| \leq
-\kappa\)</span>であるから，<span class="math inline">\(V[G] \models
-2^{&lt;\kappa} = \kappa\)</span>が成り立つ．</p>
-</div>
-<div class="corollary">
-<p><span class="math inline">\(G\)</span>: <span class="math inline">\(V\)</span>上<span class="math inline">\(\mathop{\mathsf{Add}}(\kappa^+)\)</span>-ジェネリック
-<span class="math inline">\(\implies\)</span> <span class="math inline">\(V[G] \models \text{“}\kappa: \text{基数} \wedge
-2^\kappa = \kappa^+\text{”}\)</span>.</p>
-<p>特に<span class="math inline">\(\mathop{\mathsf{Add}}(\omega_1)\)</span>は実数を一切足さずに連続体仮説を強制する．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> 前の補題より<span class="math inline">\(V[G] \models
-2^\kappa = 2^{&lt; \kappa^+} = \kappa^+\)</span>. <span class="math inline">\(\mathop{\mathsf{Add}}(\omega_1)\)</span>は<span class="math inline">\(\omega_1\)</span>-閉なので可算列は増えず，従って実数も足さない．</p>
-</div>
-<p>このように<span class="math inline">\(\mathrm{CH}\)</span>を強制することも出来ますが，元々は強制法は<span class="math inline">\(\mathrm{CH}\)</span>を破るための発明でした．
-それにはどうすればいいでしょうか？
-取り敢えず，実数を一つ（対角化すれば可算個）付け加えるのは<span class="math inline">\(\mathop{\mathsf{Add}}(\omega)\)</span>で出来ますから，これを<span class="math inline">\(\aleph_2\)</span>回繰り返してやれば良さそうです．
-その際には，上で気にしたように基数を保存するかどうか？というのが重要になってきます．
-だって，<span class="math inline">\(\aleph_2\)</span>個実数を足してやったところで，<span class="math inline">\(\aleph_2^V\)</span>が<span class="math inline">\(V[G]\)</span>で可算になっていたら意味がありませんから．
-その事を確かめるために閉性とともに良く用いられるのが<span class="sans-serif"><strong><span class="math inline">\(\kappa\)</span>-鎖条件</strong></span>です．</p>
-<div class="definition">
-<p><span class="math inline">\(\mathbb{P}\)</span>が<span class="sans-serif"><strong><span class="math inline">\(\kappa\)</span>-鎖条件</strong></span>（<span class="sans-serif"><strong><span class="math inline">\(\kappa\)</span>-chain condition</strong></span>,
-<span class="sans-serif"><strong><span class="math inline">\(\kappa\)</span>-c.c.</strong></span>）を満たす<span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span> <span class="math inline">\(\mathbb{P}\)</span>の反鎖の濃度は<span class="math inline">\(\kappa\)</span>未満．</p>
-</div>
-<p>閉性は「小さい」基数を保つ条件でしたが，鎖条件は「大きな」基数を保つ条件です．</p>
-<div class="theorem">
-<p><a href id="thm:cc-card-pres"></a> <span class="math inline">\(\mathbb{P}\)</span>が<span class="math inline">\(\kappa\)</span>-c.c.を満たすなら<span class="math inline">\(\mathbb{P}\)</span>は<span class="math inline">\(\kappa\)</span>以上の基数を保つ． 即ち<span class="math inline">\(V\)</span>の任意の基数<span class="math inline">\(\lambda \geq \kappa\)</span>について<span class="math inline">\(\mathbb{P} \models \text{“}\check{\lambda}:
-\text{基数}\text{”}\)</span>.</p>
-</div>
-<p>これには次の補題を用いることになります：</p>
-<div class="lemma">
-<p><a href id="lem:cc-approx-fun"></a> <span class="math inline">\(\mathbb{P}\)</span>が<span class="math inline">\(\kappa\)</span>-c.c.で<span class="math inline">\(\dot{f}\)</span>が<span class="math inline">\(\mathbb{P} \Vdash \dot{f}: \check{A} \to
-\check{B}\)</span>を満たす関数の<span class="math inline">\(\mathbb{P}\)</span>-名称なら，<span class="math inline">\(F: A \to [B]^{&lt; \kappa}\)</span>が存在して<span class="math inline">\(\forall x \in \check{A} \:\mathbb{P} \Vdash
-\text{“}\dot{f}(\check{x}) \in \check{F}(\check{x})\text{”}\)</span></p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> 以下のように<span class="math inline">\(F\)</span>を定める： <span class="math display">\[F(x) \mathrel{:=} \left\{\: y \in
-B  \;\middle|\;  \exists p \in \mathbb{P} \: p \Vdash
-\text{“}\dot{f}(\check{x}) = \check{y}\text{”} \:\right\}.\]</span>
-すると，<span class="math inline">\(\mathbb{P} \Vdash \dot{f}(\check{x})
-\in \check{F}(\check{x})\)</span>は明らか． このままだと<span class="math inline">\(F: A \to
-\mathop{\mathcal{P}}(B)\)</span>ということしかわからないので，<span class="math inline">\(|F(x)| &lt; \lambda\)</span>を示そう．
-そこで，定義により各<span class="math inline">\(y \in
-F(x)\)</span>に対し<span class="math inline">\(p_y \Vdash
-\dot{f}(\check{x}) = \check{y}\)</span>を取り，<span class="math inline">\(A_x \mathrel{:=} \left\{\: p_y \in
-\mathbb{P}  \;\middle|\;  y \in F(x) \:\right\}\)</span>とおく．
-ここで，<span class="math inline">\(p_y \mathrel{\|}
-p_z\)</span>とすると，<span class="math inline">\(q \leq p_y,
-p_z\)</span>を取れば<span class="math inline">\(q \Vdash
-\text{“}\check{y} = \dot{f}(\check{x}) =
-\check{z}\text{”}\)</span>となり，定理 <a href="#thm:V-truth-emb-generic">2</a>から<span class="math inline">\(y =
-z\)</span>となります． この事から，特に対応<span class="math inline">\(y
-\mapsto p_y\)</span>は単射なので<span class="math inline">\(|F(x)| \leq
-|A_x|\)</span>となり，更に<span class="math inline">\(A_x\)</span>は反鎖となることがわかります．
-すると，<span class="math inline">\(\kappa\)</span>-c.c.から<span class="math inline">\(|F(x)| \leq |A_x| &lt;
-\kappa\)</span>を得ます．これが示したかったことでした．</p>
-</div>
-<div class="proof">
-<p><em>Proof of Theorem <a href="#thm:cc-card-pres">8</a>.</em>
-基数の極限は基数であり，極限基数は正則基数の極限で書けるので，<span class="math inline">\(\kappa\)</span>以上の正則基数が保たれる事を示せばよい．</p>
-<p>そこで，任意の正則基数<span class="math inline">\(\lambda \geq
-\kappa\)</span>と<span class="math inline">\(\gamma &lt;
-\lambda\)</span>に対し，<span class="math inline">\(\mathbb{P} \Vdash
-\dot{f}: \check{\gamma} \to \check{\lambda}\)</span>なら<span class="math inline">\(\mathbb{P} \Vdash \text{“}\dot{f}:
-\text{有界}\text{”}\)</span>となる事を示しましょう． この時，上の補題 <a href="#lem:cc-approx-fun">9</a>から<span class="math inline">\(F: \gamma
-\to [\lambda]^{&lt;\kappa}\)</span>で任意の<span class="math inline">\(\alpha &lt; \gamma\)</span>に対し<span class="math inline">\(p \Vdash \text{“}\dot{f}(\check{\alpha})\text{”}
-\in \check{F}(\check{\alpha})\)</span>を満たす関数が存在します．
-今，<span class="math inline">\(\lambda \geq \kappa\)</span>かつ<span class="math inline">\(|F(\alpha)| &lt; \gamma\)</span>であるので，<span class="math inline">\(\lambda\)</span>の正則性より<span class="math inline">\(\xi \mathrel{:=} \sup_{\alpha &lt; \gamma} \sup
-F(\alpha) &lt; \lambda\)</span>となります． すると，各<span class="math inline">\(\alpha &lt; \gamma\)</span>について<span class="math inline">\(p \Vdash \dot{f}(\check{\alpha}) \leq \sup
-\check{F}(\check{\alpha}) \leq \gamma &lt; \lambda\)</span>.</p>
-</div>
-<div class="fact">
-<p><span class="math inline">\(\mathop{\mathsf{Add}}(\kappa,
-\gamma)\)</span>は<span class="math inline">\((2^{&lt;\kappa})^+\)</span>-c.c.を持つ．</p>
-</div>
-<p>この事実の証明には<span class="math inline">\(\Delta\)</span>-システム補題を使いますが，新しい概念を導入するのが面倒になったのでやりません．
-証明じたいはそこまで面倒なものではないので，気になった人はKunen <span class="citation"><a href="#ref-Kunen:2011" role="doc-biblioref"> [4]</a></span>などを参考にしてください．</p>
-<div class="corollary">
-<p><span class="math inline">\(\mathop{\mathsf{Add}}(\omega,
-\gamma)\)</span>は<span class="math inline">\(\omega_1\)</span>-c.c.を持つ． 特に，<span class="math inline">\(\mathop{\mathsf{Add}}(\omega,
-\gamma)\)</span>は全ての基数を保存する．</p>
-</div>
-<div class="lemma">
-<p>基数<span class="math inline">\(\lambda\)</span>に対し，<span class="math inline">\(\mathop{\mathsf{Add}}(\omega, \lambda) \Vdash
-2^{\aleph_0} \geq \lambda\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> 上の系から<span class="math inline">\(\mathop{\mathsf{Add}}(\omega,
-\lambda)\)</span>は全ての基数を保つので，<span class="math inline">\(\lambda\)</span>は依然として基数であることに注意．</p>
-<p>そこで<span class="math inline">\(G\)</span>を<span class="math inline">\(V\)</span>上の<span class="math inline">\(\mathop{\mathsf{Add}}(\omega,
-\lambda)\)</span>-ジェネリックフィルターとして，以下のように<span class="math inline">\(f_\alpha : \omega \to 2\)</span>を定める： <span class="math display">\[f_\alpha(n) \mathrel{:=} \left(\bigcup
-G\right)(\alpha, n)\;(n &lt; \omega, \alpha &lt; \lambda).\]</span>
-この時，次の<span class="math inline">\(D_n,
-E^\alpha_\beta\)</span>はそれぞれ<span class="math inline">\(\mathop{\mathsf{Add}}(\omega,
-\lambda)\)</span>で稠密である： <span class="math display">\[\begin{gather*}
-   D_n \mathrel{:=} \left\{\: p \in \mathop{\mathsf{Add}}(\omega,
-\lambda)  \;\middle|\;  \forall \alpha \in \mathrm{dom}(p) \: n \in
-\mathrm{dom} p(\alpha) \:\right\}\; (n &lt; \omega)\\[0em]
-  E^\alpha_\beta \mathrel{:=} \left\{\: p \in
-\mathop{\mathsf{Add}}(\omega, \lambda)  \;\middle|\;  \exists n \in
-\mathrm{dom} p(\alpha) \cap \mathrm{dom} p(\beta) \: p(\alpha)(n) \neq
-p(\beta)(n) \:\right\} \; (\alpha &lt; \beta &lt; \lambda).
-\end{gather*}\]</span> すると，<span class="math inline">\(D_n \cap G
-\neq \emptyset\)</span>より各<span class="math inline">\(f_\alpha :
-\omega \to 2\)</span>であり，<span class="math inline">\(E^\alpha_\beta
-\cap G \neq \emptyset\)</span>より任意の<span class="math inline">\(\alpha &lt; \beta &lt;
-\lambda\)</span>に対して<span class="math inline">\(f_\alpha \neq
-f_\beta\)</span>となるから，<span class="math inline">\(\left\{ f_\alpha
-\right\}_\alpha\)</span>は<span class="math inline">\(\lambda\)</span>の相異なる実数の列である．
-よって<span class="math inline">\(V[G] \models 2^\omega \geq
-\check{\lambda}\)</span>.</p>
-</div>
-<p>よって，<span class="math inline">\(\mathop{\mathsf{Add}}(\omega,
-\aleph_2)\)</span>で強制すれば，<span class="math inline">\(\mathrm{CH}\)</span>を破ることが出来た．
-実は，適切な仮定の下で<span class="math inline">\(\mathop{\mathsf{Add}}(\omega,
-\lambda)\)</span>による強制拡大における連続体の濃度は決定できる．</p>
-<div class="lemma">
-<p><span class="math inline">\(\mathbb{P}\)</span>が<span class="math inline">\(\lambda\)</span>-c.c.を満たし<span class="math inline">\(|\mathbb{P}| = \nu\)</span>とする． 基数<span class="math inline">\(\mu\)</span>に対して<span class="math inline">\(\theta \mathrel{:=}
-(\nu^{&lt;\lambda})^\mu\)</span>とすると<span class="math inline">\(\mathbb{P} \Vdash 2^{\check{\mu}} \leq
-\check{\theta}\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> まず，この補題の<span class="math inline">\(\nu^{&lt;\lambda}\)</span>というのは，<span class="math inline">\(\mathbb{P}\)</span>の完備化の濃度の上界である．</p>
-<p>鎖条件は稠密埋め込みによって保たれることはすぐにわかる． そこで<span class="math inline">\(\mathbb{P}\)</span>の代わりに完備化<span class="math inline">\(\mathbb{B} =
-\mathbb{B}(\mathbb{P})\)</span>を代わりに考えよう． <span class="math inline">\(\mathbb{B}\)</span>は<span class="math inline">\(\mathbb{P}\)</span>の全ての部分集合の上限・下限を付け足して得られる訳だが，「重複」を除いて考えれば，<span class="math inline">\(\mathbb{P}\)</span>の反鎖の上限・下限だけを考えればよい．
-いま，<span class="math inline">\(\mathbb{P}\)</span>は<span class="math inline">\(\lambda\)</span>-c.c.を満たすから，反鎖の総数は高々<span class="math inline">\(\nu^{&lt;\lambda}\)</span>個しかない． よって<span class="math inline">\(|\mathbb{B}| \leq
-\nu^{&lt;\lambda}\)</span>である．</p>
-<p>そこで<span class="math inline">\(\dot{x}\)</span>を<span class="math inline">\(\mathbb{P} \Vdash_{\mathbb{B}} \dot{x} \subseteq
-\check{\mu}\)</span>を満たすものとする． このとき， <span class="math display">\[F_{\dot{x}}(\alpha) \mathrel{:=} \left\|
-\check{\alpha} \in \dot{x} \right\|_{\,\mathbb{B}}\]</span>
-により写像<span class="math inline">\(F_{\dot{x}}: \mu \to
-\mathbb{B}\)</span>が定まる． このような写像の総数は<span class="math inline">\(|{}^{\mu} {\mathbb{B}}| = |\mathbb{B}|^\mu \leq
-(\nu^{&lt;\lambda})^\mu = \theta\)</span>. <span class="math inline">\(\mathbb{P} \Vdash \text{“}\dot{x} =
-\dot{y}\text{”}\)</span>ならば<span class="math inline">\(F_{\dot{x}} =
-F_{\dot{y}}\)</span>となるから， よって<span class="math inline">\(\mu\)</span>の部分集合の名称は本質的に<span class="math inline">\(\theta\)</span>個しか存在しないので，<span class="math inline">\(\mathbb{P} \Vdash 2^{\mu} \leq
-\check{\theta}\)</span>.</p>
-</div>
-<div class="corollary">
-<p><span class="math inline">\(\mathrm{GCH}\)</span>を仮定する． <span class="math inline">\(\mathrm{cf} \lambda &gt; \omega\)</span>なら<span class="math inline">\(\mathop{\mathsf{Add}}(\omega, \lambda) \Vdash
-2^{\omega} = \check{\lambda}\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(|\mathop{\mathsf{Add}}(\omega, \lambda)| =
-[\lambda]^{&lt;\omega} \times 2^{&lt;\omega} = \lambda \times \omega =
-\lambda\)</span>. そこで，先の補題において<span class="math inline">\(\lambda \mathrel{:=} \omega_1\)</span>, <span class="math inline">\(\nu \mathrel{:=} \lambda\)</span>, <span class="math inline">\(\mu \mathrel{:=} \omega\)</span>とおけば， <span class="math inline">\(\theta = (\lambda^{&lt;\omega_1})^\omega =
-\lambda^\omega = \lambda\)</span>（最後の<span class="math inline">\(=\)</span>は<span class="math inline">\(\mathrm{GCH}\)</span>および<span class="math inline">\(\mathrm{cf} \lambda &gt; \omega\)</span>より）．
-よって<span class="math inline">\(\mathop{\mathsf{Add}}(\omega, \lambda)
-\Vdash 2^\omega = \check{\lambda}.\)</span></p>
-</div>
-</section>
-<section id="hamkinsの自然主義強制法" class="level1">
-<h2>Hamkinsの〈自然主義〉強制法</h2>
-<p>最後に，Hamkins <span class="citation"><a href="#ref-Hamkins:2012qv" role="doc-biblioref">
-[1]</a></span>らの「自然主義的」な強制法の説明について説明しましょう．
-そのままでは<span class="math inline">\(V^{\mathbb{B}}\)</span>はBoole値モデルであって普通のモデルではないが，それを<span class="math inline">\(\mathbb{B}\)</span>上の超フィルターで割ることによって通常の（定義可能なクラス）モデルを得よう，という考え方です．</p>
-<div class="definition">
-<p><span class="math inline">\(\mathcal{U}\)</span>を<span class="math inline">\(\mathbb{B}\)</span>上の超フィルターとする．
-この時，<span class="math inline">\(V^{\mathbb{B}}/\mathcal{U}\)</span>,
-<span class="math inline">\(\check{V}_{\mathcal{U}}\)</span>および<span class="math inline">\(j_{\mathcal{U}}: V \to
-\check{V}_{\mathcal{U}}\)</span>を次で定める： <span class="math display">\[\begin{gather*}
-  \dot{x} \sim_{\mathcal{U}} \dot{y} \xLeftrightarrow{\mathrm{def}}
-\left\| \dot{x} = \dot{y} \right\|_{\,} \in \mathcal{U}, \qquad{}
-  [\dot{x}]_{\mathcal{U}} \mathrel{:=} \left(\left\{\: \dot{y} \in
-V^{\mathbb{B}}  \;\middle|\;  \dot{x} \sim_{\mathcal{U}} \dot{y}
-\:\right\} \text{の中でランク最小のもの全体}\right)\\[0em]{}
-  [\dot{x}]_{\mathcal{U}} \mathrel{E} [\dot{y}]_{\mathcal{U}}
-\xLeftrightarrow{\mathrm{def}} \left\| \dot{x} \in \dot{y} \right\|_{\,}
-\in \mathcal{U},\qquad
-  V^{\mathbb{B}} / \mathcal{U} \mathrel{:=} (\left\{\:
-[\dot{x}]_{\mathcal{U}}  \;\middle|\;  \dot{x} \in V^{\mathbb{B}}
-\:\right\}, \mathrel{E}),\\[0em]
-  \check{V}_{\mathcal{U}} \mathrel{:=} \left\{\: [\sigma]_{\mathcal{U}}
-\in V^{\mathbb{B}}/\mathcal{U}  \;\middle|\;  \left\| \sigma \in
-\check{V} \right\|_{\,} \in \mathcal{U} \:\right\},\\[0em]
-  j_{\mathcal{U}}(x) \mathrel{:=} [\check{x}]_{\mathcal{U}}.
-\end{gather*}\]</span></p>
-<p><span class="math inline">\(\check{V}_\mathcal{U}\)</span>を<span class="sans-serif"><strong>Boole超冪</strong></span>と呼ぶ．</p>
-</div>
-<div class="theorem">
-<p>任意のcBa <span class="math inline">\(\mathbb{B}\)</span>に対して，定義可能なクラスへの初等埋め込み<span class="math inline">\(j: V \xrightarrow{\prec} \bar{V}\)</span>と<span class="math inline">\(\bar{V}\)</span>上の<span class="math inline">\(\bar{\mathbb{B}} \mathrel{:=}
-j(\mathbb{B})\)</span>-ジェネリックフィルター<span class="math inline">\(\bar{G} \in V\)</span>が存在する． <span class="math display">\[V \prec \bar{V} \subseteq
-\bar{V}[\bar{G}].\]</span> 特に，<span class="math inline">\(\bar{V}[\bar{G}]\)</span>と<span class="math inline">\(j\)</span>は<span class="math inline">\(V\)</span>で定義可能クラスになっている．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(\mathcal{U}\)</span>を適当な<span class="math inline">\(\mathbb{B}\)</span>上の超フィルターとして，<span class="math inline">\(\bar{V} \mathrel{:=}
-\check{V}_{\mathcal{U}}\)</span>, <span class="math inline">\(j
-\mathrel{:=} j_{\mathcal{U}}\)</span>，<span class="math inline">\(\bar{G} \mathrel{:=}
-[\dot{G}]_{\mathcal{U}}\)</span>とおけばよい．</p>
-</div>
-<p>ここで重要なのは，<span class="math inline">\(\mathcal{U}\)</span>は超フィルターなら<span class="sans-serif"><strong>なんでもいい</strong></span>という事です．
-これは，<span class="math inline">\(V\)</span>は普通の<span class="math inline">\(\in\)</span>-モデルであるのに対して，<span class="math inline">\(\check{V}_{\mathcal{U}}\)</span>などは一般に整礎とは限らない<span class="math inline">\(E\)</span>を所属関係に持ち，更に<span class="math inline">\(\bar{G} \in V\)</span>は（メタ的に<span class="math inline">\(V\)</span>上と見做せるにしても）<span class="math inline">\(\bar{V}\)</span>上のジェネリックフィルターであって<span class="math inline">\(V\)</span>上のものではないためです．</p>
-<p>更に，Łośの定理に相当する，次の定理が成り立ちます：</p>
-<div class="theorem">
-<p><a href id="thm:los"></a> 超フィルター<span class="math inline">\(\mathcal{U}\)</span>に対し<span class="math inline">\(\left\| \varphi(\tau) \right\|_{\,} \in
-\mathcal{U} \iff V^{\mathbb B} / \mathcal{U} \models
-\varphi([\tau]_{\mathcal{U}})\)</span>.</p>
-</div>
-<p>これには，次の定理が必要になります：</p>
-<div class="theorem">
-<p>論理式<span class="math inline">\(\varphi[x,
-\vec{y}]\)</span>に対し，<span class="math inline">\(\dot{x} \in
-V^{\mathbb{B}}\)</span>で<span class="math inline">\(\left\| \exists x
-\: \varphi[x, \vec{\sigma}] \right\|_{\,} = \left\| \varphi[\dot{x},
-\vec{\sigma}] \right\|_{\,}\)</span>を満たすものが存在する．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(b \mathrel{:=} \left\|
-\exists x \: \varphi(\dot{x}) \right\|_{\,}\)</span>とすると，定義から，
-<span class="math display">\[b = \sum_{\dot{x} \in V^\mathbb{B}} \left\|
-\varphi(\dot{x}) \right\|_{\,}.\]</span> そこで<span class="math inline">\(S \mathrel{:=} \left\{\:  \left\| \varphi(\dot{x})
-\right\|_{\,}  \;\middle|\;  \dot{x} \in V^{\mathbb{B}}
-\:\right\}\)</span>とおいて，<span class="math inline">\(S\)</span>の元以下の所で極大な反鎖<span class="math inline">\(A \subseteq \mathop{\downarrow} S\)</span>を取る．
-この時<span class="math inline">\(\sum A = b\)</span>. そこで，各元<span class="math inline">\(p \in A\)</span>に対して，<span class="math inline">\(p \leq \left\| \varphi(\sigma_p)
-\right\|_{\,}\)</span>となるような<span class="math inline">\(\sigma_p\)</span>を固定しておく． すると，<span class="math inline">\(\dot{x} \mathrel{:=} \left\{\: \left\langle \tau,
-p \cdot q \right\rangle  \;\middle|\;  p \in A, \left\langle \tau, q
-\right\rangle \in \sigma_p \:\right\}\)</span>が求めるものとなる．
-定め方より各<span class="math inline">\(p \in A\)</span>に対し<span class="math inline">\(p \leq \left\| \varphi(\dot{x})
-\right\|_{\,}\)</span>となるので<span class="math inline">\(b = \sum A
-\leq \left\| \varphi(\dot{x}) \right\|_{\,}\)</span>. 一方で<span class="math inline">\(\dot{x} \in
-V^{\mathbb{B}}\)</span>なので定義より<span class="math inline">\(\left\|
-\varphi(\dot{x}) \right\|_{\,} \in S\)</span>となるので，<span class="math inline">\(\left\| \varphi(\dot{x}) \right\|_{\,} \leq \sum S
-= b\)</span>.</p>
-</div>
-<div class="proof">
-<p><em>Proof of Theorem <a href="#thm:los">10</a>.</em>
-原子論理式については，定義から明らか．</p>
-<p>複合論理式については，論理式の長さに関する帰納法で示す．
-Boole結合について： <span class="math display">\[\begin{alignat*}
-{2}
-  \left\| \neg \varphi \right\|_{\,} = - \left\| \varphi \right\|_{\,}
-\in \mathcal{U}
-  &amp;\iff \left\| \varphi \right\|_{\,} \notin \mathcal{U}
-&amp;\qquad&amp; (\because\ \mathcal{U}: \text{フィルタ})\\[0em]
-  &amp;\iff V^{\mathbb B}/\mathcal{U} \nvDash \varphi &amp;&amp;
-(\text{帰納法の仮定})\\[0em]
-  &amp;\iff V^{\mathbb B}/\mathcal{U} \models \neg \varphi.\\[0em]
-  \left\| \varphi \wedge \psi \right\|_{\,} = \left\| \varphi
-\right\|_{\,} \cdot \left\| \psi \right\|_{\,} \in \mathcal{U}
-  &amp;\iff \left\| \varphi \right\|_{\,}, \left\| \psi \right\|_{\,}
-\in \mathcal{U} &amp; &amp; (\mathcal{U}: \text{フィルタ}) \\[0em]
-  &amp;\iff V^{\mathbb{B}}/\mathcal{U} \models \varphi, \psi &amp;&amp;
-(\text{帰納法の仮定})\\[0em]
-  &amp;\iff V^{\mathbb{B}}/\mathcal{U} \models \varphi \wedge \psi
-\end{alignat*}\]</span>
-最後に量化子について．特に存在量化だけ考えればよい． 極大原理により<span class="math inline">\(\varphi(x)\)</span>に対して<span class="math inline">\(\left\| \varphi(\dot{x}) \right\|_{\,} = \left\|
-\exists x \: \varphi(x) \right\|_{\,}\)</span>となる<span class="math inline">\(\dot{x}\)</span>を取れば， <span class="math display">\[\begin{align*}
-  \left\| \exists x \: \varphi(x) \right\|_{\,} = \left\|
-\varphi(\dot{x}) \right\|_{\,} \in \mathcal{U}
-  \iff V^{\mathbb{B}}/{\mathcal{U}} \models
-\varphi([\dot{x}]_{\mathcal{U}}) \implies V^{\mathbb{B}}/\mathcal{U}
-\models \exists x \: \varphi(x).
-\end{align*}\]</span> また，<span class="math inline">\(V^{\mathbb{B}}/\mathcal{U} \models \exists x \:
-\varphi(x)\)</span>とすると， <span class="math inline">\([\dot{y}] \in
-V^{\mathbb{B}}/\mathcal{U}\)</span>があって， <span class="math display">\[\begin{alignat*}
-{2}
-  V^{\mathbb{B}}/\mathcal{U} \models \exists x \: \varphi(x)
-  &amp;\implies V^{\mathbb{B}}/\mathcal{U} \models
-\varphi([\dot{y}]_{\mathcal{U}})\\[0em]
-  &amp;\iff \left\| \exists x \: \varphi(x) \right\|_{\,} =
-\sum_{\dot{z}} \left\| \varphi(\dot{z}) \right\|_{\,} \geq \left\|
-\varphi(\dot{y}) \right\|_{\,} \in \mathcal{U} &amp;\quad&amp;
-(\text{帰納法の仮定}).\\[0em]
-  &amp;\implies \left\| \exists x \: \varphi(x) \right\|_{\,} \in
-\mathcal{U} &amp;&amp; (\mathcal{U}: \text{フィルタ}).
-\end{alignat*}\]</span> よって<span class="math inline">\(\left\|
-\exists x \: \varphi(x) \right\|_{\,} \in \mathcal{U} \iff
-V^{\mathbb{B}}/\mathcal{U} \models \exists x \in
-\varphi(x)\)</span>.</p>
-</div>
-<div class="corollary">
-<p><span class="math inline">\(V^{\mathbb{B}}/\mathcal{U} \models
-\mathrm{ZFC}\)</span>.</p>
-</div>
-<p>つまり，強制法とは<span class="math inline">\(\left\| \varphi
-\right\|_{\,} \in \mathcal{U}\)</span>を満たす超フィルタを見付けて<span class="math inline">\(V^{\mathbb{B}}/\mathcal{U}\)</span>を考えることに外ならなかった訳です．
-そして，多くの場合は<span class="math inline">\(\left\| \varphi
-\right\|_{\,} =
-\mathbb{1}\)</span>なので，これは自明になりたっていた，という事です．</p>
-<p>特に，ジェネリックフィルタ<span class="math inline">\(G\)</span>によるBoole超冪である場合は，<span class="math inline">\(\check{V}_G \simeq V\)</span>となります：</p>
-<div class="theorem">
-<p>必ずしも<span class="math inline">\(V\)</span>に属するとは限らない超フィルタ<span class="math inline">\(U\)</span>について，次は同値：</p>
-<ol>
-<li><p><a href id="item:U-generic"></a><span class="math inline">\(U\)</span>が<span class="math inline">\(V\)</span>上ジェネリック</p></li>
-<li><p><a href id="item:jU-iso"></a><span class="math inline">\(j_U\)</span>は自明で<span class="math inline">\(V\)</span>から<span class="math inline">\(\check{V}_U\)</span>への同型射となる．</p></li>
-</ol>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(\href{\#item:U-generic}{(1)} \implies
-\href{\#item:jU-iso}{(2)}\)</span>を示す． <span class="math inline">\([\sigma] \in \check{V}_U\)</span>をとれば，<span class="math inline">\(b \mathrel{:=} \left\| \sigma \in \check{V}
-\right\|_{\,} \in U\)</span>である． この時，<span class="math inline">\(A \mathrel{:=} \left\{\:  \left\| \sigma =
-\check{x} \right\|_{\,}  \;\middle|\;  x \in V, \left\| \sigma =
-\check{x} \right\|_{\,} \neq \mathbb{0} \:\right\} \in V\)</span>は<span class="math inline">\(b\)</span>以下の極大反鎖なので，<span class="math inline">\(U\)</span>のジェネリック性から<span class="math inline">\(U \cap A \neq \emptyset\)</span>.
-そこで唯一に決まる<span class="math inline">\(\left\| \sigma = \check{x}
-\right\|_{\,} \in U\)</span>が取れ，<span class="math inline">\([\sigma]
-= [\check{x}] = j_U(x)\)</span>を得る． したがって<span class="math inline">\(j_U\)</span>は全射であり，初等性から同型となる．</p>
-<p>逆に<span class="math inline">\(\href{\#item:jU-iso}{(2)} \implies
-\href{\#item:U-generic}{(1)}\)</span>を示す． <span class="math inline">\(j_U\)</span>を同型とする． <span class="math inline">\(A \in V\)</span>を<span class="math inline">\(\mathbb{B}\)</span>の極大反鎖とした時，<span class="math inline">\(a \in A\)</span>に対し<span class="math inline">\(a = \left\| \check{a} = \sigma
-\right\|_{\,}\)</span>を満たすような<span class="math inline">\(\mathbb{B}\)</span>-名称<span class="math inline">\(\sigma \in V^{\mathbb{B}}\)</span>が取れる．
-このとき<span class="math inline">\(\left\| \tau \in \check{A}
-\right\|_{\,} = \mathbb{1}\)</span>となるので，特に<span class="math inline">\(\left\| \tau \in \check{V} \right\|_{\,} =
-\mathbb{1}\)</span>となり<span class="math inline">\([\tau] \in
-\check{V}_U\)</span>. いま，<span class="math inline">\(j_U\)</span>は同型なので，<span class="math inline">\(\left\| \sigma = \check{x} \right\|_{\,} \in
-U\)</span>を満たす<span class="math inline">\(x \in
-V\)</span>が存在し，更に<span class="math inline">\(\left\| \sigma \in
-\check{a} \right\|_{\,}\)</span>より<span class="math inline">\(x \in
-A\)</span>でなくてはならない． すると<span class="math inline">\(x =
-\left\| x = \sigma \right\|_{\,} \in U\)</span>となり，<span class="math inline">\(x \in A \cap U \neq \emptyset\)</span>を得，
-従って<span class="math inline">\(U\)</span>は<span class="math inline">\(V\)</span>上ジェネリック．</p>
-</div>
-</section>
-<section id="通常の超冪とboole超冪の関係" class="level1">
-<h2>通常の超冪とBoole超冪の関係</h2>
-<p>以下では，「Boole超冪」<span class="math inline">\(\check{V}_{\mathcal{U}}\)</span>が本当に超冪の一般化となっている事を見ます．
-そのために，<span class="math inline">\(\check{V}_{\mathcal{U}}\)</span>の代数的な表示を与えることにしましょう．</p>
-<div class="definition">
-<ul>
-<li><p>極大反鎖<span class="math inline">\(A, B \subseteq
-\mathbb{B}\)</span>に対し，<span class="math inline">\(\forall x \in A
-\: \exists y \in B \: x \leq y\)</span>が成り立つとき，<span class="math inline">\(A\)</span>は<span class="math inline">\(B\)</span>の<span class="sans-serif"><strong>細分</strong></span>であるといい<span class="math inline">\(A \leq B\)</span>と書く．</p></li>
-<li><p>極大反鎖<span class="math inline">\(A, B\)</span>に対し，<span class="math inline">\(A \wedge B \mathrel{:=} \left\{\: a \cdot
-b  \;\middle|\;  a \in A, b \in B, a\cdot b &gt; 0
-\:\right\}\)</span>は<span class="math inline">\(A \wedge B \leq A,
-B\)</span>となる最大の極大反鎖である．</p></li>
-<li><p><span class="math inline">\(f: A \to M\)</span>が<span class="sans-serif"><strong>被覆関数</strong></span> <span class="math inline">\(\xLeftrightarrow{\mathrm{def}}\)</span> <span class="math inline">\(A\)</span>は<span class="math inline">\(\mathcal{B}\)</span>の極大反鎖．</p></li>
-<li><p><span class="math inline">\(f: A \to M\)</span>を被覆関数，<span class="math inline">\(B \leq A\)</span>を<span class="math inline">\(A\)</span>の細分とする時，<span class="math inline">\(f\)</span>の<span class="math inline">\(B\)</span>への<span class="sans-serif"><strong>簡約</strong></span>(<span class="math inline">\(f \mathbin{\downarrow} B\)</span>)を次で定める：
-<span class="math display">\[(f \mathbin{\downarrow} B)(b) \mathrel{:=}
-f(a) \quad \text{for the unique } a \in A \text{ with } a \geq
-b.\]</span></p></li>
-<li><p><span class="math inline">\(M^{\mathop{\downarrow} \mathbb{B}}
-\mathrel{:=} \left\{\: f: A \to M  \;\middle|\;  f: \text{被覆関数}
-\:\right\}\)</span>．</p></li>
-<li><p><span class="math inline">\(f, g \in M^{\mathop{\downarrow}
-\mathbb{B}}\)</span>と超フィルタ<span class="math inline">\(\mathcal{U}\)</span>に対し，<span class="math inline">\(f \equiv_\mathcal{U} g\)</span>を次で定める：
-<span class="math display">\[f \equiv_{\mathcal{U}} g \iff \sum
-\left\{\: c \in A \wedge B  \;\middle|\;  (f \mathbin{\downarrow} (A
-\wedge B))(c) = (g \mathbin{\downarrow} (A \wedge B))(c) \:\right\} \in
-\mathcal{U}\]</span> <span class="math inline">\(f\)</span>の<span class="math inline">\(\equiv_\mathcal{U}\)</span>に関する同値類を<span class="math inline">\([f]^*_{\mathcal{U}}\)</span>と表す．</p></li>
-<li><p><span class="math inline">\(M^{\mathop{\downarrow}
-\mathbb{B}}_\mathcal{U} \mathrel{:=} \left\{\:
-[f]^*_{\mathcal{U}}  \;\middle|\;  f \in M^{\mathop{\downarrow}
-\mathbb{B}} \:\right\}\)</span>を関数的Boole超冪と呼ぶ.</p>
-<p>関係記号<span class="math inline">\(R\)</span>の解釈は次で定める：
-<span class="math display">\[M^{\mathop{\downarrow}
-\mathbb{B}}_\mathcal{U} \models R([f_1], \dots, [f_n])
-\xLeftrightarrow{\mathrm{def}} \sum \left\{\: c \in \bigwedge_{1 \leq i
-\leq n} \mathrm{dom}(f_i)  \;\middle|\;  M \models R(f_1(c), \dots
-f_n(c)) \:\right\} \in \mathcal{U}.\]</span></p></li>
-<li><p><span class="math inline">\(x \in M\)</span>に対し，<span class="math inline">\(\hat{x}(\mathbb{1}) = x\)</span>により<span class="math inline">\(\hat{x}: \left\{ \mathbb{1} \right\} \to
-M\)</span>を定める． <span class="math inline">\(\hat{x} \in
-M^{\mathop{\downarrow} \mathbb B}\)</span>であり，<span class="math inline">\(j(x) = \hat{x}\)</span>は初等埋め込み．</p></li>
-</ul>
-</div>
-<div class="theorem">
-<p>次の図式を可換にする同型<span class="math inline">\(\pi\)</span>が存在する：</p>
-<div class="center">
-<span class="img-fluid"><object class="img-thumbnail media-object" type="image/svg+xml" data="/math/boolean-valued-model-and-forcing/image-1.svg"><img src="/math/boolean-valued-model-and-forcing/image-1.png" alt="Diagram"></object></span>
-</div>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(f: A \to M \in
-M^{\mathop{\downarrow} \mathbb{B}}\)</span>に対して，<span class="math inline">\(\pi(f) \mathrel{:=} \tau_f \in M^{\mathbb
-B}\)</span>を次で定める： <span class="math display">\[\tau_f
-\mathrel{:=} \left\{\:  \left\langle \check{x}, a
-\right\rangle  \;\middle|\;  a \in A, x \in f(a)  \:\right\}.\]</span>
-ここで，<span class="math inline">\(B \leq A\)</span>なら定義より<span class="math inline">\(\left\| \tau_f = \tau_{f \mathbin{\downarrow} B}
-\right\|_{\,} = \mathbb{1}\)</span>かつ<span class="math inline">\(a
-\leq \left\| \tau_f = \check{f(a)}
-\right\|_{\,}\)</span>となることに注意しよう．</p>
-<p>まずこの対応が<span class="math inline">\(\sim\)</span>と<span class="math inline">\(\equiv\)</span>を保つことを観よう． そこで，<span class="math inline">\(f : A \to M\)</span>, <span class="math inline">\(g: B \to M\)</span>を任意にとって<span class="math inline">\(C \mathrel{:=} A \wedge B\)</span>かつ<span class="math inline">\(f^* = f \mathbin{\downarrow} C\)</span>, <span class="math inline">\(g^* \mathrel{:=} g \mathbin{\downarrow}
-C\)</span>とおく． 今，任意の<span class="math inline">\(c \in
-C\)</span>について， <span class="math display">\[\begin{align*}
-  c \cdot \left\| \tau_{f^*} = \tau_{g^*} \right\|_{\,} = c \cdot
-\left\| \check{f^*(c)} = \check{g^*(c)} \right\|_{\,} =
-  \begin{cases}
-   c &amp; (f^*(c) = g^*(c))\\[0em]
-   0 &amp; (\text{otherwise})
-  \end{cases}
-\end{align*}\]</span> したがって， <span class="math display">\[\begin{align*}
-  f \equiv_\mathcal{U} g
-  &amp;\iff \left\| \tau_f = \tau_g \right\|_{\,} = \sum \left\{\: c \in
-C  \;\middle|\;  (f \mathbin{\downarrow} C)(c) = (g \mathbin{\downarrow}
-C)(c) \:\right\} \in \mathcal{U}\\[0em]
-  &amp;\iff \tau_f \sim_{\mathcal{U}}  \tau_g.
-\end{align*}\]</span> 以上から，写像<span class="math inline">\([f]^*_{\mathcal{U}} \mapsto
-[\tau_f]_{\mathcal{U}}\)</span>はwell-definedであり単射となる．
-また，各関係記号についても同様の議論から<span class="math inline">\(\check{M}_{\mathcal{U}} \models
-R([\tau_f]_{\mathcal{U}}) \iff M^{\mathop{\downarrow}
-\mathbb{B}}_\mathcal{U} \models
-R([f]^*_{\mathcal{U}})\)</span>が言える．</p>
-<p>よって，あとはこの対応が全射であることが言えればよい． そこで，<span class="math inline">\([\tau]_\mathcal{U} \in
-\check{M}_\mathcal{U}\)</span>を取ると，<span class="math inline">\(\sim_{\mathcal{U}}\)</span>の定義から<span class="math inline">\(\left\| \tau \in \check{V} \right\|_{\,} =
-\mathbb{1}\)</span>であるとしてよい． そこで，<span class="math inline">\(A = \left\{\: \left\| \tau = \check{x}
-\right\|_{\,}  \;\middle|\;  x \in M, \left\| \tau = \check{x}
-\right\|_{\,} \neq \mathbb{0} \:\right\}\)</span>として，<span class="math inline">\(f(\left\| \tau = \check{x} \right\|_{\,}) =
-x\)</span>により定めれば，明らかに<span class="math inline">\([\tau] =
-[\tau_{f_\tau}]\)</span>かつ<span class="math inline">\([f_{\tau_f}]^* =
-[f]^*\)</span>を満たす． よってこれらは同型であり，更に<span class="math inline">\([\check{x}]\)</span>と<span class="math inline">\([\hat{x}]\)</span>を互いに写し合うので，初等埋め込みも可換．</p>
-</div>
-<div class="theorem">
-<p>通常の<span class="math inline">\(I\)</span>上の超フィルターによる超冪は<span class="math inline">\(\mathop{\mathcal{P}}(I)\)</span>によるBoole超冪と一致する．</p>
-</div>
-<div class="proof">
-<p><em>Proof.</em> <span class="math inline">\(\mathop{\mathcal{P}}(I)\)</span>の場合，<span class="math inline">\(\mathcal{A} \mathrel{:=} \left\{\: \left\{ i
-\right\}  \;\middle|\;  i \in I
-\:\right\}\)</span>が最小の極大反鎖となる． ここで<span class="math inline">\(\mathcal{A}\)</span>と<span class="math inline">\(I\)</span>は自然に同一視出来，この同一視の下で超冪はBoole超冪と見做せるし，初等埋め込み写像も自然に同一視出来る．</p>
-</div>
-</section>
-<section id="更新履歴" class="level1">
-<h2>更新履歴</h2>
-<ul>
-<li><p>2016/07/11 11:00:00 JST 公開</p></li>
-<li><p>2020/06/22 14:30:00 JST
-パラメータが真のクラスを渡る上限・下限について追記</p></li>
-<li><p>2022/06/11 18:00:00 JST
-推移的モデルについて絶対的な概念として誤って「可算である」を挙げていたので削除。</p></li>
-</ul>
-<p></p>
-</section>
-<section id="bibliography" class="level1 unnumbered">
-<h2 class="unnumbered">参考文献</h2>
-<div id="refs" class="references csl-bib-body" role="list">
-<div id="ref-Hamkins:2012qv" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[1] </div><div class="csl-right-inline">J.
-D. Hamkins and D. E. Seabold, <span>“Well-founded boolean ultrapowers as
-large cardinal embeddings,”</span> 26-June-2012. [Online]. Available: <a href="https://arxiv.org/abs/1206.6075">https://arxiv.org/abs/1206.6075</a>.</div>
-</div>
-<div id="ref-Laver:2007sf" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[2] </div><div class="csl-right-inline">R.
-Laver, <span>“<a href="http://dx.doi.org/10.1016/j.apal.2007.07.002">Certain very large
-cardinals are not created in small forcing extensions</a>,”</span>
-<em>Annals of Pure and Applied Logic</em>, vol. 149, no. 1, pp. 1–6,
-2007.</div>
-</div>
-<div id="ref-Ishii:2016db" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[3] </div><div class="csl-right-inline">石井大海, <span>“絶対性チートシート,”</span>
-2016. [Online]. Available: <a href="http://konn-san.com/math/absoluteness-cheatsheet.html">http://konn-san.com/math/absoluteness-cheatsheet.html</a>.</div>
-</div>
-<div id="ref-Kunen:2011" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[4] </div><div class="csl-right-inline">K.
-Kunen, <em>Set theory</em>, vol. 34. College Publications, 2011.</div>
-</div>
-<div id="ref-Shioya:2014fr" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[5] </div><div class="csl-right-inline">塩谷真弘,
-<span>“数理論理学IA・IB講義資料,”</span> 2014.</div>
-</div>
-<div id="ref-Kamo:2007" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[6] </div><div class="csl-right-inline">加茂静夫, <span>“集合論のブール値模型,”</span>
-2007. [Online]. Available: <a href="http://www.mi.s.osakafu-u.ac.jp/~kada/lss07/kamo-booleanvaluedmodel.pdf">http://www.mi.s.osakafu-u.ac.jp/kada/lss07/kamo-booleanvaluedmodel.pdf</a>.</div>
-</div>
-<div id="ref-Jech:2002" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[7] </div><div class="csl-right-inline">T.
-Jech, <em>Set theory: The third millennium edition, revised and
-expanded</em>, 3rd ed. Springer-Verlag Berlin Heidelberg New York,
-2002.</div>
-</div>
-</div>
-</section>
-<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
-<hr></hr>
-<ol>
-<li id="fn1"><p>置換公理図式に現れる論理式に<span class="math inline">\(\check{V}\)</span>を入れてよいかどうか？という疑問が沸くかもしれません．ここでは立ち入りませんが，実は<span class="math inline">\(V^{\mathbb{B}}\)</span>で<span class="math inline">\(V\)</span>を定義出来ることが知られています <span class="citation"><a href="#ref-Laver:2007sf" role="doc-biblioref"> [2]</a></span>．なので，置換公理図式の中に<span class="math inline">\(\check{V}\)</span>が入っていても問題はありません．詳細は拙稿『<a href="https://konn-san.com/math/geology-ground-definability.html">集合論の地質学1：概観と基礎モデルの定義可能性</a>』を参照の事．<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-</ol>
 </section>]]></summary>
     </entry>
 </feed>

@@ -22,6 +22,9 @@
   <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
   <link href="/css/syntax.css" rel="stylesheet" media="screen">
   <link href="/css/style.css" rel="stylesheet" media="screen">
+  <link rel="preconnect" href="https://platform.twitter.com" crossorigin>
+  <link rel="preconnect" href="https://syndication.cdn.twitter.com" crossorigin>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   
 
 
@@ -109,7 +112,6 @@
       <div class="g-plusone" data-size="standard" data-count="true"></div>
       </li><li>
       <a href="//twitter.com/share" class="twitter-share-button" data-via="mr_konn" data-lang="ja">ツイート</a>
-      <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
       </li><li id="hatena-star">
       </li></ul>
     </div>
@@ -144,20 +146,20 @@ MacTeX）にはデフォルトで付いてくるので、何も準備せずに�
 を使うには、まず設定ファイルを書いてやる必要があります。書かなくてもコマンドライン引数で全部指定出来るんですが、書いた方が楽です。まず、以下の内容を
 <code>~/.latexmkrc</code> に保存してください：</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">#!/usr/bin/env perl</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex</span>            = <span class="ot">&#39;</span><span class="ss">platex -synctex=1 -halt-on-error</span><span class="ot">&#39;</span>;</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex_silent</span>     = <span class="ot">&#39;</span><span class="ss">platex -synctex=1 -halt-on-error -interaction=batchmode</span><span class="ot">&#39;</span>;</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="dt">$bibtex</span>           = <span class="ot">&#39;</span><span class="ss">pbibtex</span><span class="ot">&#39;</span>;</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="dt">$dvipdf</span>           = <span class="ot">&#39;</span><span class="ss">dvipdfmx %O -o %D %S</span><span class="ot">&#39;</span>;</span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="dt">$makeindex</span>        = <span class="ot">&#39;</span><span class="ss">mendex %O -o %D %S</span><span class="ot">&#39;</span>;</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="dt">$max_repeat</span>       = <span class="dv">5</span>;</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="dt">$pdf_mode</span>	  = <span class="dv">3</span>; <span class="co"># generates pdf via dvipdfmx</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex</span>            <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">platex -synctex=1 -halt-on-error</span><span class="ot">&#39;</span>;</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex_silent</span>     <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">platex -synctex=1 -halt-on-error -interaction=batchmode</span><span class="ot">&#39;</span>;</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="dt">$bibtex</span>           <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">pbibtex</span><span class="ot">&#39;</span>;</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="dt">$dvipdf</span>           <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">dvipdfmx %O -o %D %S</span><span class="ot">&#39;</span>;</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="dt">$makeindex</span>        <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">mendex %O -o %D %S</span><span class="ot">&#39;</span>;</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="dt">$max_repeat</span>       <span class="op">=</span> <span class="dv">5</span>;</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="dt">$pdf_mode</span>	  <span class="op">=</span> <span class="dv">3</span>; <span class="co"># generates pdf via dvipdfmx</span></span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Prevent latexmk from removing PDF after typeset.</span></span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co"># This enables Skim to chase the update in PDF automatically.</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="dt">$pvc_view_file_via_temporary</span> = <span class="dv">0</span>;</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="dt">$pvc_view_file_via_temporary</span> <span class="op">=</span> <span class="dv">0</span>;</span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Use Skim as a previewer</span></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="dt">$pdf_previewer</span>    = <span class="ot">&quot;</span><span class="st">open -ga /Applications/Skim.app</span><span class="ot">&quot;</span>;</span></code></pre></div>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="dt">$pdf_previewer</span>    <span class="op">=</span> <span class="ot">&quot;</span><span class="st">open -ga /Applications/Skim.app</span><span class="ot">&quot;</span>;</span></code></pre></div>
 <p>これは何をしているのか順に説明しましょう。</p>
 <p>まず <code class="sourceCode perl"><span class="dt">$latex</span></code>
 の値はその名の通り .tex ファイルのコンパイルに使う <code>latex</code>
@@ -215,7 +217,7 @@ Preview.app
 本体を読むと色々わかります。</p>
 <p>そうそう、本来の用途からは外れますが、例えばタイプセットに成功する度に
 <code>git commit -am</code> したいというような場合は、</p>
-<div class="sourceCode" id="cb5"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$pdf_update_command</span> = <span class="ot">&quot;</span><span class="st">git commit -am&#39;update&#39;</span><span class="ot">&quot;</span>;</span></code></pre></div>
+<div class="sourceCode" id="cb5"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$pdf_update_command</span> <span class="op">=</span> <span class="ot">&quot;</span><span class="st">git commit -am&#39;update&#39;</span><span class="ot">&quot;</span>;</span></code></pre></div>
 <p>とか書いておけば、PDFのアップデートコマンドが走るタイミングでコミットされて
 <code>git</code> で自動的にバックアップが取れます。</p>
 </section>
@@ -233,9 +235,9 @@ Preview.app
 <p>みたいに、<code>uplatex</code>を引数に渡せばそのままコンパイルが通るようになります。latexmk
 でこいつを使うようにするには、<code>-latex=uplatex</code>などとしてコマンドライン引数の形で指定するか、<code>.latexmkrc</code>
 をいじって</p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex</span>            = <span class="ot">&#39;</span><span class="ss">uplatex -synctex=1</span><span class="ot">&#39;</span>;</span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex_silent</span>     = <span class="ot">&#39;</span><span class="ss">uplatex -synctex=1 -interaction=batchmode</span><span class="ot">&#39;</span>;</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="dt">$bibtex</span>           = <span class="ot">&#39;</span><span class="ss">upbibtex</span><span class="ot">&#39;</span>;</span></code></pre></div>
+<div class="sourceCode" id="cb7"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex</span>            <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">uplatex -synctex=1</span><span class="ot">&#39;</span>;</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="dt">$latex_silent</span>     <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">uplatex -synctex=1 -interaction=batchmode</span><span class="ot">&#39;</span>;</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="dt">$bibtex</span>           <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">upbibtex</span><span class="ot">&#39;</span>;</span></code></pre></div>
 <p>などとしておけばよいです。<code>upbibtex</code> というのは
 <code>pbibtex</code> の内部ユニコード版です。</p>
 </section>
@@ -291,7 +293,7 @@ Preview.app
 <code>upbibtex</code> は <code>biblatex</code> の吐いた aux
 ファイルを処理しようとするとフリーズしてしまいます。ですので、latexmk
 での設定では</p>
-<div class="sourceCode" id="cb12"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$bibtex</span> = <span class="ot">&#39;</span><span class="ss">pbibtex</span><span class="ot">&#39;</span>;</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$bibtex</span> <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">pbibtex</span><span class="ot">&#39;</span>;</span></code></pre></div>
 <p>と pbibtex
 を利用するように指定してやりましょう。そうすればちゃんと動きます。</p>
 <p>さて。biblatex は、biber
@@ -321,7 +323,7 @@ Preview.app
 backend を biber に指定しただけでは uplatex
 でちゃんと参考文献一覧を印字出来ません。latexmk
 の設定を次のように弄るひつようがあります：</p>
-<div class="sourceCode" id="cb14"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$biber</span> = <span class="ot">&#39;</span><span class="ss">biber --bblencoding=utf8 -u -U --output_safechars</span><span class="ot">&#39;</span>;</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode perl"><code class="sourceCode perl"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="dt">$biber</span> <span class="op">=</span> <span class="ot">&#39;</span><span class="ss">biber --bblencoding=utf8 -u -U --output_safechars</span><span class="ot">&#39;</span>;</span></code></pre></div>
 <p>これは、「.bblファイルのエンコードは UTF-8、入出力も共に UTF-8
 を使って、アクセント記号とかちょっとヤバめの記号は TeX
 にエンコードする」という意味の設定です。最後の「ヤバめ」云々というのがちょっと判りづらいですね。例えば
