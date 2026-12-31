@@ -125,3 +125,26 @@ instance Readable AmazonCard where
 
 instance Writable AmazonCard where
   writeTo_ = defaultYamlWriteTo_
+
+data SpotifyCard = SpotifyCard
+  { spotifyEmbedPath :: T.Text
+  , spotifyHeight    :: Int
+  }
+  deriving (Show, Eq, Ord, Generic, Store)
+
+instance FromJSON SpotifyCard where
+  parseJSON = withObject "SpotifyCard" $ \obj ->
+    SpotifyCard <$> obj .: "embedPath" <*> obj .: "height"
+
+instance ToJSON SpotifyCard where
+  toJSON SpotifyCard {spotifyEmbedPath = ep, spotifyHeight = h} =
+    object ["embedPath" .= ep, "height" .= h]
+
+instance Default SpotifyCard where
+  def = SpotifyCard "" 152
+
+instance Readable SpotifyCard where
+  readFrom_ = defaultYamlReadFrom_
+
+instance Writable SpotifyCard where
+  writeTo_ = defaultYamlWriteTo_

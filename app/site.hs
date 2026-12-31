@@ -442,6 +442,14 @@ runShake mtargs = liftIO $ shake myShakeOpts $ do
         createDirectoryIfMissing True $ takeDirectory out
         Yaml.encodeFile out card
 
+    (cacheD </> "spotify" </> "*.yaml") %> \out -> do
+      let spId = T.pack $ takeBaseName out
+      putNormal $ "Resolving Spotify embed for " <> T.unpack spId
+      card <- liftIO $ resolveSpotifyId spId
+      liftIO $ do
+        createDirectoryIfMissing True $ takeDirectory out
+        Yaml.encodeFile out card
+
     (cacheD <//> "*.tex.preprocess") %> \out -> do
       macs <- readFromYamlFile' "config/macros.yml"
       let origPath = replaceDir cacheD srcD $ dropExtension out
@@ -1348,6 +1356,8 @@ linkCard :: Text.Pandoc.Pandoc -> Action Text.Pandoc.Pandoc
 linkCard = Text.Pandoc.bottomUpM $ \case
   Text.Pandoc.Para bs | Just us <- checkCard bs, not (null us) -> toCards us
   Text.Pandoc.Plain bs | Just us <- checkCard bs, not (null us) -> toCards us
+  Text.Pandoc.Figure _ _ [Text.Pandoc.Plain bs] | Just us <- checkCard bs, not (null us) -> toCards us
+  Text.Pandoc.Figure _ _ [Text.Pandoc.Para bs] | Just us <- checkCard bs, not (null us) -> toCards us
   b -> return b
   where
     toCards us = do
@@ -1362,15 +1372,26 @@ linkCard = Text.Pandoc.bottomUpM $ \case
                 [ "gather" .= gathered
                 , "frames" .= frams
                 ]
-    myStringify Text.Pandoc.Link {} = "LINK"
-    myStringify l                   = stringify l
+    myStringify Text.Pandoc.Link {}  = "LINK"
+    myStringify Text.Pandoc.Image {} = "IMAGE"
+    myStringify l                    = stringify l
     checkCard = mapM isCard . filter (not . T.all isSpace . myStringify)
     isCard (Text.Pandoc.Link _ [] (url, ttl))
       | not $ T.null url = Just (url, ttl)
+    isCard (Text.Pandoc.Image _ is (url, ttl))
+      | isJust (parseSitePdfUrl url) =
+          let alt = stringify is
+              effectiveTtl = if T.null ttl then alt else ttl
+           in Just (url, effectiveTtl)
     isCard _ = Nothing
     toCard (origUrl, ttl) = do
       Cards {..} <- readFromYamlFile' "config/cards.yml"
-      let mproto = protocol origUrl
+      let mSpotify = parseSpotifyUrl origUrl
+          mSitePdf = parseSitePdfUrl origUrl
+          mproto
+            | isJust mSpotify = Just "spotify"
+            | isJust mSitePdf = Just "pdf"
+            | otherwise = protocol origUrl
           Card {template = tmpl, gather} =
             fromMaybe defaultCard $ flip HM.lookup cardDic =<< mproto
           urlBody =
@@ -1380,6 +1401,12 @@ linkCard = Text.Pandoc.bottomUpM $ \case
         if mproto == Just "asin" && not (T.null urlBody) && T.all isAlphaNum urlBody
           then Just <$> readFromYamlFile' (cacheD </> "amazon" </> T.unpack urlBody <.> "yaml")
           else return Nothing
+      mSpCard <- case mSpotify of
+        Just (Right (kind, itemId)) ->
+          return $ Just $ SpotifyCard (kind <> "/" <> itemId) (spotifyDefaultHeight kind)
+        Just (Left bareId) ->
+          Just <$> readFromYamlFile' (cacheD </> "spotify" </> T.unpack bareId <.> "yaml")
+        Nothing -> return Nothing
       let mTitle = (if T.null ttl then Nothing else Just ttl) <|> (amazonTitle =<< mAmz)
           mImage = amazonImage =<< mAmz
           model =
@@ -1390,8 +1417,91 @@ linkCard = Text.Pandoc.bottomUpM $ \case
               ]
                 <> ["title" .= t | Just t <- [mTitle]]
                 <> ["image" .= img | Just img <- [mImage]]
+                <> case mSpCard of
+                  Just SpotifyCard {..} ->
+                    [ "embedPath" .= spotifyEmbedPath
+                    , "height" .= spotifyHeight
+                    ]
+                  Nothing -> []
+                <> case mSitePdf of
+                  Just pdfUrl ->
+                    [ "pdfUrl" .= pdfUrl
+                    , "fileName" .= T.pack (takeFileName $ T.unpack $ T.takeWhile (`notElem` ['?', '#']) pdfUrl)
+                    ]
+                  Nothing -> []
           body = Mus.renderMustache tmpl model
       return (gather, fromMaybe "*" mproto, body)
+
+parseSitePdfUrl :: T.Text -> Maybe T.Text
+parseSitePdfUrl rawUrl
+  | Just uri <- parseURI (T.unpack rawUrl)
+  , Just auth <- uriAuthority uri
+  , uriRegName auth `elem` ["konn-san.com", "www.konn-san.com"]
+  , isPdfPath (T.pack $ uriPath uri) =
+      Just $ T.pack (uriPath uri <> uriQuery uri <> uriFragment uri)
+  | isNothing (protocol rawUrl)
+  , isPdfPath (T.takeWhile (`notElem` ['?', '#']) rawUrl) =
+      Just rawUrl
+  | otherwise = Nothing
+  where
+    isPdfPath p = ".pdf" `T.isSuffixOf` T.toLower p
+
+spotifyKinds :: [T.Text]
+spotifyKinds = ["episode", "track", "album", "playlist", "show", "artist"]
+
+spotifyDefaultHeight :: T.Text -> Int
+spotifyDefaultHeight kind
+  | kind `elem` ["track", "episode"] = 152
+  | otherwise = 352
+
+parseSpotifyUrl :: T.Text -> Maybe (Either T.Text (T.Text, T.Text))
+parseSpotifyUrl rawUrl
+  | Just rest <- T.stripPrefix "spotify:" rawUrl =
+      let cleaned = T.takeWhile (`notElem` ['?', '#']) rest
+       in case T.split (`elem` [':', '/']) cleaned of
+            [kind, itemId]
+              | kind `elem` spotifyKinds && validId itemId -> Just (Right (kind, itemId))
+            [bareId]
+              | validId bareId -> Just (Left bareId)
+            _ -> Nothing
+  | Just uri <- parseURI (T.unpack rawUrl)
+  , Just auth <- uriAuthority uri
+  , uriRegName auth `elem` ["open.spotify.com", "play.spotify.com"] =
+      let segs = filter (not . T.null) $ T.splitOn "/" $ T.pack (uriPath uri)
+          segs' = case segs of
+            (s : rs) | "intl-" `T.isPrefixOf` s -> rs
+            rs                                  -> rs
+          segs'' = case segs' of
+            ("embed" : rs) -> rs
+            rs             -> rs
+       in case segs'' of
+            (kind : itemId : _)
+              | kind `elem` spotifyKinds && validId itemId -> Just (Right (kind, itemId))
+            _ -> Nothing
+  | otherwise = Nothing
+  where
+    validId t = not (T.null t) && T.all isAlphaNum t
+
+resolveSpotifyId :: T.Text -> IO SpotifyCard
+resolveSpotifyId spId =
+  handle (\(_ :: SomeException) -> return fallback) $ do
+    mgr <- HTTP.getGlobalManager
+    go mgr spotifyKinds
+  where
+    fallback = SpotifyCard ("track/" <> spId) 152
+    go _ [] = return fallback
+    go mgr (kind : ks) = do
+      req0 <-
+        HTTP.parseRequest $
+          "https://open.spotify.com/oembed?url=https://open.spotify.com/"
+            <> T.unpack kind
+            <> "/"
+            <> T.unpack spId
+      let req = req0 {HTTP.responseTimeout = HTTP.responseTimeoutMicro (10 * 1000 * 1000)}
+      resp <- HTTP.httpLbs req mgr
+      if statusCode (HTTP.responseStatus resp) == 200
+        then return $ SpotifyCard (kind <> "/" <> spId) (spotifyDefaultHeight kind)
+        else go mgr ks
 
 fetchAmazonCard :: T.Text -> IO AmazonCard
 fetchAmazonCard asinCode =

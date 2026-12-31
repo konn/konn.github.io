@@ -422,3 +422,35 @@ li div.sourceCode {
   letter-spacing: 0.02em;
   color: #495057;
 }
+
+.page-content iframe[src*="youtube.com/embed"],
+.page-content iframe[src*="youtube-nocookie.com/embed"] {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+}
+
+.twitter-tweet,
+.twitter-tweet-rendered {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+blockquote.twitter-tweet {
+  max-width: 550px;
+  min-height: 140px;
+  margin: 1.25rem auto;
+  padding: 1rem 1.25rem;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  background: #f8f9fa;
+  color: #657786;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+blockquote.twitter-tweet:has(> a:only-child:empty)::before {
+  content: "X (Twitter) のポストを読み込み中...";
+}

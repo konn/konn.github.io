@@ -30,6 +30,41 @@ youtube:
     </div>
   gather: true
 
+spotify:
+  template: |
+    <div class="col-md-10 col-12 align-self-center embed-item my-2">
+      <iframe style="border-radius:12px" src="https://open.spotify.com/embed/{{embedPath}}" width="100%" height="{{height}}" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  gather: false
+
+pdf:
+  template: |
+    <div class="col-md-10 col-12 align-self-center embed-item pdf-slide-wrap my-3">
+      <link rel="stylesheet" href="/css/pdf-slide-viewer.css">
+      <div class="pdf-slide-viewer" data-pdf-url="{{pdfUrl}}" tabindex="0" role="region" aria-label="{{#title}}{{title}}{{/title}}{{^title}}{{fileName}}{{/title}}">
+        <div class="pdf-slide-stage">
+          <canvas class="pdf-slide-canvas"></canvas>
+          <div class="pdf-slide-status"><i class="fa fa-spinner fa-spin" aria-hidden="true"></i> 読み込み中...</div>
+          <button type="button" class="pdf-slide-hit pdf-slide-hit-prev" aria-label="前のスライド" disabled><span class="pdf-slide-arrow"><i class="fa fa-chevron-left" aria-hidden="true"></i></span></button>
+          <button type="button" class="pdf-slide-hit pdf-slide-hit-next" aria-label="次のスライド" disabled><span class="pdf-slide-arrow"><i class="fa fa-chevron-right" aria-hidden="true"></i></span></button>
+        </div>
+        <div class="pdf-slide-controls">
+          <button type="button" class="pdf-slide-btn pdf-slide-prev" aria-label="前のスライド" disabled><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
+          <span class="pdf-slide-page">- / -</span>
+          <button type="button" class="pdf-slide-btn pdf-slide-next" aria-label="次のスライド" disabled><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+          <input type="range" class="pdf-slide-range" min="1" max="1" value="1" aria-label="スライド位置">
+          <button type="button" class="pdf-slide-btn pdf-slide-fullscreen" title="フルスクリーン (F)" aria-label="フルスクリーン"><i class="fa fa-expand" aria-hidden="true"></i></button>
+          <a class="pdf-slide-btn" href="{{pdfUrl}}" target="_blank" rel="noopener noreferrer" title="新しいタブで開く" aria-label="新しいタブで開く"><i class="fa fa-external-link" aria-hidden="true"></i></a>
+          <a class="pdf-slide-btn" href="{{pdfUrl}}" download title="PDF をダウンロード" aria-label="PDF をダウンロード"><i class="fa fa-download" aria-hidden="true"></i></a>
+        </div>
+        <div class="pdf-slide-caption">
+          <span class="pdf-slide-title"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>{{#title}}{{title}}{{/title}}{{^title}}{{fileName}}{{/title}}</span>
+        </div>
+      </div>
+      <script type="module" src="/js/pdf-slide-viewer.js"></script>
+    </div>
+  gather: false
+
 "*": |
   <iframe scrolling="no" frameborder="0" class="col-md-10 col-12 align-self-center embed-item" src="//hatenablog-parts.com/embed?url={{url}}">
   </iframe>
