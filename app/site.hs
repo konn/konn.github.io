@@ -600,7 +600,7 @@ link' l txt _ttl =
   rawInline "html" $
     LT.toStrict $
       renderHtml
-        [shamlet|<a href=#{l} onclick="ga('send', 'event', 'download', 'ac', '#{l}')">#{txt}|]
+        [shamlet|<a href=#{l}>#{txt}|]
 
 listChildren :: Bool -> FilePath -> Action [Item T.Text]
 listChildren includeIndices out = do
