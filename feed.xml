@@ -8,7 +8,116 @@
         <name>Hiromi ISHII</name>
         <email>konn.jinro_at_gmail.com</email>
     </author>
-    <updated>2026-12-31T22:43:30+09:00</updated>
+    <updated>2027-01-02T11:39:17+09:00</updated>
+    <entry>
+      <title>Automaton Demo</title>
+      <link href="https://konn-san.com/prog/automaton/index.html" />
+      <id>https://konn-san.com/prog/automaton/index.html</id>
+      <published>2027-01-02T11:39:17+09:00</published>
+      <updated>2027-01-02T11:39:17+09:00</updated>
+      <summary type="html"><![CDATA[<section id="automaton-demo" class="level1">
+<h2>Automaton Demo</h2>
+<div>
+<div id="canvas-frame">
+<form>
+<input type="radio" name="mode" id="dfa" checked="checked" value="DFA"></input>
+<label for="dfa">DFA</label>
+<input type="radio" name="mode" id="nfa" value="NFA"></input>
+<label for="nfa">NFA</label> <label for="layout">Layout:</label>
+<select id="layout"> <option value="rect">Rect</option>
+<option value="circle">Circle</option>
+<option value="circle-origin">Circle+Origin</option> </select>
+<button type="button" id="rearrange">
+Rearrange
+</button>
+</form>
+<canvas style="border:solid 1px" width="500" height="500" id="canvas">
+</canvas>
+</div>
+<fieldset id="state-inspector">
+<legend>State Info</legend> <label for="state-name">Name:
+</label><input id="state-name" type="text" value="0"></input><br />
+<label for="is-initial">Initial: </label>
+<input id="is-initial" type="checkbox" value="0">
+</input><br />
+<label for="is-accepts">Accepts: </label>
+<input id="is-accepts" type="checkbox" value="0">
+</input><br />
+
+<button id="delete-state" type="button">
+Delete
+</button>
+</fieldset>
+<fieldset id="trans-inspector">
+<legend>Transition Info</legend> <label for="trans-info-from">From:
+</label><input id="trans-info-from" type="text" value="0"></input><br />
+<label for="trans-info-inputs">Input:
+</label><input id="trans-info-inputs" type="text" value="0"></input><br />
+<label for="trans-info-to">To:
+</label><input id="trans-info-to" type="text" value="0"></input><br />
+
+<button id="delete-trans" type="button">
+Delete
+</button>
+<button id="update-trans">
+Update
+</button>
+</fieldset>
+</div>
+<p>Message: <span id="message"></span></p>
+<form id="execution">
+<fieldset>
+<p><legend>Execution</legend>
+<input id="ainput" type="text" value="01101"></input></p>
+<button id="run" type="button">
+<p>Run</p>
+</button>
+<button id="stop" type="button">
+<p>Stop</p>
+</button>
+<button id="clear" type="button">
+<p>Clear</p>
+</button>
+</fieldset>
+<form id="edit">
+<fieldset>
+<p><legend>Create</legend></p>
+<button id="new-state" type="button">
+<p>New State</p>
+</button>
+<p><br />
+</p>
+<hr></hr>
+<p><label for="trans-form">From:</label>
+<input size="5" id="trans-from" type="text"></input>
+<label for="trans-input">Input:</label>
+<input size="5" id="trans-input" type="text"></input>
+<label for="trans-to">To:</label>
+<input size="5" id="trans-to" type="text"></input></p>
+<button id="new-trans" type="button">
+<p>New Transition</p>
+</button>
+</fieldset>
+</form>
+<form id="regex-operation">
+<fieldset>
+<p><legend>Regular expression</legend> <label for="regex">Regex:</label>
+<input size="90" id="regex" type="text" value></input></p>
+<button id="parse" type="button">
+<p>Parse</p>
+</button>
+<button id="load" type="button">
+<p>Load</p>
+</button>
+</fieldset>
+</form>
+</form>
+</p>
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+<script>window.jQuery || document.write('<script src="js/vendor/jquery-1.9.0.min.js"><\/script>')</script>
+<script src="/js/bootstrap.min.js"></script>
+</section>]]></summary>
+    </entry>
     <entry>
       <title>2026年を振り返る</title>
       <link href="https://konn-san.com/articles/2026-12-31-recap.html" />
@@ -1579,38 +1688,6 @@ A ボタンを押せばよい。</p>
 <li id="fn2"><p>シングルプレイなのでTRPGというよりはゲームブック的という人もどこかで見掛けた。それもまたそうだと思う。<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn3"><p>この記事の内容の散漫さについては……まあご寛恕を。<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
-</section>]]></summary>
-    </entry>
-    <entry>
-      <title>古典的実現可能性モデルノート</title>
-      <link href="https://konn-san.com/math/realisability.html" />
-      <id>https://konn-san.com/math/realisability.html</id>
-      <published>2022-09-16T21:00:00+09:00</published>
-      <updated>2022-09-16T21:00:00+09:00</updated>
-      <summary type="html"><![CDATA[<section id="概要" class="level1">
-<h2>概要</h2>
-<p>古典的実現可能性モデル（classical
-realisability）の手法は，Curry–Howard対応を拡張する形で<span class="math inline">\(\mathrm{ZF}\)</span>のモデルを与える方法であり，Krivineによって導入された．
-強制法を特別な場合として含むが，<span class="math inline">\(\mathrm{ZFC}\)</span>から開始しても<span class="math inline">\(\mathrm{ZF}+\neg
-\mathrm{AC}\)</span>のモデルが得られるという点で強制法を真に一般化するものになっている．</p>
-<p>Krivineの着想は，旧来の直観主義・構成的数学の実現可能性モデルに，Peirce’s
-Law と対応することが広く知られている <code>call/cc</code>
-プリミティヴを加えれば古典論理上の集合論のモデルが得られる筈である，というものである．
-この達成のため，Krivine はBCKW論理に call/cc
-を加えた体系を，Krivine機械と呼ばれるある種のスタックマシンを用いて解釈するという方法を採っている．</p>
-<p>本稿は，元々は2017年に早稲田大学で行われた集合論セミナーでの筆者（石井）の発表の資料である．
-強制法との関係をなるべく明らかにすることを目的に書き始められ，Krivineが原論文で採用したものよりも現代的な強制法の定式化に近い形で再定式化を与えたが，現時点では完全に目的を達するに至ってはいない．誰かがその道に至る道標になれば幸いである．</p>
-</section>
-<section id="本文リンク" class="level1">
-<h2>本文リンク</h2>
-<ul>
-<li><a href="./realisability.pdf">PDFはこちら</a></li>
-<li><a href="https://github.com/konn/realisability-note">LaTeX
-Source</a></li>
-</ul>
-<p>元となったレジュメは6部に及ぶかなり膨大な TeX であり、TikZ
-をふんだんに用いているため現時点ではHTML化が出来ていない。
-従って、当面は PDF のみの提供とさせて頂く。</p>
 </section>]]></summary>
     </entry>
 </feed>
